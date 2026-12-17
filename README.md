@@ -206,11 +206,16 @@ Primary performance opportunity: identify layout-shift sources, reserve visual d
 8. Implement and retest performance once appropriate safeguards are in place.
 9. Monitor indexing and organic CTR; publish actual final results and independent evidence.
 
+## Utility URL indexability — actual Google index report
+
+Both agent-login and password-reset appear indexed, with historical index/follow robots directives. Agent-login may serve a commercial agent acquisition purpose and is protected pending current page review. Password-reset is a high-priority candidate for noindex and sitemap exclusion after confirming the current functional route. Direct public navigation timed out; no page settings changed and these are not counted in the excluded-URL live-test cohort. [Utility review evidence](evidence/google-search-console/utility-indexability-review-2026-12-17.md).
+
 ## Next implementation priorities
 
 | Priority | Task | Current status |
 |---|---|---|
 | Critical | Review remaining 68 sitemap-matched unindexed URLs | In progress |
+| High | Utility-page indexability and sitemap cleanup | Two Google index reports verified; password-reset candidate pending current route verification |
 | Critical | Differentiate development partnership, directory and overlapping developer pages | In progress |
 | Critical | Optimize high-impression, low-CTR landing pages | Twelve public metadata snippets verified (all twelve Google-tested); continue |
 | High | Improve contextual internal linking, direct answers and reference-backed content | Ten targeted guides implemented; broader work pending |
@@ -245,6 +250,7 @@ Next milestone: 85–90% estimated readiness after substantial verified progress
 | Indexation recovery | [Batch 01](evidence/google-search-console/indexation-recovery-batch-01-2026-12-17.md) · [Batch 02](evidence/google-search-console/indexation-recovery-batch-02-2026-12-17.md) · [Batch 03](evidence/google-search-console/indexation-recovery-batch-03-2026-12-17.md) · [Batch 04](evidence/google-search-console/indexation-recovery-batch-04-2026-12-17.md) · [Batch 05](evidence/google-search-console/indexation-recovery-batch-05-2026-12-17.md) · [Batch 06](evidence/google-search-console/indexation-recovery-batch-06-2026-12-17.md) · [Batch 07](evidence/google-search-console/indexation-recovery-batch-07-2026-12-17.md) · [Batch 08](evidence/google-search-console/indexation-recovery-batch-08-2026-12-17.md) |
 | On-page SEO | [Homepage HTML](evidence/google-search-console/homepage-metadata-live-verification-2026-12-17.md) · [Directory HTML](evidence/google-search-console/developer-directory-metadata-verification-2026-12-17.md) · [Partnership comparison](evidence/google-search-console/development-partnership-on-page-verification-2026-12-17.md) · [Pooled investment and joint venture](evidence/google-search-console/pooled-investment-joint-venture-verification-2026-12-17.md) |
 | Public DOM verification | [Developer risks](evidence/phase-verification-reports/developer-risk-public-verification-2026-12-17.md) · [Dubai South partnerships](evidence/phase-verification-reports/dubai-south-investment-partnerships-public-verification-2026-12-17.md) |
+| Utility URL review | [Indexed agent-login and password-reset](evidence/google-search-console/utility-indexability-review-2026-12-17.md) |
 | Keyword research and intent | [Research CSV](keywords/keyword-research.csv) · [Query mapping](audits/query-intent-mapping-2026-12-17.md) · [Landing-page keyword map](keywords/keyword-mapping.csv) |
 | Actual PageSpeed screenshots | [Mobile](evidence/screenshots/pagespeed-mobile-2026-12-17.jpg) · [Desktop](evidence/screenshots/pagespeed-desktop-2026-12-17.jpg) |
 | Change history | [CHANGELOG](CHANGELOG.md) |
