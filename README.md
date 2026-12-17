@@ -1,34 +1,177 @@
 # SEO-003 | Dubai Property Development
-[Live website](https://dubaipropertydevelopment.com/) • [Zenith Group master SEO portfolio](https://github.com/shah-hussain-bangash/END-TO-END-SEO-ZENITH-GROUP)
+**End-to-end SEO, AEO, GEO & website performance case study**
 
-End-to-end SEO, AEO, GEO and performance case study for Dubai property development. Preserve existing production website and business functionality. Document verified changes, not hypothetical outcomes.
+[Live website](https://dubaipropertydevelopment.com/) · [Zenith Group master SEO portfolio](https://github.com/shah-hussain-bangash/END-TO-END-SEO-ZENITH-GROUP) · [Evidence index](#evidence-and-deliverables) · [Roadmap](#next-implementation-priorities)
 
-## Baseline — 17 December 2026
-| Metric | Verified baseline |
+**Last verified:** 17 December 2026 (Dubai). This is an ongoing real-world SEO implementation case study, with an evidence-first workflow. Preserve existing production URLs, layout and business functionality; measure outcomes after Google reprocessing.
+
+## Executive summary
+
+| Metric | Actual observed baseline |
 |---|---:|
-| Organic clicks (3 months) | 538 |
-| Impressions | 130,005 |
-| CTR | 0.4% |
-| Average position | 35.7 |
-| Indexed / known URLs | 205 / 625 |
-| Sitemap discovered URLs | 289 |
+| Organic clicks | 538 |
+| Organic impressions | 130,005 |
+| Organic CTR | 0.41% (GSC rounded display: 0.4%) |
+| Average Google search position | 35.7 |
+| Indexed URLs | 205 |
+| Not-indexed URLs | 420 |
+| Total known URLs | 625 |
+| Share of known URLs indexed | 32.8% |
+| Google sitemap discovered URLs | 289 |
+| Captured XML sitemap entries | 292 |
+| Homepage Lighthouse mobile performance | 76/100 |
+| Homepage Lighthouse desktop performance | 82/100 |
+| Homepage Lighthouse SEO | 100/100 on both devices |
 
-[Initial audit](audits/initial-seo-audit.md) · [Search Console baseline](evidence/google-search-console/baseline.md) · [Keyword observations](keywords/keyword-research.csv) · [Changelog](CHANGELOG.md)
+Google Search Console performance period: 16 September–15 December 2026; figures observed 17 December. Indexing figures reflect the report shown that day, not an instantaneous crawl. The XML inventory and Google's discovered URL count are separate measurements. Not all known URLs should be indexed: duplicate URLs, assets, feeds and genuine utilities can legitimately be excluded.
 
-### Phase status
-- Phase 1: partial baseline captured; full crawl, permissions, PageSpeed, backlinks and mobile QA pending.
-- Phase 2: repository initialized with evidence-first structure.
-- Phases 3–17: pending implementation and verification.
-- Production changes: none.
+See [initial audit](audits/initial-seo-audit.md), [GSC baseline](evidence/google-search-console/baseline.md), [technical audit](audits/technical-seo-audit.md), and [Lighthouse lab evidence](evidence/pagespeed/README.md).
 
-### Aspirational targets (not scores)
-Technical SEO 100%; on-page 98%; content 95%; AEO 95%; GEO 95%; structured data 100%; local SEO 95%; performance 90%; off-page 90%; documentation 100%. Readiness is a checklist metric, not a guarantee of rankings.
+## Current readiness assessment and aspirational targets
 
-### Portfolio sequence
-SEO-001 zenithdeveloper.com · SEO-002 averagerentalyielddubai.com · SEO-003 dubaipropertydevelopment.com.
+**Estimated readiness: approximately 76% (judgment range 70–82%).** This is a dated, provisional working assessment, not an official Google score, independent tool audit or guarantee of ranking. The simple average of the nine rated categories is 76.4%; off-page SEO is excluded because it has not been fully audited. Local SEO, AEO, GEO and site-wide structured data estimates have lower confidence.
 
-### Evidence integrity
-Only real observations are reported. Sensitive account identifiers, credentials and customer data excluded. Screenshots and live tests to be added when captured. Pending files explicitly identify future work.
+| Area | Working estimate | Aspirational target | Key qualification |
+|---|---:|---:|---|
+| Technical SEO | 75% | 100% | Individual crawl/indexability recovery remains |
+| On-page SEO | 82% | 98% | Two priority public metadata updates verified |
+| Content SEO | 74% | 95% | Overlapping developer and investment articles |
+| AEO | 70% | 95% | Direct-answer content needs broader implementation |
+| GEO | 68% | 95% | Entity clarity, sources, and content differentiation remain |
+| Structured data | 80% | 100% | Sample breadcrumbs validated; full-site schema audit pending |
+| Local SEO | 70% | 95% | Lower-confidence estimate; entity/citation audit pending |
+| Website performance | 79% | 90% | Mean of mobile/desktop lab performance scores only |
+| Off-page SEO | Not rated | 90% | Independent backlink audit and outreach remaining |
+| GitHub documentation | 90% | 100% | Real evidence and reports linked; final results pending |
 
-## Technical audit checkpoint — 17 December 2026
-Live sitemap inventory: 292 URL entries across three child sitemaps. Historical crawl exclusions categorized; individual status tests still pending. Public Lighthouse homepage scores: mobile performance 76, desktop 82; SEO 100 both. WordPress login required for implementation. [Audit report](audits/technical-seo-audit.md) · [XML inventory](evidence/phase-verification-reports/sitemap-inventory-2026-12-17.csv) · [Actual screenshots and lab data](evidence/pagespeed/README.md).
+Targets are aspirational and not measured current scores or guarantees of organic results.
+
+## Verified implementation and technical progress
+
+| Workstream | Evidence-based status |
+|---|---|
+| Historical redirect errors | 14/14 examples pass individual Google live fetch tests; historical report clearance and exact HTTP chains are not yet confirmed |
+| Historical 404 examples | All eight triaged; seven live-tested: one recovered at fetch level and six returned 404; one wildcard-like non-content entry classified without live test |
+| Priority indexation recovery | 4/79 historical sitemap-matched URLs individually live-tested, all four technically eligible; 75 remaining |
+| Indexing requests | One accepted for the canonical investment article; no newly indexed URLs confirmed |
+| Sitemap inventory | 292 entries across three child sitemaps; not a full HTTP crawl |
+| Homepage metadata | Updated and confirmed in Google-tested public HTML |
+| Developer directory metadata | Updated and confirmed in Google-tested public HTML; canonical preserved |
+| Keyword differentiation | Three exact queries analyzed, two priority metadata updates verified; remaining content differentiation pending |
+| PageSpeed | Mobile/desktop baseline captured; performance fixes and post-change retest pending |
+| AEO, GEO, internal linking | Recommendations and intent mapping prepared; broader implementation still pending |
+
+**Indexation cohort:** The historical GSC report identifies 190 crawled-currently-not-indexed URLs: 97 page/other, 42 AJAX endpoints, 31 assets, 17 query variants, 2 feeds, 1 taxonomy. 79 exact sitemap matches across the cohort are the priority review queue, not an additional category. The historical figures still need Google report reprocessing; the live tests do not prove Google index inclusion.
+
+[Live redirect and 404 evidence](evidence/google-search-console/live-url-inspections-2026-12-17.md) · [Indexation priorities](audits/indexation-recovery-priorities-2026-12-17.md) · [Batch 01](evidence/google-search-console/indexation-recovery-batch-01-2026-12-17.md) · [Batch 02](evidence/google-search-console/indexation-recovery-batch-02-2026-12-17.md)
+
+## Before-and-after: public on-page implementation
+
+### Homepage — commercial platform intent
+- **Before:** Repeated brand title in the earlier public retrieval.
+- **After:** Dubai Property Development | Homes & Investment
+- **Meta description:** Explore Dubai property projects, investment routes and development partnerships. Compare options and enquire about your requirements.
+- **Verification:** Google live tested HTML at 3:14:07 PM Dubai contained the exact new title, meta description and homepage canonical; fetch successful, crawl and indexing allowed.
+- **Canonical:** [Homepage](https://dubaipropertydevelopment.com/)
+- [Actual live HTML verification](evidence/google-search-console/homepage-metadata-live-verification-2026-12-17.md)
+
+### Developer directory — broad informational intent
+- **Before:** Complete List Of Developers In Dubai 2026 | DLD Guide
+- **After:** Dubai Property Developers | 2026 Developer Directory
+- **Meta description:** Explore the Dubai property developer directory, including major developers, projects, locations and market activity. Compare options before buying.
+- **Verification:** Google live tested HTML at 3:23:04 PM Dubai contained the exact new title, meta description and unchanged self-referencing canonical; fetch successful, indexability allowed, one valid breadcrumb item.
+- **Canonical:** [Developer directory](https://dubaipropertydevelopment.com/complete-list-of-developers-in-dubai/)
+- [Actual before-and-after live verification](evidence/google-search-console/developer-directory-metadata-verification-2026-12-17.md)
+
+No ranking, snippet appearance, CTR gain or indexing gain is claimed yet. The homepage recrawl request was rejected due to the daily quota; no new directory request was made. The stronger Top 50 guide's existing URL and content are protected.
+
+## Search intent and CTR opportunities
+
+Historical GSC property-level query totals, 16 September–15 December 2026:
+
+| Exact query | Clicks | Impressions | CTR | Strategy |
+|---|---:|---:|---:|---|
+| dubai property developers | 2 | 1,311 | 0.15% | Directory information intent |
+| property development dubai | 2 | 726 | 0.28% | Commercial platform / development services |
+| dubai property development | 5 | 599 | 0.83% | Commercial platform |
+| top 20 developers in uae | 6 | 601 | 1.00% | Distinct research intent if coverage supports it |
+| top 50 real estate developers in dubai | 52 | 439 | 11.85% | Preserve high-performing comparison guide |
+
+Individual page-level evidence is separate: for the top-50 query, the specific Top 50 guide received 51 clicks / 419 impressions (12.17% CTR); the property-wide query received 52 / 439. Directory page received 0 clicks / 366 impressions for the broad developer query. Nine page rows appeared for that broad query, indicating overlap, not proven causal cannibalization.
+
+[Keyword research CSV](keywords/keyword-research.csv) · [Developer intent and CTR audit](audits/developer-intent-and-ctr-review-2026-12-17.md) · [Verified query-to-page mapping and proposed actions](audits/query-intent-mapping-2026-12-17.md)
+
+## Measured performance — actual screenshots
+
+Single Lighthouse lab baseline captured 17 December 2026. This is not post-implementation performance or field Core Web Vitals.
+
+| Metric | Mobile | Desktop |
+|---|---:|---:|
+| Performance | 76 | 82 |
+| Accessibility | 100 | 99 |
+| Best practices | 100 | 96 |
+| SEO | 100 | 100 |
+| Largest Contentful Paint | 3.1 s | 0.7 s |
+| Cumulative Layout Shift | 0.36 | 0.358 |
+| Total Blocking Time | 50 ms | 10 ms |
+
+### Mobile — PageSpeed Insights baseline
+
+![Actual mobile PageSpeed Insights screenshot, 17 December 2026](evidence/screenshots/pagespeed-mobile-2026-12-17.jpg)
+
+### Desktop — PageSpeed Insights baseline
+
+![Actual desktop PageSpeed Insights screenshot, 17 December 2026](evidence/screenshots/pagespeed-desktop-2026-12-17.jpg)
+
+[Raw lab CSV](evidence/pagespeed/baseline-2026-12-17.csv) · [Screenshot evidence index](evidence/pagespeed/README.md)
+
+Primary performance opportunity: identify layout-shift sources, reserve visual dimensions, optimize image delivery, remove unnecessary CSS and retest without disrupting navigation or forms. Lighthouse SEO 100 checks a limited set of technical factors; it is not an overall ranking score.
+
+## End-to-end workflow
+
+1. Baseline organic performance and index coverage.
+2. Capture sitemap inventory, crawl exclusions and PageSpeed evidence.
+3. Classify URL problems; distinguish intentional exclusion from genuine broken content.
+4. Test redirects, 404 examples, canonical URLs and indexability individually.
+5. Map exact queries to landing pages and protect successful search intent.
+6. Implement narrowly scoped changes and verify public HTML.
+7. Improve focused content, entity clarity, AEO/GEO, schema and internal links.
+8. Implement and retest performance once appropriate safeguards are in place.
+9. Monitor indexing and organic CTR; publish actual final results and independent evidence.
+
+## Next implementation priorities
+
+| Priority | Task | Current status |
+|---|---|---|
+| Critical | Review remaining 75 sitemap-matched unindexed URLs | In progress |
+| Critical | Differentiate development partnership, directory and overlapping developer pages | In progress |
+| Critical | Optimize high-impression, low-CTR landing pages | Two public snippets verified; continue |
+| High | Improve contextual internal linking, direct answers and reference-backed content | Pending implementation |
+| High | Improve layout stability, mobile and desktop performance | Baseline measured; fixes pending |
+| High | Validate site-wide structured data and local/business entity signals | Pending audit |
+| High | Audit independent backlinks and pursue authoritative outreach | Pending |
+| High | Verify indexing, CTR and performance changes after implementation | Pending measurement |
+| High | Complete evidence-backed final case study | Ongoing |
+
+Next milestone: 85–90% estimated readiness after substantial verified progress, not a predicted ranking or timeline.
+
+## Evidence and deliverables
+
+| Artifact | Evidence |
+|---|---|
+| Initial SEO audit | [Initial audit](audits/initial-seo-audit.md) |
+| Technical SEO | [Technical audit](audits/technical-seo-audit.md) |
+| GSC baseline | [Baseline transcription](evidence/google-search-console/baseline.md) |
+| Sitemap inventory | [292 captured entries](evidence/phase-verification-reports/sitemap-inventory-2026-12-17.csv) |
+| Redirect and 404 tests | [Live inspections](evidence/google-search-console/live-url-inspections-2026-12-17.md) |
+| Indexation recovery | [Batch 01](evidence/google-search-console/indexation-recovery-batch-01-2026-12-17.md) · [Batch 02](evidence/google-search-console/indexation-recovery-batch-02-2026-12-17.md) |
+| On-page SEO | [Homepage HTML](evidence/google-search-console/homepage-metadata-live-verification-2026-12-17.md) · [Directory HTML](evidence/google-search-console/developer-directory-metadata-verification-2026-12-17.md) |
+| Keyword research and intent | [Research CSV](keywords/keyword-research.csv) · [Query mapping](audits/query-intent-mapping-2026-12-17.md) |
+| Actual PageSpeed screenshots | [Mobile](evidence/screenshots/pagespeed-mobile-2026-12-17.jpg) · [Desktop](evidence/screenshots/pagespeed-desktop-2026-12-17.jpg) |
+| Change history | [CHANGELOG](CHANGELOG.md) |
+
+## Evidence integrity and portfolio sequence
+
+This case study distinguishes actual screenshots, public HTML verification, transcribed Google reports, estimates, pending actions and measured outcomes. No account details, credentials or private administrative identifiers are included. Historical audit notes describe the baseline at their specific time and are superseded by the later dated evidence above when relevant. No fabricated post-change metrics are included.
+
+SEO-001 zenithdeveloper.com · SEO-002 averagerentalyielddubai.com · **SEO-003 dubaipropertydevelopment.com**
