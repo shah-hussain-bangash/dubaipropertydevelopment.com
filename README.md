@@ -54,7 +54,7 @@ Targets are aspirational and not measured current scores or guarantees of organi
 | Historical 404 examples | All eight triaged; seven live-tested: one recovered at fetch level and six returned 404; one wildcard-like non-content entry classified without live test |
 | Priority indexation recovery | 11/79 historical sitemap-matched URLs individually live-tested, all eleven technically eligible; 68 remaining |
 | Indexing requests | One accepted for the canonical investment article; no newly indexed URLs confirmed |
-| Sitemap inventory | 292 entries across three child sitemaps; not a full HTTP crawl |
+| Sitemap inventory | Historical baseline: 292 entries; current three-child check: 290 entries, password-reset absent; not a full HTTP crawl |
 | Homepage metadata | Updated and confirmed in Google-tested public HTML |
 | Developer directory metadata | Updated and confirmed in Google-tested public HTML; canonical preserved |
 | Keyword differentiation | Three exact queries analyzed, twelve priority metadata updates verified (all twelve Google-tested); partnership, pooled investment, joint venture, buyer, Dubai South builder and development due-diligence intent differentiated |
@@ -208,14 +208,14 @@ Primary performance opportunity: identify layout-shift sources, reserve visual d
 
 ## Utility URL indexability — actual Google index report
 
-Both agent-login and password-reset appear indexed, with historical index/follow robots directives. Agent-login may serve a commercial agent acquisition purpose and is protected pending current page review. Password-reset is a high-priority candidate for noindex and sitemap exclusion after confirming the current functional route. Direct public navigation timed out; no page settings changed and these are not counted in the excluded-URL live-test cohort. [Utility review evidence](evidence/google-search-console/utility-indexability-review-2026-12-17.md).
+Historical Google reports show both agent-login and password-reset indexed. Agent-login remains unchanged pending review. Password-reset has now been updated in WordPress to page-level `follow, noindex`, confirmed in the normal URL's rendered DOM; it is absent from all three child sitemaps (200 + 85 + 5 = 290 listed URLs). Original URL, title and shortcode content retained; a pre-existing shortcode rendering issue needs separate functional review. Google live retest was unavailable and actual index removal is pending. No change to authentication or security settings. This is not part of the 79 unindexed URL recovery cohort. [Historical utility review](evidence/google-search-console/utility-indexability-review-2026-12-17.md) · [Implementation verification](evidence/phase-verification-reports/password-reset-noindex-verification-2026-12-17.md).
 
 ## Next implementation priorities
 
 | Priority | Task | Current status |
 |---|---|---|
 | Critical | Review remaining 68 sitemap-matched unindexed URLs | In progress |
-| High | Utility-page indexability and sitemap cleanup | Two Google index reports verified; password-reset candidate pending current route verification |
+| High | Utility-page indexability and sitemap cleanup | Password-reset noindex implemented and sitemap absence verified; Google retest and removal pending; agent-login review pending |
 | Critical | Differentiate development partnership, directory and overlapping developer pages | In progress |
 | Critical | Optimize high-impression, low-CTR landing pages | Twelve public metadata snippets verified (all twelve Google-tested); continue |
 | High | Improve contextual internal linking, direct answers and reference-backed content | Ten targeted guides implemented; broader work pending |
@@ -250,7 +250,7 @@ Next milestone: 85–90% estimated readiness after substantial verified progress
 | Indexation recovery | [Batch 01](evidence/google-search-console/indexation-recovery-batch-01-2026-12-17.md) · [Batch 02](evidence/google-search-console/indexation-recovery-batch-02-2026-12-17.md) · [Batch 03](evidence/google-search-console/indexation-recovery-batch-03-2026-12-17.md) · [Batch 04](evidence/google-search-console/indexation-recovery-batch-04-2026-12-17.md) · [Batch 05](evidence/google-search-console/indexation-recovery-batch-05-2026-12-17.md) · [Batch 06](evidence/google-search-console/indexation-recovery-batch-06-2026-12-17.md) · [Batch 07](evidence/google-search-console/indexation-recovery-batch-07-2026-12-17.md) · [Batch 08](evidence/google-search-console/indexation-recovery-batch-08-2026-12-17.md) |
 | On-page SEO | [Homepage HTML](evidence/google-search-console/homepage-metadata-live-verification-2026-12-17.md) · [Directory HTML](evidence/google-search-console/developer-directory-metadata-verification-2026-12-17.md) · [Partnership comparison](evidence/google-search-console/development-partnership-on-page-verification-2026-12-17.md) · [Pooled investment and joint venture](evidence/google-search-console/pooled-investment-joint-venture-verification-2026-12-17.md) |
 | Public DOM verification | [Developer risks](evidence/phase-verification-reports/developer-risk-public-verification-2026-12-17.md) · [Dubai South partnerships](evidence/phase-verification-reports/dubai-south-investment-partnerships-public-verification-2026-12-17.md) |
-| Utility URL review | [Indexed agent-login and password-reset](evidence/google-search-console/utility-indexability-review-2026-12-17.md) |
+| Utility URL review | [Historical indexed utility URLs](evidence/google-search-console/utility-indexability-review-2026-12-17.md) · [Password-reset correction and sitemap check](evidence/phase-verification-reports/password-reset-noindex-verification-2026-12-17.md) |
 | Keyword research and intent | [Research CSV](keywords/keyword-research.csv) · [Query mapping](audits/query-intent-mapping-2026-12-17.md) · [Landing-page keyword map](keywords/keyword-mapping.csv) |
 | Actual PageSpeed screenshots | [Mobile](evidence/screenshots/pagespeed-mobile-2026-12-17.jpg) · [Desktop](evidence/screenshots/pagespeed-desktop-2026-12-17.jpg) |
 | Change history | [CHANGELOG](CHANGELOG.md) |
