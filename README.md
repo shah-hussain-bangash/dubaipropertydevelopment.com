@@ -5,6 +5,12 @@
 
 **Last verified:** 17 December 2026 (Dubai). This is an ongoing real-world SEO implementation case study, with an evidence-first workflow. Preserve existing production URLs, layout and business functionality; measure outcomes after Google reprocessing.
 
+## SEO performance dashboard
+
+![Dubai Property Development — complete SEO readiness dashboard, category targets, measured baseline and verified implementation progress, 17 December 2026](evidence/seo-readiness-dashboard-2026-12-17.svg)
+
+[Open full-resolution dashboard](evidence/seo-readiness-dashboard-2026-12-17.svg) · Working SEO estimates, dated measured baselines and verified implementation counts; not a Google-issued overall score.
+
 ## Executive summary
 
 | Metric | Actual observed baseline |
