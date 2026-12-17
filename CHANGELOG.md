@@ -8,3 +8,11 @@
 - Captured full XML inventory and classified historical crawl exclusions.
 - Captured genuine mobile and desktop PageSpeed screenshots and lab metrics.
 - WordPress login required; six live legacy navigation attempts timed out. No production changes or indexing requests.
+
+## 2026-12-17 — Verified public SEO checkpoints and portfolio README
+- Completed live testing of 14 historical redirect-error examples and triaged eight historical 404 examples (seven live-tested, one non-content classification); Google historical report clearance pending.
+- Inspected four priority sitemap-matched unindexed URLs; one accepted indexing request, no new index inclusion confirmed.
+- Verified updated public homepage and developer-directory metadata in Google-tested HTML; retained canonical URLs. See the dated Google Search Console evidence files.
+- Documented query-to-page intent mapping and protected the Top 50 guide's strong search intent.
+- Rebuilt README with measured baseline, explicitly estimated readiness, before-and-after public metadata, genuine mobile/desktop PageSpeed screenshots, evidence links and remaining roadmap.
+- No measured CTR, ranking, indexing or performance gains yet; monitor reprocessing and retest.
