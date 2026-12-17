@@ -80,3 +80,19 @@ Cumulative historical redirect-error assessment: 9 of 14 examples pass the live 
 The first URL has recovered from its earlier live 404 at the Google-fetch level and exposes the intended destination canonical. This test does not independently establish the HTTP redirect response code or chain, Google-selected canonical, actual indexing, or historical report clearance. The download URL is a confirmed live 404; retain its 404 response pending confirmation of a valid replacement and referring links, rather than redirect indiscriminately. No new redirect or indexing request was made in this checkpoint.
 
 Cumulative 404 review: 3 of 8 examples live-tested; one recovered, two still return 404, five examples remain to classify. Historical counts are unchanged until Google updates its report. The 14 historical redirect-error examples remain fully live-tested (14/14).
+
+
+## Remaining historical 404 coverage — 2:36–2:38 PM Dubai
+
+| Public URL | Google live result | Test time |
+|---|---|---|
+| https://dubaipropertydevelopment.com/testing-page/ | Not found (404); crawl allowed; fetch failed; indexing and canonical N/A | 2:36:03 PM |
+| https://dubaipropertydevelopment.com/property_feature/patio/ | Not found (404); crawl allowed; fetch failed; indexing and canonical N/A | 2:36:35 PM |
+| https://dubaipropertydevelopment.com/property_feature/solar-panels/ | Not found (404); crawl allowed; fetch failed; indexing and canonical N/A | 2:37:38 PM |
+| https://dubaipropertydevelopment.com/property_feature/furnished-floors/ | Not found (404); crawl allowed; fetch failed; indexing and canonical N/A | 2:38:10 PM |
+
+Historical GSC discovery for solar-panels lists /property/farm-house-in-los-angeles/ and /property/modern-villa-in-nyc/ as referring pages; furnished-floors lists /property/modern-villa-in-nyc/. These are historical discovery signals, not evidence of current live links. Review whether they are obsolete theme/demo listings before changing them. No redirects added to the confirmed missing URLs without a verified relevant replacement. If intentionally retired, retain 404 and remove residual internal links and sitemap references if present.
+
+The remaining historical entry, reported as a wildcard-like plugin-resource path, is classified as non-content rather than a candidate landing page. Not live-tested; no access or redirect change recommended for the entire path. Review the origin of the literal reference without probing plugin files. Do not apply a broad redirect.
+
+Coverage: 7/8 historical 404 examples live-tested (1 recovered at Google fetch level, 6 remain 404); 1 non-content example classified without live test. All eight triaged; historical Google report clearance and individual referral cleanup remain outstanding. No new production changes or indexing requests in this batch.
