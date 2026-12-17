@@ -1,0 +1,19 @@
+# Live URL inspection checkpoint — 17 December 2026
+Google Search Console, Google Inspection Tool smartphone. Times are Dubai local time. This report contains search inspection metrics for public URLs only; no account identifiers, session URLs, tokens or private administration observations.
+
+| Public URL | Stored Google index result | Live result | Observed time |
+|---|---|---|---|
+| https://dubaipropertydevelopment.com/top-property-developers-in-dubai | Redirect error; URL not indexed | Available to Google; fetch successful; crawl and indexing allowed; canonical https://dubaipropertydevelopment.com/top-property-developers-in-dubai/; 1 valid breadcrumb item | 12:54:39 PM |
+| https://dubaipropertydevelopment.com/why-dubai-real-estate-top-global-investment/ | Not found (404) | Not available to Google; page fetch failed: Not found (404); crawl allowed; indexing N/A | 12:56:15 PM |
+| https://dubaipropertydevelopment.com/why-invest-in-dubai-real-estate/ | Crawled – currently not indexed; last crawl December 14; fetch successful; indexing allowed; no referring page detected | Available to Google; fetch successful; crawl and indexing allowed; self canonical; 1 valid breadcrumb item | 12:57:16 PM |
+
+The guide's rendered title is “7 Key Reasons Why Invest In Dubai Real Estate”. A later live retest of the old 404 URL returned a generic Search Console error advising retry in a few hours, rather than a current page result. Therefore no post-fix success is verified. No indexing or validation requests submitted. The historical report and the live inspection are different measurements.
+
+## Next actions
+- Test the remaining 13 redirect examples and 7 404 examples before changing URL behavior. The first old redirect-error URL is live-fetchable; its stored GSC status may be stale.
+- Retest the old missing investment article and verify the final destination before claiming resolution.
+- Improve the guide's unique content and editorial internal linking; live indexability does not establish inclusion in Google's index.
+- Prioritize the 79 sitemap-matching URLs among 190 historically crawled-not-indexed examples. Review intentional asset, feed and utility exclusions separately.
+- Retest performance only after layout shift and other priority fixes. Prior Lighthouse scores remain mobile 76 and desktop 82, not new measurements.
+
+This is a text record of actual Search Console UI results, not an exported screenshot; no new ranking outcomes claimed.
