@@ -1,2 +1,6 @@
 # Technical SEO audit
-Pending full site crawl and authorized implementation; see initial audit for public homepage findings.
+Status: pending — not implemented or verified.
+
+Planned scope: Full sitemap inventory, HTTP codes, canonicals, redirects, noindex and broken links. Initial GSC exclusions in initial-seo-audit.md.
+
+Record baseline, changes, dates, live verification URLs and before/after outcomes here after execution.

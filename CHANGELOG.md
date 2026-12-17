@@ -1,6 +1,5 @@
 # Changelog
 ## 2026-12-17 — Phase 1/2 kickoff
-- Inspected public homepage and identified WordPress platform.
-- Initialized repository structure and pending templates.
-- Restricted analytics excluded pending publication approval.
+- Captured partial GSC and homepage baseline.
+- Initialized evidence-first repository structure, pending templates, keyword observations and performance CSV.
 - No website implementation yet.

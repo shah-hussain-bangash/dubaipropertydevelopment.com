@@ -4,12 +4,19 @@
 End-to-end SEO, AEO, GEO and performance case study for Dubai property development. Preserve existing production website and business functionality. Document verified changes, not hypothetical outcomes.
 
 ## Baseline — 17 December 2026
-Public homepage inspection completed; restricted analytics are not published pending authorization.
+| Metric | Verified baseline |
+|---|---:|
+| Organic clicks (3 months) | 538 |
+| Impressions | 130,005 |
+| CTR | 0.4% |
+| Average position | 35.7 |
+| Indexed / known URLs | 205 / 625 |
+| Sitemap discovered URLs | 289 |
 
-[Initial audit](audits/initial-seo-audit.md) · [Search Console baseline](evidence/google-search-console/baseline.md) · [Changelog](CHANGELOG.md)
+[Initial audit](audits/initial-seo-audit.md) · [Search Console baseline](evidence/google-search-console/baseline.md) · [Keyword observations](keywords/keyword-research.csv) · [Changelog](CHANGELOG.md)
 
 ### Phase status
-- Phase 1: public homepage baseline captured; full crawl, permissions, PageSpeed, backlinks and mobile QA pending.
+- Phase 1: partial baseline captured; full crawl, permissions, PageSpeed, backlinks and mobile QA pending.
 - Phase 2: repository initialized with evidence-first structure.
 - Phases 3–17: pending implementation and verification.
 - Production changes: none.

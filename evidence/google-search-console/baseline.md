@@ -1,2 +1,2 @@
-# Search Console baseline
-Restricted analytics withheld pending explicit permission for public disclosure.
+# Verified GSC baseline
+Observed 17 December 2026 in the authenticated URL-prefix property. Transcribed figures, not a screenshot. See [initial audit](../../audits/initial-seo-audit.md). Performance: 538 clicks, 130005 impressions, CTR 0.4%, average position 35.7 over Sep 16–Dec 15. Indexing: 205 indexed, 420 excluded. Sitemap: Success, 289 discovered pages, last read Dec 16. Account details deliberately omitted.
