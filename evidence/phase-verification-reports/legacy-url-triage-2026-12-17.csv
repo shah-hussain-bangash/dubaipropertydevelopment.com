@@ -1,0 +1,23 @@
+historical_category,public_url,sitemap_exact_or_slash_match,current_status
+redirect-error,https://dubaipropertydevelopment.com/madinat-jumeirah,yes,browser navigation timed out - unknown
+redirect-error,https://dubaipropertydevelopment.com/dubai-real-estate-opportunities,yes,browser navigation timed out - unknown
+redirect-error,https://dubaipropertydevelopment.com/off-plan-projects,yes,browser navigation timed out - unknown
+redirect-error,https://dubaipropertydevelopment.com/dubai-luxury-affordable-properties,yes,browser navigation timed out - unknown
+redirect-error,https://dubaipropertydevelopment.com/pool-property-investment-guide,yes,browser navigation timed out - unknown
+redirect-error,https://dubaipropertydevelopment.com/top-property-developers-in-dubai,yes,browser navigation timed out - unknown
+redirect-error,https://dubaipropertydevelopment.com/looking-for-job-in-dubai,yes,not live-tested
+redirect-error,https://dubaipropertydevelopment.com/best-time-dubai-property,yes,not live-tested
+redirect-error,https://dubaipropertydevelopment.com/majid-al-futtaim,yes,not live-tested
+redirect-error,https://dubaipropertydevelopment.com/sobha-sky-park,yes,not live-tested
+redirect-error,https://dubaipropertydevelopment.com/best-cryptocurrency-invest,yes,not live-tested
+redirect-error,https://dubaipropertydevelopment.com/real-estate-developers-in-dubai,yes,not live-tested
+redirect-error,https://dubaipropertydevelopment.com/top-10-developers-in-dubai,yes,not live-tested
+redirect-error,https://dubaipropertydevelopment.com/pool-investment-in-dubai/,no,not live-tested
+404,https://dubaipropertydevelopment.com/download/,no,not live-tested
+404,https://dubaipropertydevelopment.com/testing-page/,no,not live-tested
+404,https://dubaipropertydevelopment.com/wp-content/plugins/*,no,not live-tested
+404,https://dubaipropertydevelopment.com/property_feature/natural-light/,no,not live-tested
+404,https://dubaipropertydevelopment.com/why-dubai-real-estate-top-global-investment/,no,not live-tested
+404,https://dubaipropertydevelopment.com/property_feature/patio/,no,not live-tested
+404,https://dubaipropertydevelopment.com/property_feature/solar-panels/,no,not live-tested
+404,https://dubaipropertydevelopment.com/property_feature/furnished-floors/,no,not live-tested

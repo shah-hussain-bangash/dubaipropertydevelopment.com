@@ -29,3 +29,6 @@ SEO-001 zenithdeveloper.com · SEO-002 averagerentalyielddubai.com · SEO-003 du
 
 ### Evidence integrity
 Only real observations are reported. Sensitive account identifiers, credentials and customer data excluded. Screenshots and live tests to be added when captured. Pending files explicitly identify future work.
+
+## Technical audit checkpoint — 17 December 2026
+Live sitemap inventory: 292 URL entries across three child sitemaps. Historical crawl exclusions categorized; individual status tests still pending. Public Lighthouse homepage scores: mobile performance 76, desktop 82; SEO 100 both. WordPress login required for implementation. [Audit report](audits/technical-seo-audit.md) · [XML inventory](evidence/phase-verification-reports/sitemap-inventory-2026-12-17.csv) · [Actual screenshots and lab data](evidence/pagespeed/README.md).
