@@ -53,3 +53,15 @@ The second URL was absent from the earlier exact/slash-match XML sitemap invento
 | https://dubaipropertydevelopment.com/best-time-dubai-property | Redirect error | Available to Google; page fetch successful; crawl and indexing allowed; declared canonical https://dubaipropertydevelopment.com/best-time-dubai-property/; 1 valid breadcrumb item | 1:38:36 PM |
 
 Cumulative historical redirect-error assessment: 9 of 14 examples pass the live Googlebot fetch; 5 remain. No new redirects or indexing requests performed. The jobs page warrants later topical relevance review; no production alteration is justified solely by the live inspection. Google index inclusion and historical report clearance are unconfirmed.
+
+## Final historical redirect-error follow-up — 2:05–2:10 PM Dubai
+
+| Public URL | Historical index result | Live Googlebot verdict | Test time |
+|---|---|---|---|
+| https://dubaipropertydevelopment.com/majid-al-futtaim | Redirect error | Available to Google; page fetch successful; crawl and indexing allowed; declared canonical https://dubaipropertydevelopment.com/majid-al-futtaim/; 1 valid breadcrumb item | 2:05:13 PM |
+| https://dubaipropertydevelopment.com/sobha-sky-park | Redirect error | Available to Google; page fetch successful; crawl and indexing allowed; declared canonical https://dubaipropertydevelopment.com/sobha-sky-park/; 1 valid breadcrumb item | 2:06:29 PM |
+| https://dubaipropertydevelopment.com/real-estate-developers-in-dubai | Redirect error | Available to Google; page fetch successful; crawl and indexing allowed; declared canonical https://dubaipropertydevelopment.com/real-estate-developers-in-dubai/; 1 valid breadcrumb item | 2:07:27 PM |
+| https://dubaipropertydevelopment.com/top-10-developers-in-dubai | Redirect error | Available to Google; page fetch successful; crawl and indexing allowed; declared canonical https://dubaipropertydevelopment.com/top-10-developers-in-dubai/; 1 valid breadcrumb item | 2:08:40 PM |
+| https://dubaipropertydevelopment.com/best-cryptocurrency-invest | Redirect error | Available to Google; page fetch successful; crawl and indexing allowed; declared canonical https://dubaipropertydevelopment.com/best-cryptocurrency-invest/; 1 valid breadcrumb item | 2:10:05 PM |
+
+**Historical redirect-error live-test coverage: 14/14.** All fourteen original examples returned a successful live Googlebot fetch and permitted indexing at their individual test times. This does not establish HTTP chain details, actual index inclusion, Google-selected canonical, or removal of the historical error count. No new redirects or indexing requests were made during this batch. The cryptocurrency article warrants later topical relevance assessment; the two developer-list URLs warrant search-intent and canonical review. Next: investigate remaining 404 examples, confirm prior 301 retest and review search performance for competing landing pages.
