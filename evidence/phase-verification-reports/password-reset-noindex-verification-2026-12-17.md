@@ -32,9 +32,9 @@ The earlier 292-entry inventory remains a historical baseline. No attribution of
 
 ## Limitations and follow-up
 
-- Google Search Console post-change live inspection could not be completed in the connected session. Actual removal from Google's index is not established.
+- The immediate post-change Google test was initially unavailable; a later live test at 5:12:04 PM Dubai confirmed successful fetch, crawling allowed, and indexing disallowed specifically due to noindex in the robots meta tag. Actual index removal is not established. [Google follow-up](../google-search-console/utility-indexability-followup-2026-12-17.md).
 - The page already displayed its unrendered password-reset shortcode before the SEO change, and this remained unchanged. No reset email or end-to-end authentication test was performed. This is a separate functional issue requiring investigation.
 - No access/security settings, shortcode content, or global robots settings were modified.
 - Agent-login was not changed pending review of its landing-page purpose.
 - This utility URL was historically indexed, not part of the 79 unindexed URL recovery cohort. Progress remains 11/79 tested, 68 remaining.
-- Evidence format: direct observation transcription, not a new screenshot or Google test. No new rankings, CTR or SEO readiness scores are claimed.
+- Evidence format: direct observation transcription, supplemented by the later Google live-test transcription; no new screenshot. No new rankings, CTR or SEO readiness scores are claimed.
