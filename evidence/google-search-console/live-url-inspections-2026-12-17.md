@@ -26,3 +26,12 @@ This is a text record of actual Search Console UI results, not an exported scree
 | https://dubaipropertydevelopment.com/dubai-real-estate-opportunities | Redirect error | Available to Google; page fetch successful; crawl allowed Yes; indexing allowed Yes; canonical https://dubaipropertydevelopment.com/dubai-real-estate-opportunities/; 1 valid breadcrumb item | 1:10:54 PM |
 
 Cumulative historical redirect-error review: 3 of 14 examples now live-fetchable and indexable, 11 remaining to test. No additional redirection rules or indexing requests made during this follow-up. The investment article's previous post-change live-test error advised retry in a few hours, so it was not retried immediately. This does not confirm Google indexing or historical report clearance.
+
+## Follow-up live tests — 1:20–1:23 PM Dubai
+
+| Public URL | Historical index result | Live Googlebot verdict | Test time |
+|---|---|---|---|
+| https://dubaipropertydevelopment.com/off-plan-projects | Redirect error | Available to Google; fetch successful; crawling allowed Yes; indexing allowed Yes; canonical https://dubaipropertydevelopment.com/off-plan-projects/; 1 valid breadcrumb item | 1:20:54 PM |
+| https://dubaipropertydevelopment.com/dubai-luxury-affordable-properties | Redirect error | Available to Google; fetch successful; crawling allowed Yes; indexing allowed Yes; canonical https://dubaipropertydevelopment.com/dubai-luxury-affordable-properties/; 1 valid breadcrumb item | 1:22:29 PM |
+
+Cumulative redirect-error review: 5 of 14 historical examples now pass a Google live fetch; 9 remain to be tested. No new redirect or index request made in this checkpoint. Actual Google index inclusion and report clearance are not yet confirmed.
