@@ -17,3 +17,12 @@ The guide's rendered title is “7 Key Reasons Why Invest In Dubai Real Estate�
 - Retest performance only after layout shift and other priority fixes. Prior Lighthouse scores remain mobile 76 and desktop 82, not new measurements.
 
 This is a text record of actual Search Console UI results, not an exported screenshot; no new ranking outcomes claimed.
+
+## Follow-up live tests — 1:09–1:11 PM Dubai
+
+| Public URL | Historical index result | Live Googlebot verdict | Test time |
+|---|---|---|---|
+| https://dubaipropertydevelopment.com/madinat-jumeirah | Redirect error | Available to Google; page fetch successful; crawl allowed Yes; indexing allowed Yes; canonical https://dubaipropertydevelopment.com/madinat-jumeirah/; 1 valid breadcrumb item | 1:09:17 PM |
+| https://dubaipropertydevelopment.com/dubai-real-estate-opportunities | Redirect error | Available to Google; page fetch successful; crawl allowed Yes; indexing allowed Yes; canonical https://dubaipropertydevelopment.com/dubai-real-estate-opportunities/; 1 valid breadcrumb item | 1:10:54 PM |
+
+Cumulative historical redirect-error review: 3 of 14 examples now live-fetchable and indexable, 11 remaining to test. No additional redirection rules or indexing requests made during this follow-up. The investment article's previous post-change live-test error advised retry in a few hours, so it was not retried immediately. This does not confirm Google indexing or historical report clearance.
