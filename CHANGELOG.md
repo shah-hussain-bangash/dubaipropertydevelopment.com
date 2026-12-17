@@ -27,3 +27,8 @@
 - Google live inspection confirmed password-reset excluded by noindex, crawl allowed and successful fetch. Actual index removal remains pending.
 - User-dashboard historical inspection confirms page with redirect, not indexed; no production change.
 - [Google follow-up evidence](evidence/google-search-console/utility-indexability-followup-2026-12-17.md).
+
+## 2026-12-17 — Utility index status batch 02
+- Inspected seven additional Google historical index reports, completing ten utility candidate status reviews.
+- Preserved indexed developer dashboard pending commercial fit review; four routes unknown to Google and two crawled-not-indexed. No configuration changes, live tests or new index inclusions.
+- [Actual verification](evidence/google-search-console/utility-indexability-batch-02-2026-12-17.md).
