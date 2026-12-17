@@ -16,3 +16,9 @@
 - Documented query-to-page intent mapping and protected the Top 50 guide's strong search intent.
 - Rebuilt README with measured baseline, explicitly estimated readiness, before-and-after public metadata, genuine mobile/desktop PageSpeed screenshots, evidence links and remaining roadmap.
 - No measured CTR, ranking, indexing or performance gains yet; monitor reprocessing and retest.
+
+## 2026-12-17 — Utility page SEO correction
+- Set password-reset page-level robots to noindex; verified rendered `follow, noindex` and absence from all three child sitemaps (290 total listed URLs).
+- Preserved title, URL, shortcode and authentication settings; pre-existing raw shortcode rendering requires separate investigation.
+- Google live retest unavailable; actual index removal pending. Priority recovery queue remains 11/79 individually tested.
+- [Verification report](evidence/phase-verification-reports/password-reset-noindex-verification-2026-12-17.md).
