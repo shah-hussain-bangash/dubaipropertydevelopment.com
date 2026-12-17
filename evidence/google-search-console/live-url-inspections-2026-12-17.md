@@ -35,3 +35,12 @@ Cumulative historical redirect-error review: 3 of 14 examples now live-fetchable
 | https://dubaipropertydevelopment.com/dubai-luxury-affordable-properties | Redirect error | Available to Google; fetch successful; crawling allowed Yes; indexing allowed Yes; canonical https://dubaipropertydevelopment.com/dubai-luxury-affordable-properties/; 1 valid breadcrumb item | 1:22:29 PM |
 
 Cumulative redirect-error review: 5 of 14 historical examples now pass a Google live fetch; 9 remain to be tested. No new redirect or index request made in this checkpoint. Actual Google index inclusion and report clearance are not yet confirmed.
+
+## Follow-up live tests — 1:26–1:29 PM Dubai
+
+| Public URL | Historical index result | Live Googlebot verdict | Test time |
+|---|---|---|---|
+| https://dubaipropertydevelopment.com/pool-property-investment-guide | Redirect error | Available to Google; page fetch successful; crawl and indexing allowed; declared canonical https://dubaipropertydevelopment.com/pool-property-investment-guide/; 1 valid breadcrumb item | 1:26:51 PM |
+| https://dubaipropertydevelopment.com/pool-investment-in-dubai/ | Redirect error | Available to Google; page fetch successful; crawl and indexing allowed; declared canonical https://dubaipropertydevelopment.com/pool-investment-in-dubai-for-high-roi/; 1 valid breadcrumb item | 1:29:01 PM |
+
+The second URL was absent from the earlier exact/slash-match XML sitemap inventory and declares a different canonical. Inspect the canonical destination and assess existing URL behavior and search intent before changing redirects or sitemap entries. Live inspection establishes accessibility, not HTTP redirect status or Google-selected canonical. No new rules or indexing requests were made. Cumulative historical redirect error review: 7 of 14 examples now pass live Googlebot fetch, 7 remain.
