@@ -192,6 +192,17 @@ Primary performance opportunity: identify layout-shift sources, reserve visual d
 | High | Verify indexing, CTR and performance changes after implementation | Pending measurement |
 | High | Complete evidence-backed final case study | Ongoing |
 
+### Pending landing-page intent queue (not published)
+
+| Priority URL | Assigned editorial intent | Status |
+|---|---|---|
+| /risk-of-developer/ | Developer credibility, project and contractual risk checks | [Source-backed implementation prepared](implementation/risk-of-developer-prepared-2026-12-17.md); access blocked |
+| /investment-partnerships-dubai-south/ | Location-specific partnership evaluation | Planned; verify content before editing |
+| /dubai-property-market-analysis/ | Dated market evidence, transaction trends and methodology | Planned; verify current sources before editing |
+| /benefits-of-real-estate-investment/ | Balanced investment objectives, potential benefits and trade-offs | Planned; verify content before editing |
+
+[Expanded keyword map](keywords/keyword-mapping.csv) distinguishes observed Google queries, editorial targets on verified pages, and provisional targets. Proposed keywords are not measured keyword volume, query rankings or proof of resolved cannibalization. WordPress and Google Search Console connection unavailable at this checkpoint; no website changes or extra inspections counted.
+
 Next milestone: 85–90% estimated readiness after substantial verified progress, not a predicted ranking or timeline.
 
 ## Evidence and deliverables
@@ -205,7 +216,7 @@ Next milestone: 85–90% estimated readiness after substantial verified progress
 | Redirect and 404 tests | [Live inspections](evidence/google-search-console/live-url-inspections-2026-12-17.md) |
 | Indexation recovery | [Batch 01](evidence/google-search-console/indexation-recovery-batch-01-2026-12-17.md) · [Batch 02](evidence/google-search-console/indexation-recovery-batch-02-2026-12-17.md) · [Batch 03](evidence/google-search-console/indexation-recovery-batch-03-2026-12-17.md) · [Batch 04](evidence/google-search-console/indexation-recovery-batch-04-2026-12-17.md) · [Batch 05](evidence/google-search-console/indexation-recovery-batch-05-2026-12-17.md) |
 | On-page SEO | [Homepage HTML](evidence/google-search-console/homepage-metadata-live-verification-2026-12-17.md) · [Directory HTML](evidence/google-search-console/developer-directory-metadata-verification-2026-12-17.md) · [Partnership comparison](evidence/google-search-console/development-partnership-on-page-verification-2026-12-17.md) · [Pooled investment and joint venture](evidence/google-search-console/pooled-investment-joint-venture-verification-2026-12-17.md) |
-| Keyword research and intent | [Research CSV](keywords/keyword-research.csv) · [Query mapping](audits/query-intent-mapping-2026-12-17.md) |
+| Keyword research and intent | [Research CSV](keywords/keyword-research.csv) · [Query mapping](audits/query-intent-mapping-2026-12-17.md) · [Landing-page keyword map](keywords/keyword-mapping.csv) |
 | Actual PageSpeed screenshots | [Mobile](evidence/screenshots/pagespeed-mobile-2026-12-17.jpg) · [Desktop](evidence/screenshots/pagespeed-desktop-2026-12-17.jpg) |
 | Change history | [CHANGELOG](CHANGELOG.md) |
 
