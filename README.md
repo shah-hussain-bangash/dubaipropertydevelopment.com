@@ -34,7 +34,7 @@ See [initial audit](audits/initial-seo-audit.md), [GSC baseline](evidence/google
 | Area | Working estimate | Aspirational target | Key qualification |
 |---|---:|---:|---|
 | Technical SEO | 75% | 100% | Individual crawl/indexability recovery remains |
-| On-page SEO | 82% | 98% | Eight priority public metadata updates verified |
+| On-page SEO | 82% | 98% | Nine priority public metadata updates verified (eight Google-tested; one public DOM) |
 | Content SEO | 74% | 95% | Overlapping developer and investment articles |
 | AEO | 70% | 95% | Direct-answer content needs broader implementation |
 | GEO | 68% | 95% | Entity clarity, sources, and content differentiation remain |
@@ -57,9 +57,9 @@ Targets are aspirational and not measured current scores or guarantees of organi
 | Sitemap inventory | 292 entries across three child sitemaps; not a full HTTP crawl |
 | Homepage metadata | Updated and confirmed in Google-tested public HTML |
 | Developer directory metadata | Updated and confirmed in Google-tested public HTML; canonical preserved |
-| Keyword differentiation | Three exact queries analyzed, eight priority metadata updates verified; partnership, pooled investment, joint venture, buyer, Dubai South builder and development due-diligence intent differentiated |
+| Keyword differentiation | Three exact queries analyzed, nine priority metadata updates verified (eight Google-tested; one public DOM); partnership, pooled investment, joint venture, buyer, Dubai South builder and development due-diligence intent differentiated |
 | PageSpeed | Mobile/desktop baseline captured; performance fixes and post-change retest pending |
-| AEO, GEO, internal linking | Six targeted direct-answer introductions, four updated comparison/evaluation headings and thirteen contextual internal links verified across six guides; broader implementation pending |
+| AEO, GEO, internal linking | Seven targeted direct-answer introductions, six updated/added headings and fifteen new contextual internal links verified across seven guides; broader implementation pending |
 
 **Indexation cohort:** The historical GSC report identifies 190 crawled-currently-not-indexed URLs: 97 page/other, 42 AJAX endpoints, 31 assets, 17 query variants, 2 feeds, 1 taxonomy. 79 exact sitemap matches across the cohort are the priority review queue, not an additional category. The historical figures still need Google report reprocessing; the live tests do not prove Google index inclusion.
 
@@ -121,6 +121,12 @@ Both guides were already indexed, so these are not recovered unindexed URLs. No 
 - **Meta description:** Evaluate Dubai real estate development investments using project feasibility, capital requirements, cost assumptions, delivery milestones, risks and exit plans.
 - **Verification:** Crawled-currently-not-indexed historically; initial live test at 4:06 PM and successful retry post-change at 4:09 PM Dubai confirm successful fetch, indexing eligibility, self-canonical, updated metadata and one valid breadcrumb. Public H2, direct answer, four-part checklist, risk wording and three contextual links verified. Existing H1, URL and commercial offer retained.
 - [Public page](https://dubaipropertydevelopment.com/real-estate-development-investment/) · [Indexation recovery batch 05](evidence/google-search-console/indexation-recovery-batch-05-2026-12-17.md)
+
+### Risk of Developer — credibility, project and contract risk intent
+- **After:** Dubai Property Developer Risks | Due Diligence Guide
+- **Meta description:** Learn how to assess Dubai property developer risks, verify project registration, review construction progress and evaluate payment and contract terms.
+- **Verification:** Published standard WordPress content and checked final rendered DOM: two new H2s, direct definition, five-point checklist, official DLD link and two additional internal links. Original paragraph and original two links preserved without duplicates. Metadata and self-canonical verified in normal page view. Google live test, signed-out check and actual index inclusion remain pending.
+- [Public page](https://dubaipropertydevelopment.com/risk-of-developer/) · [Public verification](evidence/phase-verification-reports/developer-risk-public-verification-2026-12-17.md)
 
 No ranking, snippet appearance, CTR gain or indexing gain is claimed yet. The homepage recrawl request was rejected due to the daily quota; no new directory request was made. The stronger Top 50 guide's existing URL and content are protected.
 
@@ -184,8 +190,8 @@ Primary performance opportunity: identify layout-shift sources, reserve visual d
 |---|---|---|
 | Critical | Review remaining 72 sitemap-matched unindexed URLs | In progress |
 | Critical | Differentiate development partnership, directory and overlapping developer pages | In progress |
-| Critical | Optimize high-impression, low-CTR landing pages | Eight public snippets verified; continue |
-| High | Improve contextual internal linking, direct answers and reference-backed content | Six targeted guides implemented; broader work pending |
+| Critical | Optimize high-impression, low-CTR landing pages | Nine public metadata snippets verified (eight Google-tested); continue |
+| High | Improve contextual internal linking, direct answers and reference-backed content | Seven targeted guides implemented; broader work pending |
 | High | Improve layout stability, mobile and desktop performance | Baseline measured; fixes pending |
 | High | Validate site-wide structured data and local/business entity signals | Pending audit |
 | High | Audit independent backlinks and pursue authoritative outreach | Pending |
@@ -196,12 +202,12 @@ Primary performance opportunity: identify layout-shift sources, reserve visual d
 
 | Priority URL | Assigned editorial intent | Status |
 |---|---|---|
-| /risk-of-developer/ | Developer credibility, project and contractual risk checks | [Source-backed implementation prepared](implementation/risk-of-developer-prepared-2026-12-17.md); access blocked |
+| /risk-of-developer/ | Developer credibility, project and contractual risk checks | [Published and public-verified](evidence/phase-verification-reports/developer-risk-public-verification-2026-12-17.md); Google live inspection pending |
 | /investment-partnerships-dubai-south/ | Location-specific partnership evaluation | Planned; verify content before editing |
 | /dubai-property-market-analysis/ | Dated market evidence, transaction trends and methodology | Planned; verify current sources before editing |
 | /benefits-of-real-estate-investment/ | Balanced investment objectives, potential benefits and trade-offs | Planned; verify content before editing |
 
-[Expanded keyword map](keywords/keyword-mapping.csv) distinguishes observed Google queries, editorial targets on verified pages, and provisional targets. Proposed keywords are not measured keyword volume, query rankings or proof of resolved cannibalization. WordPress and Google Search Console connection unavailable at this checkpoint; no website changes or extra inspections counted.
+[Expanded keyword map](keywords/keyword-mapping.csv) distinguishes observed Google queries, editorial targets on verified pages, and provisional targets. Proposed keywords are not measured keyword volume, query rankings or proof of resolved cannibalization. WordPress access restored and developer risk guide published. Google Search Console individual live test is still pending; no extra inspection counted. Intermittent Cloudflare 520 errors were observed and public verification succeeded after retry.
 
 Next milestone: 85–90% estimated readiness after substantial verified progress, not a predicted ranking or timeline.
 
