@@ -68,3 +68,15 @@ Cumulative historical redirect-error assessment: 9 of 14 examples pass the live 
 
 ## 404 verification — 2:12:54 PM Dubai
 - https://dubaipropertydevelopment.com/property_feature/natural-light/ — stored Google index result Not found (404); live test also Not found (404). Crawl allowed Yes, page fetch failed, indexing N/A, canonical N/A. This is a property-feature archive not found in earlier XML inventory. No redirect made: first establish whether taxonomy is intentionally retired or has a genuinely equivalent replacement and inbound/internal links. Six other historical 404 examples remain untested and previously repaired investment article still requires a successful post-change verification.
+
+
+## Follow-up on historical 404 examples — 2:23–2:25 PM Dubai
+
+| Public URL | Historical Google status | Live Google inspection | Time (Dubai) |
+|---|---|---|---|
+| https://dubaipropertydevelopment.com/why-dubai-real-estate-top-global-investment/ | Not found (404) | URL available to Google; successful page fetch; crawl allowed Yes; indexing allowed Yes; declared canonical https://dubaipropertydevelopment.com/why-invest-in-dubai-real-estate/; one valid breadcrumb item | 2:23:58 PM |
+| https://dubaipropertydevelopment.com/download/ | Not found (404) | URL not available to Google; live page cannot be indexed: Not found (404); crawl allowed Yes; page fetch failed; indexing and canonical N/A | 2:25:24 PM |
+
+The first URL has recovered from its earlier live 404 at the Google-fetch level and exposes the intended destination canonical. This test does not independently establish the HTTP redirect response code or chain, Google-selected canonical, actual indexing, or historical report clearance. The download URL is a confirmed live 404; retain its 404 response pending confirmation of a valid replacement and referring links, rather than redirect indiscriminately. No new redirect or indexing request was made in this checkpoint.
+
+Cumulative 404 review: 3 of 8 examples live-tested; one recovered, two still return 404, five examples remain to classify. Historical counts are unchanged until Google updates its report. The 14 historical redirect-error examples remain fully live-tested (14/14).
