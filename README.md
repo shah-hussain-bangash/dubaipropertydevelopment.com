@@ -34,7 +34,7 @@ See [initial audit](audits/initial-seo-audit.md), [GSC baseline](evidence/google
 | Area | Working estimate | Aspirational target | Key qualification |
 |---|---:|---:|---|
 | Technical SEO | 75% | 100% | Individual crawl/indexability recovery remains |
-| On-page SEO | 82% | 98% | Five priority public metadata updates verified |
+| On-page SEO | 82% | 98% | Six priority public metadata updates verified |
 | Content SEO | 74% | 95% | Overlapping developer and investment articles |
 | AEO | 70% | 95% | Direct-answer content needs broader implementation |
 | GEO | 68% | 95% | Entity clarity, sources, and content differentiation remain |
@@ -52,18 +52,18 @@ Targets are aspirational and not measured current scores or guarantees of organi
 |---|---|
 | Historical redirect errors | 14/14 examples pass individual Google live fetch tests; historical report clearance and exact HTTP chains are not yet confirmed |
 | Historical 404 examples | All eight triaged; seven live-tested: one recovered at fetch level and six returned 404; one wildcard-like non-content entry classified without live test |
-| Priority indexation recovery | 4/79 historical sitemap-matched URLs individually live-tested, all four technically eligible; 75 remaining |
+| Priority indexation recovery | 5/79 historical sitemap-matched URLs individually live-tested, all five technically eligible; 74 remaining |
 | Indexing requests | One accepted for the canonical investment article; no newly indexed URLs confirmed |
 | Sitemap inventory | 292 entries across three child sitemaps; not a full HTTP crawl |
 | Homepage metadata | Updated and confirmed in Google-tested public HTML |
 | Developer directory metadata | Updated and confirmed in Google-tested public HTML; canonical preserved |
-| Keyword differentiation | Three exact queries analyzed, five priority metadata updates verified; partnership, pooled investment and joint venture content differentiated |
+| Keyword differentiation | Three exact queries analyzed, six priority metadata updates verified; partnership, pooled investment and joint venture content differentiated |
 | PageSpeed | Mobile/desktop baseline captured; performance fixes and post-change retest pending |
-| AEO, GEO, internal linking | Three targeted direct-answer introductions, two comparison headings and six contextual links verified across three guides; broader implementation pending |
+| AEO, GEO, internal linking | Four targeted direct-answer introductions, two comparison headings and eight contextual links verified across four guides; broader implementation pending |
 
 **Indexation cohort:** The historical GSC report identifies 190 crawled-currently-not-indexed URLs: 97 page/other, 42 AJAX endpoints, 31 assets, 17 query variants, 2 feeds, 1 taxonomy. 79 exact sitemap matches across the cohort are the priority review queue, not an additional category. The historical figures still need Google report reprocessing; the live tests do not prove Google index inclusion.
 
-[Live redirect and 404 evidence](evidence/google-search-console/live-url-inspections-2026-12-17.md) · [Indexation priorities](audits/indexation-recovery-priorities-2026-12-17.md) · [Batch 01](evidence/google-search-console/indexation-recovery-batch-01-2026-12-17.md) · [Batch 02](evidence/google-search-console/indexation-recovery-batch-02-2026-12-17.md)
+[Live redirect and 404 evidence](evidence/google-search-console/live-url-inspections-2026-12-17.md) · [Indexation priorities](audits/indexation-recovery-priorities-2026-12-17.md) · [Batch 01](evidence/google-search-console/indexation-recovery-batch-01-2026-12-17.md) · [Batch 02](evidence/google-search-console/indexation-recovery-batch-02-2026-12-17.md) · [Batch 03](evidence/google-search-console/indexation-recovery-batch-03-2026-12-17.md)
 
 ## Before-and-after: public on-page implementation
 
@@ -103,6 +103,12 @@ Targets are aspirational and not measured current scores or guarantees of organi
 - [Live page](https://dubaipropertydevelopment.com/jointventureindubaipropertydevelopment/) · [Verification evidence](evidence/google-search-console/pooled-investment-joint-venture-verification-2026-12-17.md)
 
 Both guides were already indexed, so these are not recovered unindexed URLs. No new indexing requests or comprehensive investment-claim reviews were completed.
+
+### First-time buyer guide — buyer preparation intent
+- **After:** First-Time Property Buyer In Dubai | Buyer Checklist
+- **Meta description:** Prepare for your first Dubai property purchase with a checklist covering budget, property type, developer checks, fees and purchase documents.
+- **Verification:** Google indexed inspection confirmed crawled-currently-not-indexed. Pre-change live test at 3:52 PM and post-change test at 3:55 PM Dubai both passed; post-change tested HTML confirmed new metadata and preserved canonical. Four-item checklist and two contextual links were verified on the normal page URL.
+- [Public page](https://dubaipropertydevelopment.com/first-time-property-buyer-dubai/) · [Indexation recovery batch 03](evidence/google-search-console/indexation-recovery-batch-03-2026-12-17.md)
 
 No ranking, snippet appearance, CTR gain or indexing gain is claimed yet. The homepage recrawl request was rejected due to the daily quota; no new directory request was made. The stronger Top 50 guide's existing URL and content are protected.
 
@@ -164,10 +170,10 @@ Primary performance opportunity: identify layout-shift sources, reserve visual d
 
 | Priority | Task | Current status |
 |---|---|---|
-| Critical | Review remaining 75 sitemap-matched unindexed URLs | In progress |
+| Critical | Review remaining 74 sitemap-matched unindexed URLs | In progress |
 | Critical | Differentiate development partnership, directory and overlapping developer pages | In progress |
-| Critical | Optimize high-impression, low-CTR landing pages | Five public snippets verified; continue |
-| High | Improve contextual internal linking, direct answers and reference-backed content | Three targeted guides implemented; broader work pending |
+| Critical | Optimize high-impression, low-CTR landing pages | Six public snippets verified; continue |
+| High | Improve contextual internal linking, direct answers and reference-backed content | Four targeted guides implemented; broader work pending |
 | High | Improve layout stability, mobile and desktop performance | Baseline measured; fixes pending |
 | High | Validate site-wide structured data and local/business entity signals | Pending audit |
 | High | Audit independent backlinks and pursue authoritative outreach | Pending |
@@ -185,7 +191,7 @@ Next milestone: 85–90% estimated readiness after substantial verified progress
 | GSC baseline | [Baseline transcription](evidence/google-search-console/baseline.md) |
 | Sitemap inventory | [292 captured entries](evidence/phase-verification-reports/sitemap-inventory-2026-12-17.csv) |
 | Redirect and 404 tests | [Live inspections](evidence/google-search-console/live-url-inspections-2026-12-17.md) |
-| Indexation recovery | [Batch 01](evidence/google-search-console/indexation-recovery-batch-01-2026-12-17.md) · [Batch 02](evidence/google-search-console/indexation-recovery-batch-02-2026-12-17.md) |
+| Indexation recovery | [Batch 01](evidence/google-search-console/indexation-recovery-batch-01-2026-12-17.md) · [Batch 02](evidence/google-search-console/indexation-recovery-batch-02-2026-12-17.md) · [Batch 03](evidence/google-search-console/indexation-recovery-batch-03-2026-12-17.md) |
 | On-page SEO | [Homepage HTML](evidence/google-search-console/homepage-metadata-live-verification-2026-12-17.md) · [Directory HTML](evidence/google-search-console/developer-directory-metadata-verification-2026-12-17.md) · [Partnership comparison](evidence/google-search-console/development-partnership-on-page-verification-2026-12-17.md) · [Pooled investment and joint venture](evidence/google-search-console/pooled-investment-joint-venture-verification-2026-12-17.md) |
 | Keyword research and intent | [Research CSV](keywords/keyword-research.csv) · [Query mapping](audits/query-intent-mapping-2026-12-17.md) |
 | Actual PageSpeed screenshots | [Mobile](evidence/screenshots/pagespeed-mobile-2026-12-17.jpg) · [Desktop](evidence/screenshots/pagespeed-desktop-2026-12-17.jpg) |
