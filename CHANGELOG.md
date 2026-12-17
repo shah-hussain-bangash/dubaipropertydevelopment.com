@@ -22,3 +22,8 @@
 - Preserved title, URL, shortcode and authentication settings; pre-existing raw shortcode rendering requires separate investigation.
 - Google live retest unavailable; actual index removal pending. Priority recovery queue remains 11/79 individually tested.
 - [Verification report](evidence/phase-verification-reports/password-reset-noindex-verification-2026-12-17.md).
+
+## 2026-12-17 — Google utility verification follow-up
+- Google live inspection confirmed password-reset excluded by noindex, crawl allowed and successful fetch. Actual index removal remains pending.
+- User-dashboard historical inspection confirms page with redirect, not indexed; no production change.
+- [Google follow-up evidence](evidence/google-search-console/utility-indexability-followup-2026-12-17.md).
