@@ -34,7 +34,7 @@ See [initial audit](audits/initial-seo-audit.md), [GSC baseline](evidence/google
 | Area | Working estimate | Aspirational target | Key qualification |
 |---|---:|---:|---|
 | Technical SEO | 75% | 100% | Individual crawl/indexability recovery remains |
-| On-page SEO | 82% | 98% | Twelve priority public metadata updates verified (all twelve Google-tested) |
+| On-page SEO | 82% | 98% | Thirteen priority public metadata updates verified (all thirteen Google-tested) |
 | Content SEO | 74% | 95% | Overlapping developer and investment articles |
 | AEO | 70% | 95% | Direct-answer content needs broader implementation |
 | GEO | 68% | 95% | Entity clarity, sources, and content differentiation remain |
@@ -57,9 +57,9 @@ Targets are aspirational and not measured current scores or guarantees of organi
 | Sitemap inventory | Historical baseline: 292 entries; current three-child check: 290 entries, password-reset absent; not a full HTTP crawl |
 | Homepage metadata | Updated and confirmed in Google-tested public HTML |
 | Developer directory metadata | Updated and confirmed in Google-tested public HTML; canonical preserved |
-| Keyword differentiation | Three exact queries analyzed, twelve priority metadata updates verified (all twelve Google-tested); partnership, pooled investment, joint venture, buyer, Dubai South builder and development due-diligence intent differentiated |
+| Keyword differentiation | Three exact queries analyzed, thirteen priority metadata updates verified (all thirteen Google-tested); partnership, pooled investment, joint venture, buyer, Dubai South builder and development due-diligence intent differentiated |
 | PageSpeed | Mobile/desktop baseline captured; performance fixes and post-change retest pending |
-| AEO, GEO, internal linking | Ten targeted direct-answer introductions, twelve updated/added headings and twenty-three new contextual internal links verified across ten guides; broader implementation pending |
+| AEO, GEO, internal linking | Eleven targeted direct-answer introductions, fourteen updated/added headings and twenty-seven new contextual internal links verified across eleven guides; broader implementation pending |
 
 **Indexation cohort:** The historical GSC report identifies 190 crawled-currently-not-indexed URLs: 97 page/other, 42 AJAX endpoints, 31 assets, 17 query variants, 2 feeds, 1 taxonomy. 79 exact sitemap matches across the cohort are the priority review queue, not an additional category. The historical figures still need Google report reprocessing; the live tests do not prove Google index inclusion.
 
@@ -150,6 +150,13 @@ Both guides were already indexed, so these are not recovered unindexed URLs. No 
 - **Verification:** Two headings and text widgets revised, direct answer, four practical criteria, labelled illustrative rental yield calculation, two official DLD references and three contextual internal links observed in public DOM. Google live test at 4:54 PM Dubai passed and tested HTML verified updated metadata, self-canonical and one valid breadcrumb. Historical exclusion remains; signed-out/mobile and remaining 25 article sections need review.
 - [Public page](https://dubaipropertydevelopment.com/benefits-of-real-estate-investment/) · [Google and public verification](evidence/google-search-console/indexation-recovery-batch-08-2026-12-17.md)
 
+### Dubai property investment trends — compare investment indicators and risks
+
+- **After:** Property Investment Trends In Dubai | Investor Checklist
+- **Meta description:** Compare Dubai property investment trends using transaction activity, rental demand, supply, costs and risk indicators before evaluating a project.
+- **Verification:** Two revised Elementor headings and text widgets, direct answer, five comparison indicators and four contextual internal links observed on the normal URL. Google live test at 5:24:07 PM Dubai passed; tested HTML confirmed new title and description, self-canonical and one valid breadcrumb. Remaining 26 sections, H1, historical financial claims and signed-out/mobile review pending. Historical exclusion remains; already counted in batch 01 unique URL tests.
+- [Public page](https://dubaipropertydevelopment.com/property-investment-trends-in-dubai/) · [Implementation and Google verification](evidence/google-search-console/investment-trends-on-page-verification-2026-12-17.md)
+
 No ranking, snippet appearance, CTR gain or indexing gain is claimed yet. The homepage recrawl request was rejected due to the daily quota; no new directory request was made. The stronger Top 50 guide's existing URL and content are protected.
 
 ## Search intent and CTR opportunities
@@ -219,8 +226,8 @@ Historical Google reports show both agent-login and password-reset indexed. Agen
 | Critical | Review remaining 68 sitemap-matched unindexed URLs | In progress |
 | High | Utility-page indexability and sitemap cleanup | Password-reset noindex implemented and sitemap absence verified; Google noindex live-confirmed; removal pending; 10/10 historical statuses reviewed; password-reset live noindex confirmed; signed-out function and remaining XML cleanup pending |
 | Critical | Differentiate development partnership, directory and overlapping developer pages | In progress |
-| Critical | Optimize high-impression, low-CTR landing pages | Twelve public metadata snippets verified (all twelve Google-tested); continue |
-| High | Improve contextual internal linking, direct answers and reference-backed content | Ten targeted guides implemented; broader work pending |
+| Critical | Optimize high-impression, low-CTR landing pages | Thirteen public metadata snippets verified (all thirteen Google-tested); continue |
+| High | Improve contextual internal linking, direct answers and reference-backed content | Eleven targeted guides implemented; broader work pending |
 | High | Improve layout stability, mobile and desktop performance | Baseline measured; fixes pending |
 | High | Validate site-wide structured data and local/business entity signals | Pending audit |
 | High | Audit independent backlinks and pursue authoritative outreach | Pending |
