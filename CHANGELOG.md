@@ -32,3 +32,8 @@
 - Inspected seven additional Google historical index reports, completing ten utility candidate status reviews.
 - Preserved indexed developer dashboard pending commercial fit review; four routes unknown to Google and two crawled-not-indexed. No configuration changes, live tests or new index inclusions.
 - [Actual verification](evidence/google-search-console/utility-indexability-batch-02-2026-12-17.md).
+
+## 2026-12-17 — Investment trends on-page SEO
+- Published new metadata, two focused H2s, direct-answer opening, five indicators and four contextual links; preserved URL and layout.
+- Google live test 5:24 PM passed and verified metadata; remaining 26 sections and actual indexing pending. Already counted in priority live-test cohort.
+- [Evidence](evidence/google-search-console/investment-trends-on-page-verification-2026-12-17.md).
