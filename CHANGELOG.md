@@ -55,3 +55,9 @@
 - Published metadata, two headings and two text widget pairs across desktop/mobile. Verified public DOM and Google smartphone test at 9:58:57 AM Dubai; original canonical preserved.
 - Totals: 15 Google-tested metadata updates, 13 direct-answer guides, 18 headings, 34 internal links; priority cohort remains 12/79.
 - [Actual verification](evidence/google-search-console/blockchain-tokenization-verification-2026-12-18.md). Remaining historical claims and actual index inclusion pending.
+
+
+## 2026-12-18 — Blockchain article claim correction
+- Rewrote remaining 15 main-article text blocks in both responsive editions (30 widgets), verified matching public DOM text and removal of seven exact problematic phrases, added two official VARA references.
+- Google smartphone live test 10:08:13 AM Dubai passed; unchanged metadata, self-canonical and valid breadcrumb. No new unique URL inspection, index inclusion, CTR or performance gain confirmed.
+- Separate keyword lists and repetitive headings remain. [Actual verification](evidence/google-search-console/blockchain-article-claim-correction-2026-12-18.md)
