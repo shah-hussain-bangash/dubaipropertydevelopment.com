@@ -70,6 +70,7 @@ Observed Search Console page report, 17 Sep–16 Dec 2026. CTR calculated from c
 | 11 | Published three responsive holiday-home, risk due diligence and portfolio concentration sections; two internal links and official DET/DLD references | [Public DOM verification](evidence/phase-verification-reports/organic-traffic-growth-phase-11-2026-12-18.md) | Fifteen sections verified, 12 remain; Google retest and traffic gains pending |
 | 12 | Published three responsive financing, sustainable home and tourism evidence sections; two contextual links and three official sources | [Public DOM verification](evidence/phase-verification-reports/organic-traffic-growth-phase-12-2026-12-18.md) | Eighteen sections verified, nine remain; Google and traffic outcomes pending |
 | 13 | Published three responsive transaction, ownership and broker-selection sections with two contextual links and three DLD references | [Public DOM verification](evidence/phase-verification-reports/organic-traffic-growth-phase-13-2026-12-18.md) | Twenty-one sections verified, six remain; Google and traffic outcomes pending |
+| 14 | Published digital search, community amenity and seasonal offer evaluation guidance in both responsive copies; two contextual links | [Production DOM verification](evidence/phase-verification-reports/organic-traffic-growth-phase-14-2026-12-18.md) | 24/27 sections verified, three remaining; Google and traffic outcomes pending |
 
 ### Verified delivery at a glance
 
@@ -78,8 +79,8 @@ Observed Search Console page report, 17 Sep–16 Dec 2026. CTR calculated from c
 | Unique landing-page metadata URLs publicly verified | **22** |
 | Of those, URLs previously Google live-tested | **20** |
 | Targeted direct-answer guides | **18** |
-| Updated/added logical headings | **177** |
-| Contextual internal-link placements | **101** |
+| Updated/added logical headings | **180** |
+| Contextual internal-link placements | **103** |
 | Priority sitemap-matched excluded URLs live-tested | **16 / 79** |
 | Accepted Google priority crawl requests | **5** |
 
@@ -338,6 +339,8 @@ No ranking, snippet appearance, CTR gain or indexing gain is claimed yet. The ho
 
 **Organic traffic growth program — Phase 13 (18 December):** Published three responsive transaction transparency, long-term ownership and agency selection sections, two internal placements and three official DLD references. Public DOM confirmed revised content, preserved metadata and absence of three unsupported phrases. Twenty-one sections verified, six remain. No new Google test or actual traffic gain. [Phase 13 evidence](evidence/phase-verification-reports/organic-traffic-growth-phase-13-2026-12-18.md).
 
+**Organic traffic growth program — Phase 14 (18 December):** Published three responsive sections for digital property search, community living costs and seasonal offer evaluation. Verified all three headings and opening paragraphs twice in the public DOM, removed three former promotional opening phrases, observed two new contextual placements and preserved metadata. 24/27 sections verified; three remain. No fresh Google test or measured traffic gain. [Phase 14 evidence](evidence/phase-verification-reports/organic-traffic-growth-phase-14-2026-12-18.md).
+
 Historical GSC property-level query totals, 16 September–15 December 2026:
 
 | Exact query | Clicks | Impressions | CTR | Strategy |
@@ -474,6 +477,7 @@ Next milestone: 85–90% estimated readiness after substantial verified progress
 | Agency offers risk and holiday-home guidance | [Public DOM and official DET/DLD references](evidence/phase-verification-reports/organic-traffic-growth-phase-11-2026-12-18.md) |
 | Agency offers finance, sustainability and tourism | [Public DOM and three official references](evidence/phase-verification-reports/organic-traffic-growth-phase-12-2026-12-18.md) |
 | Agency offers transaction and broker evaluation | [Public DOM and official title, charge and broker services](evidence/phase-verification-reports/organic-traffic-growth-phase-13-2026-12-18.md) |
+| Agency offers digital search, amenities and seasonal promotions | [Phase 14 public DOM evidence](evidence/phase-verification-reports/organic-traffic-growth-phase-14-2026-12-18.md) |
 | Contractor directory growth plan | [Published metadata and live verification](evidence/phase-verification-reports/organic-traffic-growth-phase-04-2026-12-18.md) · [Prior diagnostic and pending content checklist](implementation/contractor-directory-growth-phase-04-2026-12-18.md) |
 | Traffic growth phases | [Phase 1](evidence/phase-verification-reports/organic-traffic-growth-phase-01-2026-12-18.md) · [Phase 2](evidence/phase-verification-reports/organic-traffic-growth-phase-02-2026-12-18.md) · [Phase 3](evidence/phase-verification-reports/organic-traffic-growth-phase-03-2026-12-18.md) |
 | Business impact measurement | [Organic growth measurement plan](reports/organic-growth-measurement-plan-2026-12-18.md) |
