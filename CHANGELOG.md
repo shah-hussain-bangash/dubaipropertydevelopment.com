@@ -86,3 +86,10 @@
 - Rewrote five logical sections in desktop and mobile layouts; verified matching live DOM and corrected selected tax, rental yield, guaranteed-return and residency claims. Added one contextual link and official reference placement.
 - Google smartphone live test 10:46:43 AM passed. Totals: 16 metadata updates, 14 guides, 40 headings and 41 contextual internal-link placements. Priority cohort unchanged 14/79; no indexing request or result claimed.
 - Other legacy sections and keyword lists remain. [Evidence](evidence/google-search-console/investor-deals-risk-claim-correction-2026-12-18.md).
+
+
+## 2026-12-18 — Investor deals FAQ and keyword cleanup
+
+- Replaced 120 keyword-only paragraphs with 12 practical FAQs, 13 logical headings, 3 contextual internal links and 2 official DLD references, verified 12/12 mobile/desktop Q&A parity.
+- Google smartphone live test 10:53:33 AM passed. Totals 16 metadata updates, 14 guides, 53 headings and 44 contextual internal-link placements; 14/79 priority live tests unchanged.
+- Sixteen repeated phrase heading widgets and other main-article sections remain; no index inclusion or performance gains confirmed. [Evidence](evidence/google-search-console/investor-deals-faq-keyword-cleanup-2026-12-18.md).
