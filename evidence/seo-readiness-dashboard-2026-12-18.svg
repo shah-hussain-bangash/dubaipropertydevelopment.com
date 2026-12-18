@@ -110,16 +110,16 @@
 <text x="520" y="1499" fill="#42ce88" font-size="24" font-weight="700" text-anchor="start">12/79</text>
 <text x="605" y="1497" fill="#f5f7fa" font-size="17" font-weight="500" text-anchor="start">Priority URLs live-tested</text>
 <rect x="28" y="1524" width="467" height="54" rx="9" fill="#1a2026" stroke="#39434e"/>
-<text x="43" y="1559" fill="#42ce88" font-size="24" font-weight="700" text-anchor="start">14</text>
+<text x="43" y="1559" fill="#42ce88" font-size="24" font-weight="700" text-anchor="start">15</text>
 <text x="128" y="1557" fill="#f5f7fa" font-size="17" font-weight="500" text-anchor="start">Metadata updates Google-verified</text>
 <rect x="505" y="1524" width="467" height="54" rx="9" fill="#1a2026" stroke="#39434e"/>
-<text x="520" y="1559" fill="#42ce88" font-size="24" font-weight="700" text-anchor="start">12</text>
+<text x="520" y="1559" fill="#42ce88" font-size="24" font-weight="700" text-anchor="start">13</text>
 <text x="605" y="1557" fill="#f5f7fa" font-size="17" font-weight="500" text-anchor="start">Direct-answer guides enhanced</text>
 <rect x="28" y="1584" width="467" height="54" rx="9" fill="#1a2026" stroke="#39434e"/>
-<text x="43" y="1619" fill="#42ce88" font-size="24" font-weight="700" text-anchor="start">16</text>
+<text x="43" y="1619" fill="#42ce88" font-size="24" font-weight="700" text-anchor="start">18</text>
 <text x="128" y="1617" fill="#f5f7fa" font-size="17" font-weight="500" text-anchor="start">Headings updated / added</text>
 <rect x="505" y="1584" width="467" height="54" rx="9" fill="#1a2026" stroke="#39434e"/>
-<text x="520" y="1619" fill="#42ce88" font-size="24" font-weight="700" text-anchor="start">31</text>
+<text x="520" y="1619" fill="#42ce88" font-size="24" font-weight="700" text-anchor="start">34</text>
 <text x="605" y="1617" fill="#f5f7fa" font-size="17" font-weight="500" text-anchor="start">Contextual internal links added</text>
 <text x="32" y="1670" fill="#f5f7fa" font-size="18" font-weight="600" text-anchor="start">Next: 67 priority URL inspections · content overlap · CTR · Core Web Vitals · backlinks</text>
 <line x1="32" y1="1688" x2="968" y2="1688" stroke="#39434e"/>
