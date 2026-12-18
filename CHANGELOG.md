@@ -143,3 +143,10 @@
 - Google smartphone live inspection passed at 11:56:09 AM Dubai; indexing request accepted (fifth confirmed request). Actual indexing and performance lifts not established.
 - Cumulative verified work: 133 headings, 67 contextual link placements, 15/79 priority URLs tested; 64 remaining. Provisional readiness remains 76%.
 - [Verification evidence](evidence/google-search-console/best-areas-community-guide-faq-h1-cleanup-and-recrawl-2026-12-18.md).
+
+
+## 2026-12-18 — High ROI property CTR optimization
+- Google recommended the exact page: 1,278 weekly impressions, 0 clicks and 0% CTR versus 452 impressions the preceding week.
+- Published a differentiated yield-and-risk title and description; exact values verified in normal page and Google-tested HTML. Google smartphone live test 12:02:37 PM passed, existing index inclusion confirmed in indexed report.
+- Nineteen verified metadata updates; priority unindexed cohort remains 15/79; no recrawl request or measured CTR gain claimed. Readiness stays 76%.
+- [Verification evidence](evidence/google-search-console/high-roi-property-ctr-optimization-2026-12-18.md).
