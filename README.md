@@ -40,7 +40,7 @@ See [initial audit](audits/initial-seo-audit.md), [GSC baseline](evidence/google
 | Area | Working estimate | Aspirational target | Key qualification |
 |---|---:|---:|---|
 | Technical SEO | 75% | 100% | Individual crawl/indexability recovery remains |
-| On-page SEO | 82% | 98% | Seventeen priority public metadata updates verified (all seventeen Google-tested) |
+| On-page SEO | 82% | 98% | Eighteen priority public metadata updates verified (all eighteen Google-tested) |
 | Content SEO | 74% | 95% | Overlapping developer and investment articles |
 | AEO | 70% | 95% | Direct-answer content needs broader implementation |
 | GEO | 68% | 95% | Entity clarity, sources, and content differentiation remain |
@@ -58,14 +58,14 @@ Targets are aspirational and not measured current scores or guarantees of organi
 |---|---|
 | Historical redirect errors | 14/14 examples pass individual Google live fetch tests; historical report clearance and exact HTTP chains are not yet confirmed |
 | Historical 404 examples | All eight triaged; seven live-tested: one recovered at fetch level and six returned 404; one wildcard-like non-content entry classified without live test |
-| Priority indexation recovery | 14/79 historical sitemap-matched URLs individually live-tested, all fourteen technically eligible; 65 remaining |
+| Priority indexation recovery | 15/79 historical sitemap-matched URLs individually live-tested, all fifteen technically eligible; 64 remaining |
 | Indexing requests | Four accepted: canonical investment article, revised blockchain article, investor-deals article and AI real estate article; no newly indexed URLs confirmed |
 | Sitemap inventory | Historical baseline: 292 entries; current three-child check: 290 entries, password-reset absent; not a full HTTP crawl |
 | Homepage metadata | Updated and confirmed in Google-tested public HTML |
 | Developer directory metadata | Updated and confirmed in Google-tested public HTML; canonical preserved |
-| Keyword differentiation | Three exact queries analyzed, seventeen priority metadata updates verified (all seventeen Google-tested); partnership, pooled investment, joint venture, buyer, Dubai South builder and development due-diligence intent differentiated |
+| Keyword differentiation | Three exact queries analyzed, eighteen priority metadata updates verified (all eighteen Google-tested); partnership, pooled investment, joint venture, buyer, Dubai South builder and development due-diligence intent differentiated |
 | PageSpeed | Mobile/desktop baseline captured; performance fixes and post-change retest pending |
-| AEO, GEO, internal linking | Fifteen targeted direct-answer introductions, ninety-nine updated/added headings and fifty-six contextual internal link placements verified across fifteen guides; broader implementation pending |
+| AEO, GEO, internal linking | Sixteen targeted direct-answer introductions, one hundred three updated/added headings and fifty-nine contextual internal link placements verified across sixteen guides; broader implementation pending |
 
 **Indexation cohort:** The historical GSC report identifies 190 crawled-currently-not-indexed URLs: 97 page/other, 42 AJAX endpoints, 31 assets, 17 query variants, 2 feeds, 1 taxonomy. 79 exact sitemap matches across the cohort are the priority review queue, not an additional category. The historical figures still need Google report reprocessing; the live tests do not prove Google index inclusion.
 
@@ -267,15 +267,17 @@ Historical Google reports show both agent-login and password-reset indexed. Agen
 
 **AI FAQ cleanup and recrawl (18 December):** replaced 120 keyword-only paragraphs with 12 genuine FAQs, 13 logical headings, three contextual links and two official DLD references. Public DOM verified 12/12 matching desktop/mobile questions and answers with matching links. Google smartphone live test 11:29:21 AM passed; indexing request accepted into priority crawl queue. No new actual indexing or performance improvements measured. [Actual verification](evidence/google-search-console/ai-real-estate-faq-keyword-cleanup-and-recrawl-2026-12-18.md).
 
+**Best areas to buy property in Dubai (18 December):** newly live-tested priority page, historical exclusion confirmed. Published metadata and four direct-answer comparison sections in both responsive layouts, three contextual links and two official DLD/FTA references. Google smartphone live tests 11:33:56 AM before and 11:37:39 AM after passed; exact revised metadata confirmed in tested HTML. Two other pages individually checked were already indexed, including one still listed in dated exclusion report; not counted as new live tests or attributed ranking gains. Remaining 16 main sections, 12 keyword lists and H1 review pending; no new index request. Cohort 15/79, 64 remaining. [Actual verification](evidence/google-search-console/best-areas-community-guide-verification-2026-12-18.md).
+
 ## Next implementation priorities
 
 | Priority | Task | Current status |
 |---|---|---|
-| Critical | Review remaining 65 sitemap-matched unindexed URLs | In progress |
+| Critical | Review remaining 64 sitemap-matched unindexed URLs | In progress |
 | High | Utility-page indexability and sitemap cleanup | Password-reset noindex implemented and sitemap absence verified; Google noindex live-confirmed; removal pending; 10/10 historical statuses reviewed; password-reset live noindex confirmed; signed-out function and remaining XML cleanup pending |
 | Critical | Differentiate development partnership, directory and overlapping developer pages | Top Developers comparison intent implemented; mobile opening parity verified; [five profile rewrites prepared](implementation/top-developers-profile-rewrite-draft-2026-12-18.md), publication pending editor recovery |
-| Critical | Optimize high-impression, low-CTR landing pages | Seventeen public metadata snippets verified (all seventeen Google-tested); continue |
-| High | Improve contextual internal linking, direct answers and reference-backed content | Fifteen targeted guides implemented; broader work pending |
+| Critical | Optimize high-impression, low-CTR landing pages | Eighteen public metadata snippets verified (all eighteen Google-tested); continue |
+| High | Improve contextual internal linking, direct answers and reference-backed content | Sixteen targeted guides implemented; broader work pending |
 | High | Improve layout stability, mobile and desktop performance | Baseline measured; fixes pending |
 | High | Validate site-wide structured data and local/business entity signals | Pending audit |
 | High | Audit independent backlinks and pursue authoritative outreach | Pending |
