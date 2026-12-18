@@ -273,3 +273,7 @@
 ## 2026-12-18 — Organic traffic growth phase 13
 - Three transaction, ownership and agency-support sections published and publicly verified in both responsive variants; two contextual internal links, three official DLD references, three unsupported phrases absent.
 - 177 headings, 101 contextual links, 18 guides; twenty-one of 27 sections verified. No new Google test or measured traffic gains. [Evidence](evidence/phase-verification-reports/organic-traffic-growth-phase-13-2026-12-18.md).
+
+## 2026-12-18 — Organic traffic growth phase 14
+- Published digital property search, community comparison and seasonal offer guidance in both responsive copies. Two contextual links and three logical headings; public DOM and metadata verified.
+- 180 headings, 103 contextual links, 18 guides; 24/27 sections verified. No fresh Google test or measured traffic gains. [Evidence](evidence/phase-verification-reports/organic-traffic-growth-phase-14-2026-12-18.md).
