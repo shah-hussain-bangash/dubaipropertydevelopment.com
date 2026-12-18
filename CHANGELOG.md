@@ -107,3 +107,10 @@
 - Published revised title, description, five source-backed opening sections, three contextual links and three official DLD references; public DOM matched all five responsive pairs.
 - Google smartphone live test 11:12:41 AM passed including updated snippet. Cumulative 17 metadata updates, 15 guides, 76 headings, 50 contextual internal-link placements. Unique cohort unchanged 14/79, 65 pending.
 - Remaining 10 logical article sections and keyword lists require review; no request or confirmed index/ranking gains. [Evidence](evidence/google-search-console/ai-real-estate-on-page-verification-2026-12-18.md).
+
+
+## 2026-12-18 — AI real estate main-article claim correction
+
+- Rewrote remaining ten logical heading/body sections in both responsive editions; public DOM confirmed 10/10 heading and body pairs, three contextual internal links and four authoritative references.
+- Google smartphone live test 11:22:05 AM passed; canonical and one valid breadcrumb confirmed. Cumulative 17 metadata updates, 15 guides, 86 headings, 53 contextual links; unique cohort unchanged 14/79, 65 pending.
+- Twelve legacy keyword lists still need FAQ cleanup. No new indexing request or measured ranking, indexing, CTR or performance gain. [Actual verification](evidence/google-search-console/ai-real-estate-article-claim-correction-2026-12-18.md).
