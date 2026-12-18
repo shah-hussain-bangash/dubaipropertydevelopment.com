@@ -65,7 +65,7 @@ Targets are aspirational and not measured current scores or guarantees of organi
 | Developer directory metadata | Updated and confirmed in Google-tested public HTML; canonical preserved |
 | Keyword differentiation | Three exact queries analyzed, nineteen priority metadata updates verified (all nineteen Google-tested); partnership, pooled investment, joint venture, buyer, Dubai South builder and development due-diligence intent differentiated |
 | PageSpeed | Mobile/desktop baseline captured; performance fixes and post-change retest pending |
-| AEO, GEO, internal linking | Seventeen targeted direct-answer introductions, one hundred forty-four updated/added headings and seventy-seven contextual internal link placements verified across seventeen guides; broader implementation pending |
+| AEO, GEO, internal linking | Seventeen targeted direct-answer introductions, one hundred forty-seven updated/added headings and eighty contextual internal link placements verified across seventeen guides; broader implementation pending |
 
 **Indexation cohort:** The historical GSC report identifies 190 crawled-currently-not-indexed URLs: 97 page/other, 42 AJAX endpoints, 31 assets, 17 query variants, 2 feeds, 1 taxonomy. 79 exact sitemap matches across the cohort are the priority review queue, not an additional category. The historical figures still need Google report reprocessing; the live tests do not prove Google index inclusion.
 
@@ -190,6 +190,8 @@ No ranking, snippet appearance, CTR gain or indexing gain is claimed yet. The ho
 **High ROI investment strategy, luxury and rental income (18 December):** published three logical sections in desktop and mobile; all six responsive widget pairs verified in the public DOM, including three contextual internal links and two official DLD reference placements. Added hypothetical AED 60,000 vs AED 50,000 NOI vacancy sensitivity example before financing and taxes. Earlier yield example, metadata, self-canonical and index/follow retained. Fresh Google live test and remaining content pending. [Actual verification](evidence/phase-verification-reports/high-roi-strategy-luxury-rental-income-2026-12-18.md).
 
 **High ROI market trends, locations and risk mitigation (18 December):** published three logical sections on the live WordPress page before updating GitHub. Public DOM verified all six responsive widget pairs and matching link destinations, three contextual internal placements and two official DLD references. Prior examples, metadata, canonical and index/follow retained. Remaining content, visual QA and fresh Google test pending. [Actual verification](evidence/phase-verification-reports/high-roi-market-locations-risk-2026-12-18.md).
+
+**High ROI digital research, benefits and buyer checklist (18 December):** published three logical live WordPress sections before GitHub documentation; all six responsive widget pairs matching text and links in public DOM, three contextual internal links and three official DLD/FTA/UAE government reference placements. Corrected broad tax and residency claims, preserved earlier examples, metadata, canonical and robots. Fresh Google test and device visual QA pending. [Actual verification](evidence/phase-verification-reports/high-roi-digital-research-benefits-buyer-checklist-2026-12-18.md).
 
 Historical GSC property-level query totals, 16 September–15 December 2026:
 
