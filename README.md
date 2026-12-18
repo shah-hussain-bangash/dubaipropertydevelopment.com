@@ -58,7 +58,7 @@ Targets are aspirational and not measured current scores or guarantees of organi
 |---|---|
 | Historical redirect errors | 14/14 examples pass individual Google live fetch tests; historical report clearance and exact HTTP chains are not yet confirmed |
 | Historical 404 examples | All eight triaged; seven live-tested: one recovered at fetch level and six returned 404; one wildcard-like non-content entry classified without live test |
-| Priority indexation recovery | 11/79 historical sitemap-matched URLs individually live-tested, all eleven technically eligible; 68 remaining |
+| Priority indexation recovery | 12/79 historical sitemap-matched URLs individually live-tested, all twelve technically eligible; 67 remaining |
 | Indexing requests | One accepted for the canonical investment article; no newly indexed URLs confirmed |
 | Sitemap inventory | Historical baseline: 292 entries; current three-child check: 290 entries, password-reset absent; not a full HTTP crawl |
 | Homepage metadata | Updated and confirmed in Google-tested public HTML |
@@ -175,6 +175,8 @@ Both guides were already indexed, so these are not recovered unindexed URLs. No 
 
 **Five developer profiles follow-up (18 December):** source-backed Emaar, DAMAC, Nakheel, Meraas and Sobha replacement copy prepared in a [pending implementation draft](implementation/top-developers-profile-rewrite-draft-2026-12-18.md); Elementor remained loading after retry, so no live edits or new measured gains claimed.
 
+**Batch 09 (18 December):** Top Developers mobile correction follow-up live tested at 9:43:50 AM; new Google smartphone live inspection for Dubai Real Estate Digital Blockchain passed at 9:45:46 AM. Both historical exclusions remain crawled-currently-not-indexed. Blockchain has no detected referring page in Google's historical inspection, and its metadata needs content review. No new indexing request; unique cohort now 12/79, with 67 remaining. [Google inspection evidence](evidence/google-search-console/indexation-recovery-batch-09-2026-12-18.md).
+
 No ranking, snippet appearance, CTR gain or indexing gain is claimed yet. The homepage recrawl request was rejected due to the daily quota; no new directory request was made. The stronger Top 50 guide's existing URL and content are protected.
 
 ## Search intent and CTR opportunities
@@ -241,7 +243,7 @@ Historical Google reports show both agent-login and password-reset indexed. Agen
 
 | Priority | Task | Current status |
 |---|---|---|
-| Critical | Review remaining 68 sitemap-matched unindexed URLs | In progress |
+| Critical | Review remaining 67 sitemap-matched unindexed URLs | In progress |
 | High | Utility-page indexability and sitemap cleanup | Password-reset noindex implemented and sitemap absence verified; Google noindex live-confirmed; removal pending; 10/10 historical statuses reviewed; password-reset live noindex confirmed; signed-out function and remaining XML cleanup pending |
 | Critical | Differentiate development partnership, directory and overlapping developer pages | Top Developers comparison intent implemented; mobile opening parity verified; [five profile rewrites prepared](implementation/top-developers-profile-rewrite-draft-2026-12-18.md), publication pending editor recovery |
 | Critical | Optimize high-impression, low-CTR landing pages | Fourteen public metadata snippets verified (all fourteen Google-tested); continue |
