@@ -128,3 +128,10 @@
 - New priority sitemap-matched page confirmed crawled-currently-not-indexed; initial live test 11:33:56 AM passed. Two other candidates individually inspected already indexed; not counted as new live-tested URLs or attributed gains.
 - Published metadata and four logical heading/body pairs in both layouts, three contextual links and two authoritative references. Public parity 4/4, post-change Google live test 11:37:39 AM passed and tested HTML verified title/description/canonical.
 - Totals 18 Google-tested metadata updates, 16 enhanced guides, 103 logical headings, 59 contextual link placements. Unique cohort 15/79, 64 pending. No additional indexing request; remaining article sections and keyword lists pending. [Evidence](evidence/google-search-console/best-areas-community-guide-verification-2026-12-18.md).
+
+
+## 2026-12-18 — Community guide complete main-article rewrite
+
+- Published sixteen additional logical heading/body sections across desktop/mobile; verified 16/16 matching live pairs and link destinations. Twenty main sections revised overall. Five contextual links and four official DLD/DET references added.
+- Google smartphone live test 11:48:50 AM passed; valid breadcrumb and self-canonical confirmed. Totals 18 metadata updates, 16 guides, 119 headings and 64 contextual link placements; 15/79 unique priority live tests, 64 pending.
+- H1 and 12 keyword-list widgets (120 paragraphs) need cleanup before recrawl request. No new actual indexing, CTR, ranking or CWV gains. [Evidence](evidence/google-search-console/best-areas-community-guide-main-article-rewrite-2026-12-18.md).
