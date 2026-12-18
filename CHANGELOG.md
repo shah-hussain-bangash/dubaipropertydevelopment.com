@@ -135,3 +135,11 @@
 - Published sixteen additional logical heading/body sections across desktop/mobile; verified 16/16 matching live pairs and link destinations. Twenty main sections revised overall. Five contextual links and four official DLD/DET references added.
 - Google smartphone live test 11:48:50 AM passed; valid breadcrumb and self-canonical confirmed. Totals 18 metadata updates, 16 guides, 119 headings and 64 contextual link placements; 15/79 unique priority live tests, 64 pending.
 - H1 and 12 keyword-list widgets (120 paragraphs) need cleanup before recrawl request. No new actual indexing, CTR, ranking or CWV gains. [Evidence](evidence/google-search-console/best-areas-community-guide-main-article-rewrite-2026-12-18.md).
+
+
+## 2026-12-18 — Community guide FAQ, H1 and recrawl
+- Published twelve practical FAQs in place of 120 keyword-only paragraphs; verified matching desktop/mobile answers and links.
+- Corrected the single public H1, updated 14 logical headings, and verified three contextual internal links and two official DLD reference placements.
+- Google smartphone live inspection passed at 11:56:09 AM Dubai; indexing request accepted (fifth confirmed request). Actual indexing and performance lifts not established.
+- Cumulative verified work: 133 headings, 67 contextual link placements, 15/79 priority URLs tested; 64 remaining. Provisional readiness remains 76%.
+- [Verification evidence](evidence/google-search-console/best-areas-community-guide-faq-h1-cleanup-and-recrawl-2026-12-18.md).
