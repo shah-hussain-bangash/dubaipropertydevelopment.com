@@ -296,3 +296,9 @@
 ## 2026-12-18 — Organic traffic growth phase 19
 - Google live-tested the dashboard and property candidates; excluded only dashboard page ID 46197 from Rank Math XML sitemap. Public counts confirmed 199 + 82 + 5 = 286; property retained. No page deleted, redirect rule changed, or indexing requested.
 - [Evidence](evidence/phase-verification-reports/organic-traffic-growth-phase-19-2026-12-18.md) · [Before/after visual](evidence/sitemap-cleanup-phase-19-2026-12-18.svg). Actual traffic and new indexation remain unmeasured.
+
+
+## 2026-12-18 — Organic traffic growth phase 20
+- Google live-tested login and account pages. Confirmed WooCommerce account shortcode and page 4236; added targeted Rank Math sitemap exclusion while preserving prior dashboard exclusion.
+- Public page sitemap 2 fell from 82 to 81; account absent, payment-plan and second account retained. Other files not re-counted. No indexing request or actual traffic uplift claimed.
+- [Evidence](evidence/phase-verification-reports/organic-traffic-growth-phase-20-2026-12-18.md) · [Diagram](evidence/sitemap-utility-cleanup-phase-20-2026-12-18.svg).
