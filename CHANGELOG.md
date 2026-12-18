@@ -331,3 +331,9 @@
 - Google accepted two priority recrawl requests; 24/24 tracked distinct metadata URLs individually Google live-tested at least once. Three additional already-indexed directory recrawls across phases 24–25.
 - Published report and visual; updated README tracking and priorities. No fresh WordPress edit, newly indexed page, measured traffic gain or readiness score increase claimed.
 - [Verification](evidence/phase-verification-reports/organic-traffic-growth-phase-25-2026-12-18.md) · [Evidence visual](evidence/directory-recrawl-phase-25-2026-12-18.svg).
+
+## 2026-12-18 — Organic traffic growth Phase 26
+- Confirmed luxury property agents URL in dated sitemap-filtered crawl exclusion report, no detected referring page; pre-change Google smartphone live test passed.
+- Saved buyer-focused title/description in WordPress; post-change Google tested HTML verified exact update with crawl and index eligibility and self-canonical.
+- Priority cohort 17/79 individually tested, 62 remaining; metadata 25/25 tracked URLs live-tested at least once. No new indexing request or traffic uplift; content review and contextual inbound links pending.
+- [Verification](evidence/phase-verification-reports/organic-traffic-growth-phase-26-2026-12-18.md) · [Evidence visual](evidence/luxury-agents-indexation-phase-26-2026-12-18.svg).
