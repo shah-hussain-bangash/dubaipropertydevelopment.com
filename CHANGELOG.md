@@ -121,3 +121,10 @@
 - Replaced 120 keyword-only paragraphs with 12 practical FAQs, 13 logical headings, three contextual link placements and two official DLD references. Public DOM verified all twelve matching responsive Q&A pairs and link destinations.
 - Google smartphone live test 11:29:21 AM passed, with valid breadcrumb and self-canonical. Indexing requested once and confirmed in priority crawl queue; four accepted requests total.
 - Cumulative 17 metadata updates, 15 guides, 99 headings, 56 contextual link placements; unique cohort 14/79, 65 pending. Actual indexing, ranking, CTR and CWV gains remain unverified. [Evidence](evidence/google-search-console/ai-real-estate-faq-keyword-cleanup-and-recrawl-2026-12-18.md).
+
+
+## 2026-12-18 — Best areas community guide initial optimization
+
+- New priority sitemap-matched page confirmed crawled-currently-not-indexed; initial live test 11:33:56 AM passed. Two other candidates individually inspected already indexed; not counted as new live-tested URLs or attributed gains.
+- Published metadata and four logical heading/body pairs in both layouts, three contextual links and two authoritative references. Public parity 4/4, post-change Google live test 11:37:39 AM passed and tested HTML verified title/description/canonical.
+- Totals 18 Google-tested metadata updates, 16 enhanced guides, 103 logical headings, 59 contextual link placements. Unique cohort 15/79, 64 pending. No additional indexing request; remaining article sections and keyword lists pending. [Evidence](evidence/google-search-console/best-areas-community-guide-verification-2026-12-18.md).
