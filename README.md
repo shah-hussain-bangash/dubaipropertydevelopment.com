@@ -65,7 +65,7 @@ Targets are aspirational and not measured current scores or guarantees of organi
 | Developer directory metadata | Updated and confirmed in Google-tested public HTML; canonical preserved |
 | Keyword differentiation | Three exact queries analyzed, nineteen priority metadata updates verified (all nineteen Google-tested); partnership, pooled investment, joint venture, buyer, Dubai South builder and development due-diligence intent differentiated |
 | PageSpeed | Mobile/desktop baseline captured; performance fixes and post-change retest pending |
-| AEO, GEO, internal linking | Seventeen targeted direct-answer introductions, one hundred fifty-four updated/added headings and eighty-seven contextual internal link placements verified across seventeen guides; broader implementation pending |
+| AEO, GEO, internal linking | Seventeen targeted direct-answer introductions, one hundred fifty-six updated/added headings and eighty-nine contextual internal link placements verified across seventeen guides; broader implementation pending |
 
 **Indexation cohort:** The historical GSC report identifies 190 crawled-currently-not-indexed URLs: 97 page/other, 42 AJAX endpoints, 31 assets, 17 query variants, 2 feeds, 1 taxonomy. 79 exact sitemap matches across the cohort are the priority review queue, not an additional category. The historical figures still need Google report reprocessing; the live tests do not prove Google index inclusion.
 
@@ -196,6 +196,8 @@ No ranking, snippet appearance, CTR gain or indexing gain is claimed yet. The ho
 **High ROI commercial, off-plan and investment planning (18 December):** published and verified three further logical WordPress sections, matching desktop and mobile text and links; 17/20 main sections optimized. Three contextual internal links and two official DLD reference placements added. Google Search Console confirmed the URL was indexed and live-indexable before this publication; new-content recrawl and performance effects remain unverified. [Actual verification](evidence/phase-verification-reports/high-roi-commercial-offplan-investment-planning-2026-12-18.md).
 
 **High ROI guide completion (18 December):** published three final main sections and improved the separate CTA in both responsive variants; 20/20 main sections now optimized. Verified four headings, four internal link placements and three DLD references in the live DOM, unchanged title/H1/canonical/robots and matching paragraphs/links. Search Console accepted a new indexing request after publication; recrawl and organic performance changes remain pending. [Actual verification](evidence/phase-verification-reports/high-roi-guide-completion-2026-12-18.md).
+
+**Organic traffic growth program — Phase 1 (18 December):** Google web-search baseline 530 clicks, 129,133 impressions, 0.4% CTR and 35.8 average position (17 Sep–16 Dec). Individual inspection confirmed Why Invest in Dubai Real Estate already indexed; Property Investment Trends still excluded with no referring page detected, but live test passed. Published two responsive article improvements with two contextual internal link placements and two DLD references. Google recrawl request hit daily quota; retry 19 December, and verify actual index inclusion later. [Actual traffic and implementation verification](evidence/phase-verification-reports/organic-traffic-growth-phase-01-2026-12-18.md).
 
 Historical GSC property-level query totals, 16 September–15 December 2026:
 
