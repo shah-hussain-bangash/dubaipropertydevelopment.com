@@ -191,3 +191,9 @@
 - Google Index reported URL is on Google; live test was successful before the new publication. Fresh recrawl/new indexing request and performance evidence pending.
 - Cumulative 150 headings, 83 internal link placements, 17 targeted guides, 19 metadata updates, 15/79 priority URLs inspected. High ROI article 17/20 main sections optimized; overall working estimate 76% unchanged.
 - [Phase verification](evidence/phase-verification-reports/high-roi-commercial-offplan-investment-planning-2026-12-18.md)
+
+## 2026-12-18 — High ROI guide completion and recrawl request
+- Published and verified three final sections and separate CTA in both desktop/mobile variants: four headings, four contextual links and three DLD references. 20/20 main guide sections optimized.
+- Google Search Console accepted the indexing request after publication; existing index inclusion confirmed, recrawl/results pending.
+- Totals: 154 headings, 87 contextual placements, 17 guides, 19 metadata updates, 15/79 distinct priority inspections. Provisional estimated readiness 76% unchanged.
+- [Actual verification](evidence/phase-verification-reports/high-roi-guide-completion-2026-12-18.md)
