@@ -51,6 +51,7 @@ The earlier 16 September–15 December baseline of 538 clicks and 130,005 impres
 | 17 | Added and verified two contextual inbound links from agency and partnership pages to the optimized guide | [Live discovery-path evidence](evidence/phase-verification-reports/organic-traffic-growth-phase-17-2026-12-18.md) | Two source URLs link to target; crawling, indexation and traffic outcomes pending |
 | 18 | Compared the submitted sitemap report and all live XML child files; identified two historical redirect candidates still present | [Sitemap verification](evidence/phase-verification-reports/organic-traffic-growth-phase-18-2026-12-18.md) | Three child sitemaps successful; 184/289 indexed, 105 excluded; repair candidates need live destination checks |
 | 19 | Tested both redirect cases in Google; implemented a targeted WordPress sitemap exclusion | [Phase 19 verification](evidence/phase-verification-reports/organic-traffic-growth-phase-19-2026-12-18.md) · [Before/after diagram](evidence/sitemap-cleanup-phase-19-2026-12-18.svg) | 287 → 286 live XML URLs; dashboard absent, property retained |
+| 20 | Inspected login and account URLs; verified WooCommerce utility and targeted sitemap exclusion | [Phase 20 verification](evidence/phase-verification-reports/organic-traffic-growth-phase-20-2026-12-18.md) · [Diagram](evidence/sitemap-utility-cleanup-phase-20-2026-12-18.svg) | Page sitemap 2: 82 → 81; account functionality preserved |
 | [Contractors directory](https://dubaipropertydevelopment.com/list-of-contractor/) | 6,567 | 49 | 0.75% | [Metadata published and public verified](evidence/phase-verification-reports/organic-traffic-growth-phase-04-2026-12-18.md); directory content review pending |
 
 Observed Search Console page report, 17 Sep–16 Dec 2026. CTR calculated from clicks/impressions. [Phase 1 baseline](evidence/phase-verification-reports/organic-traffic-growth-phase-01-2026-12-18.md) · [Phase 2](evidence/phase-verification-reports/organic-traffic-growth-phase-02-2026-12-18.md) · [Phase 3 query report](evidence/phase-verification-reports/organic-traffic-growth-phase-03-2026-12-18.md).
@@ -358,6 +359,10 @@ No ranking, snippet appearance, CTR gain or indexing gain is claimed yet. The ho
 
 ![Verified live sitemap cleanup — before and after](evidence/sitemap-cleanup-phase-19-2026-12-18.svg)
 
+**Organic traffic growth program — Phase 20 (18 December):** Two more Google smartphone live tests passed; both /login/ and /my-account/ were historically unknown to Google and live self-canonical. WordPress confirmed the latter is a WooCommerce account utility. Excluded only page 4236 while retaining prior dashboard exclusion. Public page sitemap 2 now contains 81 entries instead of 82; /my-account/ absent, /my-account-2/ and /payment-plan/ retained. Other sitemap counts not rechecked. No new indexing request or traffic gain. [Evidence](evidence/phase-verification-reports/organic-traffic-growth-phase-20-2026-12-18.md).
+
+![Verified account utility cleanup](evidence/sitemap-utility-cleanup-phase-20-2026-12-18.svg)
+
 ### Submitted sitemap coverage — measured Google data
 
 ![Sitemap and indexation coverage dashboard: 184 indexed, 105 excluded, 287 live XML URLs at Phase 18](evidence/sitemap-coverage-dashboard-2026-12-18.svg)
@@ -506,6 +511,7 @@ Next milestone: 85–90% estimated readiness after substantial verified progress
 | Agency guide discovery links from two production source pages | [Phase 17 public DOM verification](evidence/phase-verification-reports/organic-traffic-growth-phase-17-2026-12-18.md) |
 | Sitemap and submitted URL indexation coverage | [Phase 18 verification](evidence/phase-verification-reports/organic-traffic-growth-phase-18-2026-12-18.md) · [Dashboard](evidence/sitemap-coverage-dashboard-2026-12-18.svg) |
 | Targeted sitemap repair and Google live tests | [Phase 19 verification](evidence/phase-verification-reports/organic-traffic-growth-phase-19-2026-12-18.md) · [Before/after diagram](evidence/sitemap-cleanup-phase-19-2026-12-18.svg) |
+| Account utility sitemap optimization | [Phase 20 verification](evidence/phase-verification-reports/organic-traffic-growth-phase-20-2026-12-18.md) · [Before/after diagram](evidence/sitemap-utility-cleanup-phase-20-2026-12-18.svg) |
 | Contractor directory growth plan | [Published metadata and live verification](evidence/phase-verification-reports/organic-traffic-growth-phase-04-2026-12-18.md) · [Prior diagnostic and pending content checklist](implementation/contractor-directory-growth-phase-04-2026-12-18.md) |
 | Traffic growth phases | [Phase 1](evidence/phase-verification-reports/organic-traffic-growth-phase-01-2026-12-18.md) · [Phase 2](evidence/phase-verification-reports/organic-traffic-growth-phase-02-2026-12-18.md) · [Phase 3](evidence/phase-verification-reports/organic-traffic-growth-phase-03-2026-12-18.md) |
 | Business impact measurement | [Organic growth measurement plan](reports/organic-growth-measurement-plan-2026-12-18.md) |
