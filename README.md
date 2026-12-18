@@ -65,7 +65,7 @@ Targets are aspirational and not measured current scores or guarantees of organi
 | Developer directory metadata | Updated and confirmed in Google-tested public HTML; canonical preserved |
 | Keyword differentiation | Three exact queries analyzed, nineteen priority metadata updates verified (all nineteen Google-tested); partnership, pooled investment, joint venture, buyer, Dubai South builder and development due-diligence intent differentiated |
 | PageSpeed | Mobile/desktop baseline captured; performance fixes and post-change retest pending |
-| AEO, GEO, internal linking | Seventeen targeted direct-answer introductions, one hundred thirty-five updated/added headings and sixty-eight contextual internal link placements verified across seventeen guides; broader implementation pending |
+| AEO, GEO, internal linking | Seventeen targeted direct-answer introductions, one hundred thirty-eight updated/added headings and seventy-one contextual internal link placements verified across seventeen guides; broader implementation pending |
 
 **Indexation cohort:** The historical GSC report identifies 190 crawled-currently-not-indexed URLs: 97 page/other, 42 AJAX endpoints, 31 assets, 17 query variants, 2 feeds, 1 taxonomy. 79 exact sitemap matches across the cohort are the priority review queue, not an additional category. The historical figures still need Google report reprocessing; the live tests do not prove Google index inclusion.
 
@@ -184,6 +184,8 @@ No ranking, snippet appearance, CTR gain or indexing gain is claimed yet. The ho
 **High ROI property investments — Google-recommended CTR opportunity (18 December):** exact page had 1,278 impressions, zero clicks, 0% CTR and position 44.9 during 30 Nov–6 Dec versus 452 impressions, zero clicks and position 33.8 the preceding week. Published a natural-language yield and risk title/description; public DOM and Google smartphone live test at 12:02:37 PM Dubai verified exact new metadata, self-canonical, successful fetch, indexing eligibility and a valid breadcrumb. Already indexed, so not counted in the unindexed cohort. Further substantive content review and CTR monitoring remain pending. [Actual page-filtered GSC and implementation evidence](evidence/google-search-console/high-roi-property-ctr-optimization-2026-12-18.md).
 
 **High ROI introduction and yield example (18 December):** published two logical sections in matching desktop and mobile layouts; all four widget pairs matched in the normal public DOM, including links. Introduced a hypothetical 8% gross versus approximately 5.7% net yield before financing and tax, one contextual internal link and two official DLD references. Metadata and canonical preserved. Remaining article sections and a new Google test pending; no ranking or CTR lift claimed. [Actual verification](evidence/phase-verification-reports/high-roi-intro-yield-responsive-verification-2026-12-18.md).
+
+**High ROI property type comparison (18 December):** published residential, commercial and off-plan investment comparisons; public DOM verified all six responsive heading/body widget pairs and matching link destinations. Added three contextual internal links, two official DLD references and three logical H2 improvements. Earlier yield example, metadata, self-canonical and index/follow retained. Remaining content, visual mobile QA and fresh Google live test pending. [Actual verification](evidence/phase-verification-reports/high-roi-property-type-comparison-2026-12-18.md).
 
 Historical GSC property-level query totals, 16 September–15 December 2026:
 
