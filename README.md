@@ -59,13 +59,13 @@ Targets are aspirational and not measured current scores or guarantees of organi
 | Historical redirect errors | 14/14 examples pass individual Google live fetch tests; historical report clearance and exact HTTP chains are not yet confirmed |
 | Historical 404 examples | All eight triaged; seven live-tested: one recovered at fetch level and six returned 404; one wildcard-like non-content entry classified without live test |
 | Priority indexation recovery | 15/79 historical sitemap-matched URLs individually live-tested, all fifteen technically eligible; 64 remaining |
-| Indexing requests | Four accepted: canonical investment article, revised blockchain article, investor-deals article and AI real estate article; no newly indexed URLs confirmed |
+| Indexing requests | Five accepted: canonical investment article, revised blockchain article, investor-deals article, AI real estate article and community guide; no newly indexed URLs confirmed |
 | Sitemap inventory | Historical baseline: 292 entries; current three-child check: 290 entries, password-reset absent; not a full HTTP crawl |
 | Homepage metadata | Updated and confirmed in Google-tested public HTML |
 | Developer directory metadata | Updated and confirmed in Google-tested public HTML; canonical preserved |
 | Keyword differentiation | Three exact queries analyzed, eighteen priority metadata updates verified (all eighteen Google-tested); partnership, pooled investment, joint venture, buyer, Dubai South builder and development due-diligence intent differentiated |
 | PageSpeed | Mobile/desktop baseline captured; performance fixes and post-change retest pending |
-| AEO, GEO, internal linking | Sixteen targeted direct-answer introductions, one hundred nineteen updated/added headings and sixty-four contextual internal link placements verified across sixteen guides; broader implementation pending |
+| AEO, GEO, internal linking | Sixteen targeted direct-answer introductions, one hundred thirty-three updated/added headings and sixty-seven contextual internal link placements verified across sixteen guides; broader implementation pending |
 
 **Indexation cohort:** The historical GSC report identifies 190 crawled-currently-not-indexed URLs: 97 page/other, 42 AJAX endpoints, 31 assets, 17 query variants, 2 feeds, 1 taxonomy. 79 exact sitemap matches across the cohort are the priority review queue, not an additional category. The historical figures still need Google report reprocessing; the live tests do not prove Google index inclusion.
 
@@ -270,6 +270,8 @@ Historical Google reports show both agent-login and password-reset indexed. Agen
 **Best areas to buy property in Dubai (18 December):** newly live-tested priority page, historical exclusion confirmed. Published metadata and four direct-answer comparison sections in both responsive layouts, three contextual links and two official DLD/FTA references. Google smartphone live tests 11:33:56 AM before and 11:37:39 AM after passed; exact revised metadata confirmed in tested HTML. Two other pages individually checked were already indexed, including one still listed in dated exclusion report; not counted as new live tests or attributed ranking gains. Remaining 16 main sections, 12 keyword lists and H1 review pending; no new index request. Cohort 15/79, 64 remaining. [Actual verification](evidence/google-search-console/best-areas-community-guide-verification-2026-12-18.md).
 
 **Community guide main-article rewrite (18 December):** published all sixteen remaining logical sections across both responsive layouts; public DOM verified 16/16 matched heading and body pairs with identical links. Five contextual internal link placements and four official DLD/DET references. Google smartphone live test 11:48:50 AM passed with self-canonical and valid breadcrumb. All 20 main sections revised; 12 legacy keyword lists (120 paragraphs) and H1 need cleanup before indexing request. [Actual verification](evidence/google-search-console/best-areas-community-guide-main-article-rewrite-2026-12-18.md).
+
+**Community guide FAQ and H1 cleanup (18 December):** replaced 120 keyword-only desktop paragraphs with 12 useful FAQ answers and matching mobile content (12/12 heading, answer and link parity verified). Corrected the single public H1; 14 logical headings updated or added, three contextual internal links and two official Dubai Land Department references. Google smartphone live test at 11:56:09 AM Dubai confirmed crawl/fetch and indexing eligibility, self-canonical and one valid breadcrumb. Google accepted the indexing request; actual index inclusion, CTR, rankings and Core Web Vitals improvements remain unconfirmed. [Actual verification](evidence/google-search-console/best-areas-community-guide-faq-h1-cleanup-and-recrawl-2026-12-18.md).
 
 ## Next implementation priorities
 
