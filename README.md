@@ -59,7 +59,7 @@ Observed Search Console page report, 17 Sep–16 Dec 2026. CTR calculated from c
 | Phase | Production change | Evidence | Outcome status |
 |---|---|---|---|
 | 01 | Published two complementary investment article sections and contextual links with direct answers and official sources | [Implementation and GSC inspection](evidence/phase-verification-reports/organic-traffic-growth-phase-01-2026-12-18.md) | Actual indexing and traffic change pending |
-| 02 | Refined A–Z directory title and description to reflect its 2,023 listed entries and lookup purpose | [Exact public DOM before/after](evidence/phase-verification-reports/organic-traffic-growth-phase-02-2026-12-18.md) | Live metadata verified; Google retest pending |
+| 02 | Refined A–Z directory title and description to reflect its 2,023 listed entries and lookup purpose | [Exact public DOM before/after](evidence/phase-verification-reports/organic-traffic-growth-phase-02-2026-12-18.md) | Live metadata verified; Phase 24 Google retest and recrawl accepted |
 | 03 | Corrected conflicting 2024/2025 dates on the Top 20 guide, aligned snippet to project profiles and brochures | [Actual keyword metrics and public DOM](evidence/phase-verification-reports/organic-traffic-growth-phase-03-2026-12-18.md) | Live metadata verified; Google retest pending |
 | 04 | Published contractor directory title and description; current 43-entry directory and corrected Multiplex link preserved | [Public DOM evidence](evidence/phase-verification-reports/organic-traffic-growth-phase-04-2026-12-18.md) · [Prior diagnostic](implementation/contractor-directory-growth-phase-04-2026-12-18.md) | Live metadata verified; Google retest and content review pending |
 | 05 | Confirmed an additional excluded agency-offers article was eligible in Google pre-change live test; published buyer-comparison metadata | [Google and public implementation evidence](evidence/phase-verification-reports/organic-traffic-growth-phase-05-2026-12-18.md) | 16/79 tested; actual inclusion, content rewrite and Google metadata retest pending |
@@ -81,6 +81,7 @@ Observed Search Console page report, 17 Sep–16 Dec 2026. CTR calculated from c
 | 21 | Rewrote payment-plan directory metadata to match multi-developer commercial intent | [Phase 21 verification](evidence/phase-verification-reports/organic-traffic-growth-phase-21-2026-12-18.md) · [Snippet diagram](evidence/payment-plan-metadata-phase-21-2026-12-18.svg) | Published title, description and focus keyword; Google live test passed; 22 project links retained |
 | 22 | Published payment-plan direct-answer guide, checklist, FAQs and contextual links | [Phase 22 verification](evidence/phase-verification-reports/organic-traffic-growth-phase-22-2026-12-18.md) · [Implementation diagram](evidence/payment-plan-content-phase-22-2026-12-18.svg) | 254 words, seven headings, 22 project links retained; Google live test passed and recrawl accepted |
 | 23 | Published agency-directory title, description and focus keyword based on real search demand | [Phase 23 verification](evidence/phase-verification-reports/organic-traffic-growth-phase-23-2026-12-18.md) · [CTR and snippet visual](evidence/agency-ctr-phase-23-2026-12-18.svg) | Google live-tested HTML verified; actual CTR uplift pending |
+| 24 | Retested previously optimized A–Z directory in Google; requested priority recrawl; diagnosed agency article editor mismatch | [Verification and unpublished content draft](evidence/phase-verification-reports/organic-traffic-growth-phase-24-2026-12-18.md) · [Visual](evidence/directory-recrawl-phase-24-2026-12-18.svg) | Google live-tested exact metadata and accepted recrawl; agency content edit pending safe access |
 
 ### Verified delivery at a glance
 
@@ -92,9 +93,10 @@ Observed Search Console page report, 17 Sep–16 Dec 2026. CTR calculated from c
 | Updated/added logical headings | **203** |
 | Contextual internal-link placements | **112** |
 | Priority sitemap-matched excluded URLs live-tested | **16 / 79** |
-| Accepted Google priority crawl requests | **5** |
+| Accepted Google priority-exclusion crawl requests (historical tracked cohort) | **5** |
+| Additional already-indexed directory recrawl (Phase 24) | **1 confirmed** |
 
-These are production and verification counts, distinct from actual ranking or traffic uplift. Phase 23 was verified via Google live-tested HTML; direct browser navigation timed out. Latest directory, Top 20 and contractor metadata revisions require Google retesting; agency offers retest passed.
+These are production and verification counts, distinct from actual ranking or traffic uplift. Phase 23 was verified via Google live-tested HTML; direct browser navigation timed out. The Phase 2 A–Z directory revision passed a fresh Google live test and recrawl was accepted in Phase 24; Top 20 and contractor retests pending.
 
 ## Measuring after the changes — traffic, leads and business impact
 
@@ -163,7 +165,7 @@ See [initial audit](audits/initial-seo-audit.md), [GSC baseline](evidence/google
 | Area | Working estimate | Aspirational target | Key qualification |
 |---|---:|---:|---|
 | Technical SEO | 75% | 100% | Individual crawl/indexability recovery remains |
-| On-page SEO | 82% | 98% | Twenty-four unique landing-page metadata URLs verified in delivered HTML; twenty-two Google-tested; latest directory, Top 20 and contractor Google retests pending |
+| On-page SEO | 82% | 98% | Twenty-four unique landing-page metadata URLs verified in delivered HTML; twenty-two Google-tested; latest directory retest passed; Top 20 and contractor Google retests pending |
 | Content SEO | 74% | 95% | Overlapping developer and investment articles |
 | AEO | 70% | 95% | Direct-answer content needs broader implementation |
 | GEO | 68% | 95% | Entity clarity, sources, and content differentiation remain |
@@ -185,8 +187,8 @@ Targets are aspirational and not measured current scores or guarantees of organi
 | Indexing requests | Five accepted: canonical investment article, revised blockchain article, investor-deals article, AI real estate article and community guide; no newly indexed URLs confirmed |
 | Sitemap inventory | Historical baseline: 292 entries; current three-child check: 290 entries, password-reset absent; not a full HTTP crawl |
 | Homepage metadata | Updated and confirmed in Google-tested public HTML |
-| Developer directory metadata | Previously Google-tested; Phase 2 refined title and description verified in live public DOM; Google retest pending; canonical preserved |
-| Keyword differentiation | Eight exact query observations analyzed, twenty-four unique landing-page metadata URLs verified in delivered HTML (twenty-two Google-tested; directory, Top 20 and contractor retests pending); partnership, pooled investment, joint venture, buyer, Dubai South builder and development due-diligence intent differentiated |
+| Developer directory metadata | Previously Google-tested; Phase 2 refined title and description verified in live public DOM; Phase 24 Google retest passed, exact metadata and canonical confirmed; recrawl accepted |
+| Keyword differentiation | Eight exact query observations analyzed, twenty-four unique landing-page metadata URLs verified in delivered HTML (twenty-two Google-tested; directory retest passed; Top 20 and contractor retests pending); partnership, pooled investment, joint venture, buyer, Dubai South builder and development due-diligence intent differentiated |
 | PageSpeed | Mobile/desktop baseline captured; performance fixes and post-change retest pending |
 | AEO, GEO, internal linking | Eighteen targeted direct-answer introductions, one hundred seventy-seven updated/added headings and one hundred one contextual internal link placements verified across eighteen guides; broader implementation pending |
 
@@ -379,6 +381,10 @@ No ranking, snippet appearance, CTR gain or indexing gain is claimed yet. The ho
 
 ![Phase 23 observed CTR opportunity and verified metadata change](evidence/agency-ctr-phase-23-2026-12-18.svg)
 
+**Organic traffic growth program — Phase 24 (18 December):** Google index report confirmed the A–Z developer directory was indexed. Fresh smartphone test at 5:08:26 PM confirmed exact Phase 2 title and description, successful fetch, crawl/index allowed, self-canonical and one valid breadcrumb. Google accepted the recrawl request. The agency article's Elementor editor showed no editable elements despite existing content in Google's rendered screenshot; direct navigation timed out. Preserved the current layout, prepared an unpublished comparison guide with the official DLD licensed-broker directory, and deferred editing until content ownership is established. No new WordPress content changes or traffic gains. [Evidence](evidence/phase-verification-reports/organic-traffic-growth-phase-24-2026-12-18.md).
+
+![Directory Google recrawl and agency diagnostic](evidence/directory-recrawl-phase-24-2026-12-18.svg)
+
 ### Submitted sitemap coverage — measured Google data
 
 ![Sitemap and indexation coverage dashboard: 184 indexed, 105 excluded, 287 live XML URLs at Phase 18](evidence/sitemap-coverage-dashboard-2026-12-18.svg)
@@ -531,6 +537,7 @@ Next milestone: 85–90% estimated readiness after substantial verified progress
 | Payment-plan commercial metadata | [Phase 21 verification](evidence/phase-verification-reports/organic-traffic-growth-phase-21-2026-12-18.md) · [Before/after visual](evidence/payment-plan-metadata-phase-21-2026-12-18.svg) |
 | Payment-plan buyer guide, AEO and mobile check | [Phase 22 verification](evidence/phase-verification-reports/organic-traffic-growth-phase-22-2026-12-18.md) · [Implementation visual](evidence/payment-plan-content-phase-22-2026-12-18.svg) |
 | Agency-directory CTR optimization | [Phase 23 verification](evidence/phase-verification-reports/organic-traffic-growth-phase-23-2026-12-18.md) · [Observed metrics and metadata visual](evidence/agency-ctr-phase-23-2026-12-18.svg) |
+| Directory Google retest and agency content diagnostic | [Phase 24 evidence and draft](evidence/phase-verification-reports/organic-traffic-growth-phase-24-2026-12-18.md) · [Visual](evidence/directory-recrawl-phase-24-2026-12-18.svg) |
 | Contractor directory growth plan | [Published metadata and live verification](evidence/phase-verification-reports/organic-traffic-growth-phase-04-2026-12-18.md) · [Prior diagnostic and pending content checklist](implementation/contractor-directory-growth-phase-04-2026-12-18.md) |
 | Traffic growth phases | [Phase 1](evidence/phase-verification-reports/organic-traffic-growth-phase-01-2026-12-18.md) · [Phase 2](evidence/phase-verification-reports/organic-traffic-growth-phase-02-2026-12-18.md) · [Phase 3](evidence/phase-verification-reports/organic-traffic-growth-phase-03-2026-12-18.md) |
 | Business impact measurement | [Organic growth measurement plan](reports/organic-growth-measurement-plan-2026-12-18.md) |
