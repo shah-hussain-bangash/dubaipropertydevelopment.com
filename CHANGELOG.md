@@ -61,3 +61,9 @@
 - Rewrote remaining 15 main-article text blocks in both responsive editions (30 widgets), verified matching public DOM text and removal of seven exact problematic phrases, added two official VARA references.
 - Google smartphone live test 10:08:13 AM Dubai passed; unchanged metadata, self-canonical and valid breadcrumb. No new unique URL inspection, index inclusion, CTR or performance gain confirmed.
 - Separate keyword lists and repetitive headings remain. [Actual verification](evidence/google-search-console/blockchain-article-claim-correction-2026-12-18.md)
+
+
+## 2026-12-18 — Blockchain FAQ and keyword cleanup
+- Replaced 12 repetitive search-list text widgets (120 entries) and 13 headings with a 12-question FAQ; added matching mobile FAQ to original closing widget. Verified all 12 questions and answers match, three contextual internal links and three source links in each edition; no FAQ schema added.
+- Google smartphone live test 10:15:49 AM Dubai passed. Cumulative 15 metadata updates, 13 guides, 31 headings and 37 internal link placements. Unique cohort 12/79 unchanged.
+- [Actual verification](evidence/google-search-console/blockchain-faq-keyword-cleanup-2026-12-18.md); no ranking, indexing or CWV gain measured.
