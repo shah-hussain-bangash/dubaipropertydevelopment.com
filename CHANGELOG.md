@@ -215,3 +215,9 @@
 - Published and verified Top 20 developer guide metadata, removing stale 2024/2025 labels; preserved canonical, content and directory cross-links.
 - GSC baseline: 15 clicks, 6,820 impressions, 0.22% calculated CTR, position 39.3; five selected queries 2 clicks / 1,875 impressions.
 - 20 unique metadata URLs publicly verified, 19 previously Google-tested. Latest Top 20 and directory retests pending; no observed ranking, indexing or traffic gain. [Evidence](evidence/phase-verification-reports/organic-traffic-growth-phase-03-2026-12-18.md).
+
+
+## 2026-12-18 — Recruiter-focused organic growth case study README
+- Reorganized README around the business challenge, latest observed search traffic, diagnosis, landing-page and query opportunity, published changes, validation and post-change measurement.
+- Added three SVG evidence visualizations (traffic baseline, diagnostic workflow, before/after metadata) and a commercial impact measurement plan; preserved existing authentic PageSpeed screenshots and detailed reports.
+- Explicitly distinguished search clicks from visitors, implementation counts from traffic outcomes, and illustrative CTR scenarios from forecasts. No new production edits, ranking, leads or revenue results claimed.
