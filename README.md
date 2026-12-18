@@ -40,7 +40,7 @@ See [initial audit](audits/initial-seo-audit.md), [GSC baseline](evidence/google
 | Area | Working estimate | Aspirational target | Key qualification |
 |---|---:|---:|---|
 | Technical SEO | 75% | 100% | Individual crawl/indexability recovery remains |
-| On-page SEO | 82% | 98% | Eighteen priority public metadata updates verified (all eighteen Google-tested) |
+| On-page SEO | 82% | 98% | Nineteen priority public metadata updates verified (all nineteen Google-tested) |
 | Content SEO | 74% | 95% | Overlapping developer and investment articles |
 | AEO | 70% | 95% | Direct-answer content needs broader implementation |
 | GEO | 68% | 95% | Entity clarity, sources, and content differentiation remain |
@@ -63,7 +63,7 @@ Targets are aspirational and not measured current scores or guarantees of organi
 | Sitemap inventory | Historical baseline: 292 entries; current three-child check: 290 entries, password-reset absent; not a full HTTP crawl |
 | Homepage metadata | Updated and confirmed in Google-tested public HTML |
 | Developer directory metadata | Updated and confirmed in Google-tested public HTML; canonical preserved |
-| Keyword differentiation | Three exact queries analyzed, eighteen priority metadata updates verified (all eighteen Google-tested); partnership, pooled investment, joint venture, buyer, Dubai South builder and development due-diligence intent differentiated |
+| Keyword differentiation | Three exact queries analyzed, nineteen priority metadata updates verified (all nineteen Google-tested); partnership, pooled investment, joint venture, buyer, Dubai South builder and development due-diligence intent differentiated |
 | PageSpeed | Mobile/desktop baseline captured; performance fixes and post-change retest pending |
 | AEO, GEO, internal linking | Sixteen targeted direct-answer introductions, one hundred thirty-three updated/added headings and sixty-seven contextual internal link placements verified across sixteen guides; broader implementation pending |
 
@@ -181,6 +181,8 @@ No ranking, snippet appearance, CTR gain or indexing gain is claimed yet. The ho
 
 ## Search intent and CTR opportunities
 
+**High ROI property investments — Google-recommended CTR opportunity (18 December):** exact page had 1,278 impressions, zero clicks, 0% CTR and position 44.9 during 30 Nov–6 Dec versus 452 impressions, zero clicks and position 33.8 the preceding week. Published a natural-language yield and risk title/description; public DOM and Google smartphone live test at 12:02:37 PM Dubai verified exact new metadata, self-canonical, successful fetch, indexing eligibility and a valid breadcrumb. Already indexed, so not counted in the unindexed cohort. Further substantive content review and CTR monitoring remain pending. [Actual page-filtered GSC and implementation evidence](evidence/google-search-console/high-roi-property-ctr-optimization-2026-12-18.md).
+
 Historical GSC property-level query totals, 16 September–15 December 2026:
 
 | Exact query | Clicks | Impressions | CTR | Strategy |
@@ -280,7 +282,7 @@ Historical Google reports show both agent-login and password-reset indexed. Agen
 | Critical | Review remaining 64 sitemap-matched unindexed URLs | In progress |
 | High | Utility-page indexability and sitemap cleanup | Password-reset noindex implemented and sitemap absence verified; Google noindex live-confirmed; removal pending; 10/10 historical statuses reviewed; password-reset live noindex confirmed; signed-out function and remaining XML cleanup pending |
 | Critical | Differentiate development partnership, directory and overlapping developer pages | Top Developers comparison intent implemented; mobile opening parity verified; [five profile rewrites prepared](implementation/top-developers-profile-rewrite-draft-2026-12-18.md), publication pending editor recovery |
-| Critical | Optimize high-impression, low-CTR landing pages | Eighteen public metadata snippets verified (all eighteen Google-tested); continue |
+| Critical | Optimize high-impression, low-CTR landing pages | Nineteen public metadata snippets verified (all nineteen Google-tested); continue |
 | High | Improve contextual internal linking, direct answers and reference-backed content | Sixteen targeted guides implemented; broader work pending |
 | High | Improve layout stability, mobile and desktop performance | Baseline measured; fixes pending |
 | High | Validate site-wide structured data and local/business entity signals | Pending audit |
