@@ -40,7 +40,7 @@ See [initial audit](audits/initial-seo-audit.md), [GSC baseline](evidence/google
 | Area | Working estimate | Aspirational target | Key qualification |
 |---|---:|---:|---|
 | Technical SEO | 75% | 100% | Individual crawl/indexability recovery remains |
-| On-page SEO | 82% | 98% | Fourteen priority public metadata updates verified (all fourteen Google-tested) |
+| On-page SEO | 82% | 98% | Fifteen priority public metadata updates verified (all fifteen Google-tested) |
 | Content SEO | 74% | 95% | Overlapping developer and investment articles |
 | AEO | 70% | 95% | Direct-answer content needs broader implementation |
 | GEO | 68% | 95% | Entity clarity, sources, and content differentiation remain |
@@ -63,9 +63,9 @@ Targets are aspirational and not measured current scores or guarantees of organi
 | Sitemap inventory | Historical baseline: 292 entries; current three-child check: 290 entries, password-reset absent; not a full HTTP crawl |
 | Homepage metadata | Updated and confirmed in Google-tested public HTML |
 | Developer directory metadata | Updated and confirmed in Google-tested public HTML; canonical preserved |
-| Keyword differentiation | Three exact queries analyzed, fourteen priority metadata updates verified (all fourteen Google-tested); partnership, pooled investment, joint venture, buyer, Dubai South builder and development due-diligence intent differentiated |
+| Keyword differentiation | Three exact queries analyzed, fifteen priority metadata updates verified (all fifteen Google-tested); partnership, pooled investment, joint venture, buyer, Dubai South builder and development due-diligence intent differentiated |
 | PageSpeed | Mobile/desktop baseline captured; performance fixes and post-change retest pending |
-| AEO, GEO, internal linking | Twelve targeted direct-answer introductions, sixteen updated/added headings and thirty-one new contextual internal links verified across twelve guides; broader implementation pending |
+| AEO, GEO, internal linking | Thirteen targeted direct-answer introductions, eighteen updated/added headings and thirty-four new contextual internal links verified across thirteen guides; broader implementation pending |
 
 **Indexation cohort:** The historical GSC report identifies 190 crawled-currently-not-indexed URLs: 97 page/other, 42 AJAX endpoints, 31 assets, 17 query variants, 2 feeds, 1 taxonomy. 79 exact sitemap matches across the cohort are the priority review queue, not an additional category. The historical figures still need Google report reprocessing; the live tests do not prove Google index inclusion.
 
@@ -239,6 +239,16 @@ Historical Google reports show both agent-login and password-reset indexed. Agen
 
 **Completed historical index-status triage: 10/10 utility candidates.** Seven additional reports verified: developer dashboard indexed (commercial listing intent); login, logout and both account routes unknown to Google; register and project-registration crawled-currently-not-indexed. Current signed-out route behavior and sitemap cleanup remain pending. No live-test cohort increment or production edits in this batch. [Seven-report verification](evidence/google-search-console/utility-indexability-batch-02-2026-12-17.md).
 
+## Digital blockchain and tokenization — 18 December
+
+- **Before:** Unlocking Success With Dubai Real Estate Digital Blockchain
+- **After:** Dubai Real Estate Tokenization | Blockchain & Risks
+- **Description:** Understand Dubai property tokenization, blockchain records, ownership rights, platform verification, costs and risks before evaluating an investment.
+- **Published:** Two headings, direct answer, five-point due diligence checklist, three DLD/VARA references and three contextual internal links; matched desktop/mobile DOM content verified. Original URL, canonical and index/follow preserved.
+- **Google verification:** Live smartphone test at 9:58:57 AM Dubai passed; exact revised metadata in tested HTML and one valid breadcrumb. Previously excluded; actual index inclusion remains unconfirmed. This is a retest of an already counted cohort URL, not a new inspection.
+- [Live page](https://dubaipropertydevelopment.com/dubai-real-estate-digital-blockchain/) · [Verified implementation and Google test](evidence/google-search-console/blockchain-tokenization-verification-2026-12-18.md)
+- Older sections including unsupported 40% growth, tax and liquidity assertions still need review. No new ranking, CTR or performance gains claimed.
+
 ## Next implementation priorities
 
 | Priority | Task | Current status |
@@ -246,8 +256,8 @@ Historical Google reports show both agent-login and password-reset indexed. Agen
 | Critical | Review remaining 67 sitemap-matched unindexed URLs | In progress |
 | High | Utility-page indexability and sitemap cleanup | Password-reset noindex implemented and sitemap absence verified; Google noindex live-confirmed; removal pending; 10/10 historical statuses reviewed; password-reset live noindex confirmed; signed-out function and remaining XML cleanup pending |
 | Critical | Differentiate development partnership, directory and overlapping developer pages | Top Developers comparison intent implemented; mobile opening parity verified; [five profile rewrites prepared](implementation/top-developers-profile-rewrite-draft-2026-12-18.md), publication pending editor recovery |
-| Critical | Optimize high-impression, low-CTR landing pages | Fourteen public metadata snippets verified (all fourteen Google-tested); continue |
-| High | Improve contextual internal linking, direct answers and reference-backed content | Twelve targeted guides implemented; broader work pending |
+| Critical | Optimize high-impression, low-CTR landing pages | Fifteen public metadata snippets verified (all fifteen Google-tested); continue |
+| High | Improve contextual internal linking, direct answers and reference-backed content | Thirteen targeted guides implemented; broader work pending |
 | High | Improve layout stability, mobile and desktop performance | Baseline measured; fixes pending |
 | High | Validate site-wide structured data and local/business entity signals | Pending audit |
 | High | Audit independent backlinks and pursue authoritative outreach | Pending |
@@ -277,6 +287,7 @@ Next milestone: 85–90% estimated readiness after substantial verified progress
 | Sitemap inventory | [292 captured entries](evidence/phase-verification-reports/sitemap-inventory-2026-12-17.csv) |
 | Redirect and 404 tests | [Live inspections](evidence/google-search-console/live-url-inspections-2026-12-17.md) |
 | Indexation recovery | [Batch 01](evidence/google-search-console/indexation-recovery-batch-01-2026-12-17.md) · [Batch 02](evidence/google-search-console/indexation-recovery-batch-02-2026-12-17.md) · [Batch 03](evidence/google-search-console/indexation-recovery-batch-03-2026-12-17.md) · [Batch 04](evidence/google-search-console/indexation-recovery-batch-04-2026-12-17.md) · [Batch 05](evidence/google-search-console/indexation-recovery-batch-05-2026-12-17.md) · [Batch 06](evidence/google-search-console/indexation-recovery-batch-06-2026-12-17.md) · [Batch 07](evidence/google-search-console/indexation-recovery-batch-07-2026-12-17.md) · [Batch 08](evidence/google-search-console/indexation-recovery-batch-08-2026-12-17.md) |
+| Blockchain tokenization SEO | [Published responsive changes and Google live verification](evidence/google-search-console/blockchain-tokenization-verification-2026-12-18.md) |
 | On-page SEO | [Homepage HTML](evidence/google-search-console/homepage-metadata-live-verification-2026-12-17.md) · [Directory HTML](evidence/google-search-console/developer-directory-metadata-verification-2026-12-17.md) · [Partnership comparison](evidence/google-search-console/development-partnership-on-page-verification-2026-12-17.md) · [Pooled investment and joint venture](evidence/google-search-console/pooled-investment-joint-venture-verification-2026-12-17.md) |
 | Public DOM verification | [Developer risks](evidence/phase-verification-reports/developer-risk-public-verification-2026-12-17.md) · [Dubai South partnerships](evidence/phase-verification-reports/dubai-south-investment-partnerships-public-verification-2026-12-17.md) |
 | Utility URL review | [Historical indexed utility URLs](evidence/google-search-console/utility-indexability-review-2026-12-17.md) · [Password-reset correction and sitemap check](evidence/phase-verification-reports/password-reset-noindex-verification-2026-12-17.md) · [Google follow-up](evidence/google-search-console/utility-indexability-followup-2026-12-17.md) · [Seven additional reports](evidence/google-search-console/utility-indexability-batch-02-2026-12-17.md) |
