@@ -1,9 +1,111 @@
-# SEO-003 | Dubai Property Development
-**End-to-end SEO, AEO, GEO & website performance case study**
+# Dubai Property Development | Organic Traffic Growth & SEO Recovery
+**SEO-003 · Senior-level technical SEO, search growth, AEO/GEO and production implementation case study**
 
-[Live website](https://dubaipropertydevelopment.com/) · [Zenith Group master SEO portfolio](https://github.com/shah-hussain-bangash/END-TO-END-SEO-ZENITH-GROUP) · [Evidence index](#evidence-and-deliverables) · [Roadmap](#next-implementation-priorities)
+[Live website](https://dubaipropertydevelopment.com/) · [Current traffic & growth](#current-organic-traffic--how-we-are-improving-it) · [Verified production changes](#before-vs-after--verified-production-improvements) · [Evidence index](#evidence-and-deliverables) · [Roadmap](#next-implementation-priorities) · [Zenith Group master SEO portfolio](https://github.com/shah-hussain-bangash/END-TO-END-SEO-ZENITH-GROUP)
 
-**Last verified:** 18 December 2026 (Dubai). This is an ongoing real-world SEO implementation case study, with an evidence-first workflow. Preserve existing production URLs, layout and business functionality; measure outcomes after Google reprocessing.
+> **Business challenge:** A large Dubai real estate website has meaningful search visibility, but low click capture and substantial indexation exclusions. The goal is to grow qualified organic traffic and enquiries by diagnosing ranking, crawl/index coverage, page intent, content quality, authority and conversion measurement — not simply generating more articles or chasing an SEO score.
+
+**Last verified:** 18 December 2026 (Dubai). This is a live production SEO case study. Evidence is separated into measured observations, published changes, Google verification and outcomes still pending.
+
+## Current organic traffic & how we are improving it
+
+![Organic search performance and landing-page opportunities](evidence/organic-traffic-baseline-dashboard-2026-12-18.svg)
+
+**Latest observed Search Console performance:** 17 September–16 December 2026, Web search. These are search clicks and impressions, not unique visitors or GA4 sessions.
+
+| Business KPI | Latest measured baseline | After implementation |
+|---|---:|---|
+| Organic search clicks | 530 | Awaiting comparable post-change data |
+| Google search impressions | 129,133 | Awaiting comparable post-change data |
+| Calculated organic CTR | 0.41% | Pending |
+| Average search position | 35.8 | Pending |
+| Organic sessions / unique visitors | Not captured | Pending GA4 measurement |
+| Qualified organic enquiries | Not captured | Pending conversion and CRM validation |
+
+The earlier 16 September–15 December baseline of 538 clicks and 130,005 impressions is retained below. The windows overlap, so their difference must not be treated as a result of the optimization sprint.
+
+**Key insight:** At the current impression volume, the website has a substantial visibility-to-click gap. Average position is 35.8, so ranking recovery and relevance are just as important as improving SERP snippets. Search Console clicks alone do not establish lead generation or revenue.
+
+### Why traffic is low despite many pages
+
+![Technical and editorial growth diagnosis and lifecycle](evidence/organic-growth-diagnosis-workflow-2026-12-18.svg)
+
+| Observed issue | Diagnosis | Corrective action |
+|---|---|---|
+| 205 of 625 known URLs indexed | Significant historical exclusion; some exclusions legitimate | Classify utilities, assets, duplicates; recover valuable canonical content |
+| 190 crawled-currently-not-indexed URLs; 79 sitemap matches | Priority content needs individual inspection; not all 190 are pages | 15/79 unique URLs live-tested; 64 remain; improve content and linking |
+| Average Google position 35.8 | Limited visibility in high-click ranking positions | Differentiate search intent, improve original value and independent authority |
+| 0.41% site-wide CTR | Search visibility is not converting efficiently into clicks | Refine titles/descriptions for high-impression URLs; measure by page/query |
+| Repetitive keyword lists and outdated claims | Content quality and trust issues identified on specific guides | Replace repetitive material with useful, evidence-based answers and check responsive parity |
+| Homepage mobile Lighthouse performance 76/100 | Measured lab performance opportunity | Identify layout shifts and optimize assets, then retest; no fix claimed yet |
+
+### Search demand: landing-page prioritization
+
+| Landing page | Impressions | Clicks | CTR | Decision |
+|---|---:|---:|---:|---|
+| [A–Z developer directory](https://dubaipropertydevelopment.com/complete-list-of-developers-in-dubai/) | 30,423 | 109 | 0.36% | Refined list and lookup intent |
+| [Homepage](https://dubaipropertydevelopment.com/) | 20,105 | 25 | 0.12% | Commercial positioning optimized earlier; monitor ranking |
+| [Top 50 developers](https://dubaipropertydevelopment.com/top-50-property-developers-in-dubai/) | 8,026 | 137 | 1.71% | Protect relatively strong search performance |
+| [Top 20 developers](https://dubaipropertydevelopment.com/top-20-developers/) | 6,820 | 15 | 0.22% | Updated stale metadata; differentiated project/brochure intent |
+| [Contractors directory](https://dubaipropertydevelopment.com/list-of-contractor/) | 6,567 | 49 | 0.75% | Next optimization candidate |
+
+Observed Search Console page report, 17 Sep–16 Dec 2026. CTR calculated from clicks/impressions. [Phase 1 baseline](evidence/phase-verification-reports/organic-traffic-growth-phase-01-2026-12-18.md) · [Phase 2](evidence/phase-verification-reports/organic-traffic-growth-phase-02-2026-12-18.md) · [Phase 3 query report](evidence/phase-verification-reports/organic-traffic-growth-phase-03-2026-12-18.md).
+
+## Before vs after — verified production improvements
+
+![Published titles and metadata before and after optimization](evidence/organic-traffic-before-after-metadata-2026-12-18.svg)
+
+| Phase | Production change | Evidence | Outcome status |
+|---|---|---|---|
+| 01 | Published two complementary investment article sections and contextual links with direct answers and official sources | [Implementation and GSC inspection](evidence/phase-verification-reports/organic-traffic-growth-phase-01-2026-12-18.md) | Actual indexing and traffic change pending |
+| 02 | Refined A–Z directory title and description to reflect its 2,023 listed entries and lookup purpose | [Exact public DOM before/after](evidence/phase-verification-reports/organic-traffic-growth-phase-02-2026-12-18.md) | Live metadata verified; Google retest pending |
+| 03 | Corrected conflicting 2024/2025 dates on the Top 20 guide, aligned snippet to project profiles and brochures | [Actual keyword metrics and public DOM](evidence/phase-verification-reports/organic-traffic-growth-phase-03-2026-12-18.md) | Live metadata verified; Google retest pending |
+
+### Verified delivery at a glance
+
+| Technical and editorial implementation | Verified progress |
+|---|---:|
+| Unique landing-page metadata URLs publicly verified | **20** |
+| Of those, URLs previously Google live-tested | **19** |
+| Targeted direct-answer guides | **17** |
+| Updated/added logical headings | **156** |
+| Contextual internal-link placements | **89** |
+| Priority sitemap-matched excluded URLs live-tested | **15 / 79** |
+| Accepted Google priority crawl requests | **5** |
+
+These are production and verification counts, distinct from actual ranking or traffic uplift. Latest directory and Top 20 metadata revisions require Google retesting.
+
+## Measuring after the changes — traffic, leads and business impact
+
+| Milestone | Measurement approach |
+|---|---|
+| Search impact | Compare equal 28-day GSC periods and review quarterly trends after Google reprocessing |
+| Ranking impact | Track page/query-level average position, impressions, clicks and CTR |
+| Indexation | Confirm actual indexed status, Google canonical and valuable pages recovered |
+| Engagement and conversion | Establish GA4 organic sessions and validated enquiry events; evaluate qualified CRM leads |
+| Performance | Retest lab PageSpeed and field Core Web Vitals where available |
+| Reporting | Record dated verified results, caveats and supporting evidence in GitHub |
+
+[Full measurement and commercial impact plan](reports/organic-growth-measurement-plan-2026-12-18.md)
+
+**Traffic sensitivity, not a prediction:** at a fixed 129,133 impressions, a 1% CTR represents approximately 1,291 clicks; 2% represents 2,583 clicks. The real result depends on search demand, ranking and query mix.
+
+## Recruiter review — SEO leadership and business capabilities demonstrated
+
+| Capability | Portfolio proof |
+|---|---|
+| Data-led organic growth strategy | Page and query opportunities; ranking vs. CTR diagnosis; prioritization |
+| Technical SEO and indexation | Sitemap inventory, redirect/404 triage, canonical and noindex verification |
+| Production execution | Live WordPress/Rank Math changes, Elementor responsive content and metadata verification |
+| Search intent and content governance | Developer directory differentiation, factual investment copy, direct answers and stronger editorial sources |
+| Quality assurance and change control | Before/after public DOM, Google live tests, responsive parity, versioned changelog |
+| Commercial performance accountability | Defined organic acquisition and lead measurement; avoids claiming unmeasured ROI |
+
+**Review the proof:** [Google Search Console baseline transcription](evidence/google-search-console/baseline.md) · [Technical audit](audits/technical-seo-audit.md) · [Live redirect/404 inspections](evidence/google-search-console/live-url-inspections-2026-12-17.md) · [Actual mobile PageSpeed screenshot](evidence/screenshots/pagespeed-mobile-2026-12-17.jpg) · [Actual desktop PageSpeed screenshot](evidence/screenshots/pagespeed-desktop-2026-12-17.jpg) · [Commit history](CHANGELOG.md).
+
+The new diagrams visualize actual transcribed observations and verified implementations; they are not screenshots of Google Search Console. Genuine existing PageSpeed screenshots are embedded in the detailed evidence below.
+
+---
 
 ## SEO performance dashboard
 
@@ -11,7 +113,7 @@
 
 [Open full-resolution dashboard](evidence/seo-readiness-dashboard-2026-12-18.svg) · Working SEO estimates, dated measured baselines and verified implementation counts; not a Google-issued overall score.
 
-## Executive summary
+## Historical SEO audit baseline (17 December)
 
 | Metric | Actual observed baseline |
 |---|---:|
@@ -83,8 +185,11 @@ Targets are aspirational and not measured current scores or guarantees of organi
 
 ### Developer directory — broad informational intent
 - **Before:** Complete List Of Developers In Dubai 2026 | DLD Guide
-- **After:** Dubai Property Developers | 2026 Developer Directory
-- **Meta description:** Explore the Dubai property developer directory, including major developers, projects, locations and market activity. Compare options before buying.
+- **Initial after (17 December):** Dubai Property Developers | 2026 Developer Directory
+- **Initial meta description:** Explore the Dubai property developer directory, including major developers, projects, locations and market activity. Compare options before buying.
+- **Latest after (18 December):** Dubai Real Estate Developers List | A–Z Directory
+- **Latest public description:** Search 2,000+ Dubai real estate developer listings by name or A–Z. Check developer names against DLD project records and explore related developer guides.
+- [Latest Phase 2 public metadata verification](evidence/phase-verification-reports/organic-traffic-growth-phase-02-2026-12-18.md); Google retest pending.
 - **Verification:** Google live tested HTML at 3:23:04 PM Dubai contained the exact new title, meta description and unchanged self-referencing canonical; fetch successful, indexability allowed, one valid breadcrumb item.
 - **Canonical:** [Developer directory](https://dubaipropertydevelopment.com/complete-list-of-developers-in-dubai/)
 - [Actual before-and-after live verification](evidence/google-search-console/developer-directory-metadata-verification-2026-12-17.md)
@@ -327,6 +432,11 @@ Next milestone: 85–90% estimated readiness after substantial verified progress
 
 | Artifact | Evidence |
 |---|---|
+| Organic growth executive dashboard | [Actual baseline visualization](evidence/organic-traffic-baseline-dashboard-2026-12-18.svg) |
+| Root cause and execution diagram | [Diagnosis and workflow](evidence/organic-growth-diagnosis-workflow-2026-12-18.svg) |
+| Before and after search metadata | [Published implementation comparison](evidence/organic-traffic-before-after-metadata-2026-12-18.svg) |
+| Traffic growth phases | [Phase 1](evidence/phase-verification-reports/organic-traffic-growth-phase-01-2026-12-18.md) · [Phase 2](evidence/phase-verification-reports/organic-traffic-growth-phase-02-2026-12-18.md) · [Phase 3](evidence/phase-verification-reports/organic-traffic-growth-phase-03-2026-12-18.md) |
+| Business impact measurement | [Organic growth measurement plan](reports/organic-growth-measurement-plan-2026-12-18.md) |
 | Initial SEO audit | [Initial audit](audits/initial-seo-audit.md) |
 | Technical SEO | [Technical audit](audits/technical-seo-audit.md) |
 | GSC baseline | [Baseline transcription](evidence/google-search-console/baseline.md) |
