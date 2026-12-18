@@ -185,3 +185,9 @@
 - Three contextual internal links and three official references, balanced tax/residency statements. Original URL, SEO metadata, canonical and examples retained.
 - Cumulative 147 headings, 80 contextual placements, 17 targeted guides, 19 metadata updates, 15/79 priority URLs tested. 76% provisional readiness; no new Google crawl request or measured organic gains.
 - [Actual verification](evidence/phase-verification-reports/high-roi-digital-research-benefits-buyer-checklist-2026-12-18.md).
+
+## 2026-12-18 — High ROI commercial, off-plan and investment planning
+- Published three logical headings and body sections across desktop/mobile and verified the public DOM, three contextual internal links and two official DLD references.
+- Google Index reported URL is on Google; live test was successful before the new publication. Fresh recrawl/new indexing request and performance evidence pending.
+- Cumulative 150 headings, 83 internal link placements, 17 targeted guides, 19 metadata updates, 15/79 priority URLs inspected. High ROI article 17/20 main sections optimized; overall working estimate 76% unchanged.
+- [Phase verification](evidence/phase-verification-reports/high-roi-commercial-offplan-investment-planning-2026-12-18.md)
