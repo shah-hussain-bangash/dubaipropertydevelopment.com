@@ -58,8 +58,8 @@ Targets are aspirational and not measured current scores or guarantees of organi
 |---|---|
 | Historical redirect errors | 14/14 examples pass individual Google live fetch tests; historical report clearance and exact HTTP chains are not yet confirmed |
 | Historical 404 examples | All eight triaged; seven live-tested: one recovered at fetch level and six returned 404; one wildcard-like non-content entry classified without live test |
-| Priority indexation recovery | 12/79 historical sitemap-matched URLs individually live-tested, all twelve technically eligible; 67 remaining |
-| Indexing requests | One accepted for the canonical investment article; no newly indexed URLs confirmed |
+| Priority indexation recovery | 14/79 historical sitemap-matched URLs individually live-tested, all fourteen technically eligible; 65 remaining |
+| Indexing requests | Two accepted: canonical investment article and revised blockchain article; no newly indexed URLs confirmed |
 | Sitemap inventory | Historical baseline: 292 entries; current three-child check: 290 entries, password-reset absent; not a full HTTP crawl |
 | Homepage metadata | Updated and confirmed in Google-tested public HTML |
 | Developer directory metadata | Updated and confirmed in Google-tested public HTML; canonical preserved |
@@ -251,11 +251,13 @@ Historical Google reports show both agent-login and password-reset indexed. Agen
 
 - **FAQ follow-up:** 120 former keyword entries across 12 groups replaced with 12 distinct Q&A pairs. Matched mobile questions and answers verified in the live DOM (12/12), three new contextual internal-link placements and three official source-link placements. Post-change Google smartphone live crawl passed at 10:15:49 AM Dubai. No FAQ schema or rich result claimed. [FAQ replacement evidence](evidence/google-search-console/blockchain-faq-keyword-cleanup-2026-12-18.md).
 
+**Batch 10 (18 December):** Google accepted the blockchain article for priority recrawling after the metadata, claim corrections and FAQ work. Two new sitemap-matched candidates (Best Deals for Property Investors and AI Transforming Dubai Real Estate) had successful smartphone live inspections at 10:30:32 AM and 10:31:47 AM, both eligible but historically excluded. Identified content and snippet improvements; did not publish changes or request indexing for these two yet. Cohort 14/79, 65 remaining. [Actual inspection and recrawl evidence](evidence/google-search-console/indexation-recovery-batch-10-2026-12-18.md).
+
 ## Next implementation priorities
 
 | Priority | Task | Current status |
 |---|---|---|
-| Critical | Review remaining 67 sitemap-matched unindexed URLs | In progress |
+| Critical | Review remaining 65 sitemap-matched unindexed URLs | In progress |
 | High | Utility-page indexability and sitemap cleanup | Password-reset noindex implemented and sitemap absence verified; Google noindex live-confirmed; removal pending; 10/10 historical statuses reviewed; password-reset live noindex confirmed; signed-out function and remaining XML cleanup pending |
 | Critical | Differentiate development partnership, directory and overlapping developer pages | Top Developers comparison intent implemented; mobile opening parity verified; [five profile rewrites prepared](implementation/top-developers-profile-rewrite-draft-2026-12-18.md), publication pending editor recovery |
 | Critical | Optimize high-impression, low-CTR landing pages | Fifteen public metadata snippets verified (all fifteen Google-tested); continue |
