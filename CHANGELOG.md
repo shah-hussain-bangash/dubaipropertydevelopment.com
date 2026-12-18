@@ -79,3 +79,10 @@
 - Published and verified Rank Math metadata, four logical opening sections in both responsive editions, three contextual links and three source references.
 - Google smartphone live test 10:39:54 AM passed with new metadata and one valid breadcrumb. Cumulative 16 metadata updates, 14 guides, 35 headings and 40 contextual link placements. Cohort unchanged at 14/79.
 - Older article sections, actual indexing, rankings, CTR and CWV remain pending. [Actual verification](evidence/google-search-console/investor-deals-on-page-verification-2026-12-18.md).
+
+
+## 2026-12-18 — Investor deals claim correction follow-up
+
+- Rewrote five logical sections in desktop and mobile layouts; verified matching live DOM and corrected selected tax, rental yield, guaranteed-return and residency claims. Added one contextual link and official reference placement.
+- Google smartphone live test 10:46:43 AM passed. Totals: 16 metadata updates, 14 guides, 40 headings and 41 contextual internal-link placements. Priority cohort unchanged 14/79; no indexing request or result claimed.
+- Other legacy sections and keyword lists remain. [Evidence](evidence/google-search-console/investor-deals-risk-claim-correction-2026-12-18.md).
