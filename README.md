@@ -49,6 +49,7 @@ The earlier 16 September–15 December baseline of 538 clicks and 130,005 impres
 | [Top 20 developers](https://dubaipropertydevelopment.com/top-20-developers/) | 6,820 | 15 | 0.22% | Updated stale metadata; differentiated project/brochure intent |
 | 16 | Replaced 120 keyword-only paragraphs with 12 genuine responsive FAQs, added three contextual links, passed live Google test and requested indexing | [Verified FAQ cleanup and Google recrawl](evidence/phase-verification-reports/organic-traffic-growth-phase-16-2026-12-18.md) | 27/27 sections and 12/12 FAQs complete; recrawl accepted, index inclusion and traffic pending |
 | 17 | Added and verified two contextual inbound links from agency and partnership pages to the optimized guide | [Live discovery-path evidence](evidence/phase-verification-reports/organic-traffic-growth-phase-17-2026-12-18.md) | Two source URLs link to target; crawling, indexation and traffic outcomes pending |
+| 18 | Compared the submitted sitemap report and all live XML child files; identified two historical redirect candidates still present | [Sitemap verification](evidence/phase-verification-reports/organic-traffic-growth-phase-18-2026-12-18.md) | Three child sitemaps successful; 184/289 indexed, 105 excluded; repair candidates need live destination checks |
 | [Contractors directory](https://dubaipropertydevelopment.com/list-of-contractor/) | 6,567 | 49 | 0.75% | [Metadata published and public verified](evidence/phase-verification-reports/organic-traffic-growth-phase-04-2026-12-18.md); directory content review pending |
 
 Observed Search Console page report, 17 Sep–16 Dec 2026. CTR calculated from clicks/impressions. [Phase 1 baseline](evidence/phase-verification-reports/organic-traffic-growth-phase-01-2026-12-18.md) · [Phase 2](evidence/phase-verification-reports/organic-traffic-growth-phase-02-2026-12-18.md) · [Phase 3 query report](evidence/phase-verification-reports/organic-traffic-growth-phase-03-2026-12-18.md).
@@ -350,6 +351,14 @@ No ranking, snippet appearance, CTR gain or indexing gain is claimed yet. The ho
 
 **Organic traffic growth program — Phase 17 (18 December):** Published two contextual inbound links from the agency resource block and partnership article introduction to the completed buyer guide. Verified one same-tab anchor on each normal public source URL, preserved existing resource links and inventory and original partnership introduction. No new Google test or index request; the prior recrawl remains queued. [Phase 17 evidence](evidence/phase-verification-reports/organic-traffic-growth-phase-17-2026-12-18.md).
 
+**Organic traffic growth program — Phase 18 (18 December):** Sitemap index and all three child sitemaps successful. Live XML contains 287 unique HTTPS URLs versus 289 discovered in Google's dated report. Filtered index coverage last updated 14 December: 184 indexed and 105 excluded (79 crawled, 24 discovered, two redirected). Both historical redirect examples remain in XML; current destinations not verified. The agency guide is present exactly once in page sitemap 1. No production settings changed or new indexing requested. [Phase 18 evidence](evidence/phase-verification-reports/organic-traffic-growth-phase-18-2026-12-18.md).
+
+### Submitted sitemap coverage — measured Google data
+
+![Sitemap and indexation coverage dashboard: 184 indexed, 105 excluded, 287 current live XML URLs](evidence/sitemap-coverage-dashboard-2026-12-18.svg)
+
+*Source: Google Search Console sitemap-filtered report last updated 14 December and live XML checked 18 December. Not an all-known-pages report or proof of traffic growth.*
+
 Historical GSC property-level query totals, 16 September–15 December 2026:
 
 | Exact query | Clicks | Impressions | CTR | Strategy |
@@ -490,6 +499,7 @@ Next milestone: 85–90% estimated readiness after substantial verified progress
 | Agency article main-section completion and fresh Google live test | [Phase 15 Google and public DOM evidence](evidence/phase-verification-reports/organic-traffic-growth-phase-15-2026-12-18.md) |
 | Agency article FAQ cleanup and Google indexing request | [Phase 16 production and Google verification](evidence/phase-verification-reports/organic-traffic-growth-phase-16-2026-12-18.md) |
 | Agency guide discovery links from two production source pages | [Phase 17 public DOM verification](evidence/phase-verification-reports/organic-traffic-growth-phase-17-2026-12-18.md) |
+| Sitemap and submitted URL indexation coverage | [Phase 18 verification](evidence/phase-verification-reports/organic-traffic-growth-phase-18-2026-12-18.md) · [Dashboard](evidence/sitemap-coverage-dashboard-2026-12-18.svg) |
 | Contractor directory growth plan | [Published metadata and live verification](evidence/phase-verification-reports/organic-traffic-growth-phase-04-2026-12-18.md) · [Prior diagnostic and pending content checklist](implementation/contractor-directory-growth-phase-04-2026-12-18.md) |
 | Traffic growth phases | [Phase 1](evidence/phase-verification-reports/organic-traffic-growth-phase-01-2026-12-18.md) · [Phase 2](evidence/phase-verification-reports/organic-traffic-growth-phase-02-2026-12-18.md) · [Phase 3](evidence/phase-verification-reports/organic-traffic-growth-phase-03-2026-12-18.md) |
 | Business impact measurement | [Organic growth measurement plan](reports/organic-growth-measurement-plan-2026-12-18.md) |
