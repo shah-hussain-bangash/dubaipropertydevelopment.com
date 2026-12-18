@@ -288,3 +288,6 @@
 
 ## 2026-12-18 — Organic traffic growth phase 17
 - Published and verified two contextual inbound internal links to completed agency guide from the agency landing page and partnership article. 110 logical link placements, 196 headings, 18 guides. No new Google test or traffic gains. [Evidence](evidence/phase-verification-reports/organic-traffic-growth-phase-17-2026-12-18.md).
+
+## 2026-12-18 — Organic traffic growth phase 18
+- Verified three successful child sitemaps and 287 unique live HTTPS URLs. Google last reported 289 discovered and 184 indexed, 105 excluded in sitemap-filtered coverage. Two historical redirect candidates remained in live XML; current destinations pending. No production configuration changes or index request. [Evidence](evidence/phase-verification-reports/organic-traffic-growth-phase-18-2026-12-18.md) · [Coverage diagram](evidence/sitemap-coverage-dashboard-2026-12-18.svg).
