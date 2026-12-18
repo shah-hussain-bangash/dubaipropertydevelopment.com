@@ -221,3 +221,8 @@
 - Reorganized README around the business challenge, latest observed search traffic, diagnosis, landing-page and query opportunity, published changes, validation and post-change measurement.
 - Added three SVG evidence visualizations (traffic baseline, diagnostic workflow, before/after metadata) and a commercial impact measurement plan; preserved existing authentic PageSpeed screenshots and detailed reports.
 - Explicitly distinguished search clicks from visitors, implementation counts from traffic outcomes, and illustrative CTR scenarios from forecasts. No new production edits, ranking, leads or revenue results claimed.
+
+
+## 2026-12-18 — Contractor directory Phase 04 publication
+- WordPress access restored; published contractor directory metadata and verified exact rendered title/description, canonical, robots and 43 preserved listings.
+- Former malformed link already corrected in newer live directory; no attribution. 21 unique metadata URLs publicly verified, 19 previously Google-tested; no measured traffic gains. [Production evidence](evidence/phase-verification-reports/organic-traffic-growth-phase-04-2026-12-18.md).
