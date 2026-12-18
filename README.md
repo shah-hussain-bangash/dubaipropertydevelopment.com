@@ -59,13 +59,13 @@ Targets are aspirational and not measured current scores or guarantees of organi
 | Historical redirect errors | 14/14 examples pass individual Google live fetch tests; historical report clearance and exact HTTP chains are not yet confirmed |
 | Historical 404 examples | All eight triaged; seven live-tested: one recovered at fetch level and six returned 404; one wildcard-like non-content entry classified without live test |
 | Priority indexation recovery | 14/79 historical sitemap-matched URLs individually live-tested, all fourteen technically eligible; 65 remaining |
-| Indexing requests | Two accepted: canonical investment article and revised blockchain article; no newly indexed URLs confirmed |
+| Indexing requests | Three accepted: canonical investment article, revised blockchain article and investor-deals article; no newly indexed URLs confirmed |
 | Sitemap inventory | Historical baseline: 292 entries; current three-child check: 290 entries, password-reset absent; not a full HTTP crawl |
 | Homepage metadata | Updated and confirmed in Google-tested public HTML |
 | Developer directory metadata | Updated and confirmed in Google-tested public HTML; canonical preserved |
 | Keyword differentiation | Three exact queries analyzed, sixteen priority metadata updates verified (all sixteen Google-tested); partnership, pooled investment, joint venture, buyer, Dubai South builder and development due-diligence intent differentiated |
 | PageSpeed | Mobile/desktop baseline captured; performance fixes and post-change retest pending |
-| AEO, GEO, internal linking | Fourteen targeted direct-answer introductions, fifty-three updated/added headings and forty-four contextual internal link placements verified across fourteen guides; broader implementation pending |
+| AEO, GEO, internal linking | Fourteen targeted direct-answer introductions, seventy-one updated/added headings and forty-seven contextual internal link placements verified across fourteen guides; broader implementation pending |
 
 **Indexation cohort:** The historical GSC report identifies 190 crawled-currently-not-indexed URLs: 97 page/other, 42 AJAX endpoints, 31 assets, 17 query variants, 2 feeds, 1 taxonomy. 79 exact sitemap matches across the cohort are the priority review queue, not an additional category. The historical figures still need Google report reprocessing; the live tests do not prove Google index inclusion.
 
@@ -258,6 +258,8 @@ Historical Google reports show both agent-login and password-reset indexed. Agen
 **Investor deals claim correction follow-up (18 December):** corrected five additional logical sections in both responsive editions, including unsupported tax, rental yield, guaranteed return and residency assurances. Verified all five published heading and text pairs, one additional contextual internal link and one official FTA reference. Google smartphone live test 10:46:43 AM passed with self-canonical and valid breadcrumb. Remaining repetitive headings and desktop keyword lists require cleanup; actual indexing and ranking not established. [Verification evidence](evidence/google-search-console/investor-deals-risk-claim-correction-2026-12-18.md).
 
 **Investor deals FAQ follow-up (18 December):** replaced 120 keyword-only paragraphs across 12 lists with 12 direct-answer FAQs, matched 12/12 questions and answers on desktop/mobile and verified 13 logical heading updates, 3 contextual links and 2 official DLD references. Google smartphone live test 10:53:33 AM passed. Sixteen repeated phrase heading widgets and older main-article sections remain; no FAQ rich result or index inclusion claimed. [Actual verification evidence](evidence/google-search-console/investor-deals-faq-keyword-cleanup-2026-12-18.md).
+
+**Investor deals final article rewrite and recrawl (18 December):** rewrote the remaining 18 logical heading/body sections in both responsive editions. Public DOM verified 18/18 matching pairs, zero targeted repeated phrase heading or text widgets, zero matches for six exact former promotional claims, 12 retained FAQs, three additional contextual links and four official DLD reference placements. Google smartphone live test 11:05:45 AM passed; Google accepted the indexing request into its priority crawl queue. The unique cohort is unchanged at 14/79; actual index inclusion and rankings remain unconfirmed. [Actual final verification and recrawl evidence](evidence/google-search-console/investor-deals-final-article-rewrite-and-recrawl-2026-12-18.md).
 
 ## Next implementation priorities
 
