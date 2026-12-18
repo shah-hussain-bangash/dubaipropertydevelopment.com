@@ -37,3 +37,9 @@
 - Published new metadata, two focused H2s, direct-answer opening, five indicators and four contextual links; preserved URL and layout.
 - Google live test 5:24 PM passed and verified metadata; remaining 26 sections and actual indexing pending. Already counted in priority live-test cohort.
 - [Evidence](evidence/google-search-console/investment-trends-on-page-verification-2026-12-17.md).
+
+## 2026-12-18 — Top developers project-comparison guide
+- Published metadata, two H2 revisions, three focused text widgets, six comparison criteria and four contextual links. Public DOM and Google live-tested metadata verified at 9:10:29 AM.
+- Historical exclusion remains; no new indexing request or unique cohort increment. Hidden original mobile article and remaining unsupported claims require review.
+- Refreshed README dashboard with 14 metadata updates, 12 enhanced guides, 16 headings and 31 contextual links; 76% baseline retained.
+- [Evidence](evidence/google-search-console/top-developers-on-page-verification-2026-12-18.md).
