@@ -47,6 +47,7 @@ The earlier 16 September–15 December baseline of 538 clicks and 130,005 impres
 | [Homepage](https://dubaipropertydevelopment.com/) | 20,105 | 25 | 0.12% | Commercial positioning optimized earlier; monitor ranking |
 | [Top 50 developers](https://dubaipropertydevelopment.com/top-50-property-developers-in-dubai/) | 8,026 | 137 | 1.71% | Protect relatively strong search performance |
 | [Top 20 developers](https://dubaipropertydevelopment.com/top-20-developers/) | 6,820 | 15 | 0.22% | Updated stale metadata; differentiated project/brochure intent |
+| 16 | Replaced 120 keyword-only paragraphs with 12 genuine responsive FAQs, added three contextual links, passed live Google test and requested indexing | [Verified FAQ cleanup and Google recrawl](evidence/phase-verification-reports/organic-traffic-growth-phase-16-2026-12-18.md) | 27/27 sections and 12/12 FAQs complete; recrawl accepted, index inclusion and traffic pending |
 | [Contractors directory](https://dubaipropertydevelopment.com/list-of-contractor/) | 6,567 | 49 | 0.75% | [Metadata published and public verified](evidence/phase-verification-reports/organic-traffic-growth-phase-04-2026-12-18.md); directory content review pending |
 
 Observed Search Console page report, 17 Sep–16 Dec 2026. CTR calculated from clicks/impressions. [Phase 1 baseline](evidence/phase-verification-reports/organic-traffic-growth-phase-01-2026-12-18.md) · [Phase 2](evidence/phase-verification-reports/organic-traffic-growth-phase-02-2026-12-18.md) · [Phase 3 query report](evidence/phase-verification-reports/organic-traffic-growth-phase-03-2026-12-18.md).
@@ -80,8 +81,8 @@ Observed Search Console page report, 17 Sep–16 Dec 2026. CTR calculated from c
 | Unique landing-page metadata URLs publicly verified | **22** |
 | Of those, URLs previously Google live-tested | **20** |
 | Targeted direct-answer guides | **18** |
-| Updated/added logical headings | **183** |
-| Contextual internal-link placements | **105** |
+| Updated/added logical headings | **196** |
+| Contextual internal-link placements | **108** |
 | Priority sitemap-matched excluded URLs live-tested | **16 / 79** |
 | Accepted Google priority crawl requests | **5** |
 
@@ -344,6 +345,8 @@ No ranking, snippet appearance, CTR gain or indexing gain is claimed yet. The ho
 
 **Organic traffic growth program — Phase 15 (18 December):** Main agency article completed (27/27 sections). Public DOM verified three revised heading and body pairs, illustrative vacancy and expense example, two added contextual links and retained metadata. Google smartphone live test at 3:15:22 PM Dubai passed; fetch successful, crawling and indexing permitted, self-canonical and one valid breadcrumb. Historical crawled-not-indexed remains; 12 legacy keyword lists need FAQ cleanup before indexing request. [Phase 15 evidence](evidence/phase-verification-reports/organic-traffic-growth-phase-15-2026-12-18.md).
 
+**Organic traffic growth program — Phase 16 (18 December):** Published 12 responsive FAQs replacing 120 desktop keyword-only paragraphs; public DOM confirmed zero exact surviving old paragraphs, all 12 matching answer pairs and 12 question pairs with one punctuation variant. Three contextual links, self-canonical and metadata retained. Google smartphone live test at 3:35:19 PM Dubai passed, with one valid breadcrumb. Indexing request accepted into priority crawl queue. Three related pages had no inbound link to this article; discovery improvement remains. No actual index inclusion or traffic lift claimed. [Phase 16 evidence](evidence/phase-verification-reports/organic-traffic-growth-phase-16-2026-12-18.md).
+
 Historical GSC property-level query totals, 16 September–15 December 2026:
 
 | Exact query | Clicks | Impressions | CTR | Strategy |
@@ -482,6 +485,7 @@ Next milestone: 85–90% estimated readiness after substantial verified progress
 | Agency offers transaction and broker evaluation | [Public DOM and official title, charge and broker services](evidence/phase-verification-reports/organic-traffic-growth-phase-13-2026-12-18.md) |
 | Agency offers digital search, amenities and seasonal promotions | [Phase 14 public DOM evidence](evidence/phase-verification-reports/organic-traffic-growth-phase-14-2026-12-18.md) |
 | Agency article main-section completion and fresh Google live test | [Phase 15 Google and public DOM evidence](evidence/phase-verification-reports/organic-traffic-growth-phase-15-2026-12-18.md) |
+| Agency article FAQ cleanup and Google indexing request | [Phase 16 production and Google verification](evidence/phase-verification-reports/organic-traffic-growth-phase-16-2026-12-18.md) |
 | Contractor directory growth plan | [Published metadata and live verification](evidence/phase-verification-reports/organic-traffic-growth-phase-04-2026-12-18.md) · [Prior diagnostic and pending content checklist](implementation/contractor-directory-growth-phase-04-2026-12-18.md) |
 | Traffic growth phases | [Phase 1](evidence/phase-verification-reports/organic-traffic-growth-phase-01-2026-12-18.md) · [Phase 2](evidence/phase-verification-reports/organic-traffic-growth-phase-02-2026-12-18.md) · [Phase 3](evidence/phase-verification-reports/organic-traffic-growth-phase-03-2026-12-18.md) |
 | Business impact measurement | [Organic growth measurement plan](reports/organic-growth-measurement-plan-2026-12-18.md) |
