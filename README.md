@@ -168,8 +168,10 @@ Both guides were already indexed, so these are not recovered unindexed URLs. No 
 - **Before:** Top Developers In Dubai | Trusted Real Estate Builders
 - **After:** Top Developers In Dubai | Project Comparison Guide
 - **Meta description:** Compare Dubai developers by project location, delivery history, construction status, payment terms and after-sales support before shortlisting a property.
-- **Verification:** Two H2s and three text widgets revised; direct answer, six comparison criteria and four contextual links verified on the normal URL. Google smartphone live test 18 December at 9:10:29 AM passed; tested HTML confirmed updated title and description, self-canonical and one valid breadcrumb. Historical exclusion still reported; already counted in batch 01. Hidden original mobile article copy and remaining unsupported claims require review. No new recrawl request.
+- **Verification:** Two H2s and three text widgets revised; direct answer, six comparison criteria and four contextual links verified on the normal URL. Google smartphone live test 18 December at 9:10:29 AM passed; tested HTML confirmed updated title and description, self-canonical and one valid breadcrumb. Historical exclusion still reported; already counted in batch 01. A subsequent mobile-only correction synchronized all five revised widget pairs with the desktop article, including four links; remaining older sections and unsupported claims require review. No new recrawl request.
 - [Public page](https://dubaipropertydevelopment.com/top-developers-in-dubai/) · [Implementation and Google verification](evidence/google-search-console/top-developers-on-page-verification-2026-12-18.md)
+
+**Responsive parity follow-up (18 December):** published three mobile text widgets and two counterpart headings, removed the redundant mobile introductory H2, confirmed public DOM text parity in all five widget pairs, and checked four visible contextual links in the 360 px Elementor mobile preview. Phone article container client/scroll width both 345 px; desktop container hidden in that preview. No additional unique content counts or Google test claimed. Older sections, signed-out device testing and indexing remain pending. [Responsive verification report](evidence/phase-verification-reports/top-developers-mobile-parity-2026-12-18.md).
 
 No ranking, snippet appearance, CTR gain or indexing gain is claimed yet. The homepage recrawl request was rejected due to the daily quota; no new directory request was made. The stronger Top 50 guide's existing URL and content are protected.
 
@@ -239,7 +241,7 @@ Historical Google reports show both agent-login and password-reset indexed. Agen
 |---|---|---|
 | Critical | Review remaining 68 sitemap-matched unindexed URLs | In progress |
 | High | Utility-page indexability and sitemap cleanup | Password-reset noindex implemented and sitemap absence verified; Google noindex live-confirmed; removal pending; 10/10 historical statuses reviewed; password-reset live noindex confirmed; signed-out function and remaining XML cleanup pending |
-| Critical | Differentiate development partnership, directory and overlapping developer pages | Top Developers comparison intent implemented; hidden legacy mobile copy and remaining claims need review |
+| Critical | Differentiate development partnership, directory and overlapping developer pages | Top Developers comparison intent implemented; mobile opening parity verified; remaining sections and claims need review |
 | Critical | Optimize high-impression, low-CTR landing pages | Fourteen public metadata snippets verified (all fourteen Google-tested); continue |
 | High | Improve contextual internal linking, direct answers and reference-backed content | Twelve targeted guides implemented; broader work pending |
 | High | Improve layout stability, mobile and desktop performance | Baseline measured; fixes pending |
