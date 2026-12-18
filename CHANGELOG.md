@@ -325,3 +325,9 @@
 - Diagnosed agency article editor mismatch; no WordPress content overwritten. Prepared unpublished buyer-selection draft with official DLD broker-directory reference.
 - Updated README and added original evidence visual and report. No fresh traffic uplift, new index inclusion or readiness increase asserted.
 - [Verification](evidence/phase-verification-reports/organic-traffic-growth-phase-24-2026-12-18.md) · [Evidence visual](evidence/directory-recrawl-phase-24-2026-12-18.svg).
+
+## 2026-12-18 — Organic traffic growth Phase 25
+- Verified already-indexed Top 20 developer and contractor landing pages via Google smartphone live tests, exact latest title/description, successful fetch, crawl/index eligibility, self-canonical and one valid breadcrumb per URL.
+- Google accepted two priority recrawl requests; 24/24 tracked distinct metadata URLs individually Google live-tested at least once. Three additional already-indexed directory recrawls across phases 24–25.
+- Published report and visual; updated README tracking and priorities. No fresh WordPress edit, newly indexed page, measured traffic gain or readiness score increase claimed.
+- [Verification](evidence/phase-verification-reports/organic-traffic-growth-phase-25-2026-12-18.md) · [Evidence visual](evidence/directory-recrawl-phase-25-2026-12-18.svg).
