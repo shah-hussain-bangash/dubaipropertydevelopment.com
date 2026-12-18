@@ -157,3 +157,10 @@
 - Added one contextual internal link and two DLD references; hypothetical 8% gross / 5.7% net example.
 - Cumulative 17 guides, 135 headings, 68 contextual internal links, 19 metadata updates. No additional index request or Google live test; 76% provisional readiness maintained.
 - [Verification](evidence/phase-verification-reports/high-roi-intro-yield-responsive-verification-2026-12-18.md).
+
+
+## 2026-12-18 — High ROI property type comparison
+- Published three logical sections for residential, commercial and off-plan property in both responsive layouts; 6/6 widget pairs verified in the normal public DOM.
+- Three contextual internal links and two official DLD reference placements, earlier yield example retained. Existing canonical, metadata and robots preserved.
+- Cumulative 138 headings, 71 contextual internal link placements, 17 targeted guides, 19 metadata updates. No new Google live test, recrawl request or measured ranking/CTR improvement. Readiness remains provisional 76%.
+- [Actual verification](evidence/phase-verification-reports/high-roi-property-type-comparison-2026-12-18.md).
