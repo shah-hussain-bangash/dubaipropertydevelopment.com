@@ -114,3 +114,10 @@
 - Rewrote remaining ten logical heading/body sections in both responsive editions; public DOM confirmed 10/10 heading and body pairs, three contextual internal links and four authoritative references.
 - Google smartphone live test 11:22:05 AM passed; canonical and one valid breadcrumb confirmed. Cumulative 17 metadata updates, 15 guides, 86 headings, 53 contextual links; unique cohort unchanged 14/79, 65 pending.
 - Twelve legacy keyword lists still need FAQ cleanup. No new indexing request or measured ranking, indexing, CTR or performance gain. [Actual verification](evidence/google-search-console/ai-real-estate-article-claim-correction-2026-12-18.md).
+
+
+## 2026-12-18 — AI real estate FAQ cleanup and recrawl
+
+- Replaced 120 keyword-only paragraphs with 12 practical FAQs, 13 logical headings, three contextual link placements and two official DLD references. Public DOM verified all twelve matching responsive Q&A pairs and link destinations.
+- Google smartphone live test 11:29:21 AM passed, with valid breadcrumb and self-canonical. Indexing requested once and confirmed in priority crawl queue; four accepted requests total.
+- Cumulative 17 metadata updates, 15 guides, 99 headings, 56 contextual link placements; unique cohort 14/79, 65 pending. Actual indexing, ranking, CTR and CWV gains remain unverified. [Evidence](evidence/google-search-console/ai-real-estate-faq-keyword-cleanup-and-recrawl-2026-12-18.md).
