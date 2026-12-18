@@ -40,7 +40,7 @@ See [initial audit](audits/initial-seo-audit.md), [GSC baseline](evidence/google
 | Area | Working estimate | Aspirational target | Key qualification |
 |---|---:|---:|---|
 | Technical SEO | 75% | 100% | Individual crawl/indexability recovery remains |
-| On-page SEO | 82% | 98% | Sixteen priority public metadata updates verified (all sixteen Google-tested) |
+| On-page SEO | 82% | 98% | Seventeen priority public metadata updates verified (all seventeen Google-tested) |
 | Content SEO | 74% | 95% | Overlapping developer and investment articles |
 | AEO | 70% | 95% | Direct-answer content needs broader implementation |
 | GEO | 68% | 95% | Entity clarity, sources, and content differentiation remain |
@@ -63,9 +63,9 @@ Targets are aspirational and not measured current scores or guarantees of organi
 | Sitemap inventory | Historical baseline: 292 entries; current three-child check: 290 entries, password-reset absent; not a full HTTP crawl |
 | Homepage metadata | Updated and confirmed in Google-tested public HTML |
 | Developer directory metadata | Updated and confirmed in Google-tested public HTML; canonical preserved |
-| Keyword differentiation | Three exact queries analyzed, sixteen priority metadata updates verified (all sixteen Google-tested); partnership, pooled investment, joint venture, buyer, Dubai South builder and development due-diligence intent differentiated |
+| Keyword differentiation | Three exact queries analyzed, seventeen priority metadata updates verified (all seventeen Google-tested); partnership, pooled investment, joint venture, buyer, Dubai South builder and development due-diligence intent differentiated |
 | PageSpeed | Mobile/desktop baseline captured; performance fixes and post-change retest pending |
-| AEO, GEO, internal linking | Fourteen targeted direct-answer introductions, seventy-one updated/added headings and forty-seven contextual internal link placements verified across fourteen guides; broader implementation pending |
+| AEO, GEO, internal linking | Fifteen targeted direct-answer introductions, seventy-six updated/added headings and fifty contextual internal link placements verified across fifteen guides; broader implementation pending |
 
 **Indexation cohort:** The historical GSC report identifies 190 crawled-currently-not-indexed URLs: 97 page/other, 42 AJAX endpoints, 31 assets, 17 query variants, 2 feeds, 1 taxonomy. 79 exact sitemap matches across the cohort are the priority review queue, not an additional category. The historical figures still need Google report reprocessing; the live tests do not prove Google index inclusion.
 
@@ -261,6 +261,8 @@ Historical Google reports show both agent-login and password-reset indexed. Agen
 
 **Investor deals final article rewrite and recrawl (18 December):** rewrote the remaining 18 logical heading/body sections in both responsive editions. Public DOM verified 18/18 matching pairs, zero targeted repeated phrase heading or text widgets, zero matches for six exact former promotional claims, 12 retained FAQs, three additional contextual links and four official DLD reference placements. Google smartphone live test 11:05:45 AM passed; Google accepted the indexing request into its priority crawl queue. The unique cohort is unchanged at 14/79; actual index inclusion and rankings remain unconfirmed. [Actual final verification and recrawl evidence](evidence/google-search-console/investor-deals-final-article-rewrite-and-recrawl-2026-12-18.md).
 
+**AI in Dubai real estate (18 December):** published new intent-specific metadata and five answer-first sections with three contextual links and three official DLD sources, including December 2026 announcements. Public desktop/mobile pairs matched 5/5. Google smartphone live test 11:12:41 AM passed and tested HTML confirmed both metadata fields and canonical. Historical crawled-currently-not-indexed status and sitemap temporary processing error observed. Remaining 10 logical main-article sections and desktop keyword lists require review; no new request or actual indexing confirmed. [Actual verification](evidence/google-search-console/ai-real-estate-on-page-verification-2026-12-18.md).
+
 ## Next implementation priorities
 
 | Priority | Task | Current status |
@@ -268,8 +270,8 @@ Historical Google reports show both agent-login and password-reset indexed. Agen
 | Critical | Review remaining 65 sitemap-matched unindexed URLs | In progress |
 | High | Utility-page indexability and sitemap cleanup | Password-reset noindex implemented and sitemap absence verified; Google noindex live-confirmed; removal pending; 10/10 historical statuses reviewed; password-reset live noindex confirmed; signed-out function and remaining XML cleanup pending |
 | Critical | Differentiate development partnership, directory and overlapping developer pages | Top Developers comparison intent implemented; mobile opening parity verified; [five profile rewrites prepared](implementation/top-developers-profile-rewrite-draft-2026-12-18.md), publication pending editor recovery |
-| Critical | Optimize high-impression, low-CTR landing pages | Sixteen public metadata snippets verified (all sixteen Google-tested); continue |
-| High | Improve contextual internal linking, direct answers and reference-backed content | Fourteen targeted guides implemented; broader work pending |
+| Critical | Optimize high-impression, low-CTR landing pages | Seventeen public metadata snippets verified (all seventeen Google-tested); continue |
+| High | Improve contextual internal linking, direct answers and reference-backed content | Fifteen targeted guides implemented; broader work pending |
 | High | Improve layout stability, mobile and desktop performance | Baseline measured; fixes pending |
 | High | Validate site-wide structured data and local/business entity signals | Pending audit |
 | High | Audit independent backlinks and pursue authoritative outreach | Pending |
