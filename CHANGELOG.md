@@ -197,3 +197,9 @@
 - Google Search Console accepted the indexing request after publication; existing index inclusion confirmed, recrawl/results pending.
 - Totals: 154 headings, 87 contextual placements, 17 guides, 19 metadata updates, 15/79 distinct priority inspections. Provisional estimated readiness 76% unchanged.
 - [Actual verification](evidence/phase-verification-reports/high-roi-guide-completion-2026-12-18.md)
+
+## 2026-12-18 — Organic traffic growth Phase 01
+- Verified existing index inclusion of Why Invest page and continued exclusion of Trends; fresh Trends live test passed. Added referring internal link and data-backed market section on the two live pages, matching desktop/mobile.
+- Google recrawl request hit quota; retry 19 Dec. No new index inclusion or organic traffic gains attributed to this change.
+- Cumulative 156 headings, 89 contextual placements, 17 guides, 19 metadata updates and 15/79 distinct priority live tests; readiness estimate 76% unchanged.
+- [Verification](evidence/phase-verification-reports/organic-traffic-growth-phase-01-2026-12-18.md)
