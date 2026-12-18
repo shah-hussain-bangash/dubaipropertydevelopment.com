@@ -285,3 +285,6 @@
 ## 2026-12-18 — Organic traffic growth phase 16
 - Removed 120 keyword-only paragraphs, published 12 responsive FAQs and three contextual internal link placements. 196 logical headings, 108 link placements; main article and FAQs complete.
 - Google smartphone live test 3:35:19 PM passed; indexing request accepted. Three checked referring-page candidates lack a link to this article. Actual indexation and traffic pending. [Evidence](evidence/phase-verification-reports/organic-traffic-growth-phase-16-2026-12-18.md).
+
+## 2026-12-18 — Organic traffic growth phase 17
+- Published and verified two contextual inbound internal links to completed agency guide from the agency landing page and partnership article. 110 logical link placements, 196 headings, 18 guides. No new Google test or traffic gains. [Evidence](evidence/phase-verification-reports/organic-traffic-growth-phase-17-2026-12-18.md).
