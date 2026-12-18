@@ -62,6 +62,7 @@ Observed Search Console page report, 17 Sep–16 Dec 2026. CTR calculated from c
 | 03 | Corrected conflicting 2024/2025 dates on the Top 20 guide, aligned snippet to project profiles and brochures | [Actual keyword metrics and public DOM](evidence/phase-verification-reports/organic-traffic-growth-phase-03-2026-12-18.md) | Live metadata verified; Google retest pending |
 | 04 | Published contractor directory title and description; current 43-entry directory and corrected Multiplex link preserved | [Public DOM evidence](evidence/phase-verification-reports/organic-traffic-growth-phase-04-2026-12-18.md) · [Prior diagnostic](implementation/contractor-directory-growth-phase-04-2026-12-18.md) | Live metadata verified; Google retest and content review pending |
 | 05 | Confirmed an additional excluded agency-offers article was eligible in Google pre-change live test; published buyer-comparison metadata | [Google and public implementation evidence](evidence/phase-verification-reports/organic-traffic-growth-phase-05-2026-12-18.md) | 16/79 tested; actual inclusion, content rewrite and Google metadata retest pending |
+| 06 | Published a buyer-comparison introduction in the active Elementor article with official DLD reference; desktop/mobile public DOM verified | [Production verification and limitations](evidence/phase-verification-reports/organic-traffic-growth-phase-06-2026-12-18.md) | One section confirmed; 26 remaining, Google retest and traffic impact pending |
 
 ### Verified delivery at a glance
 
@@ -69,8 +70,8 @@ Observed Search Console page report, 17 Sep–16 Dec 2026. CTR calculated from c
 |---|---:|
 | Unique landing-page metadata URLs publicly verified | **22** |
 | Of those, URLs previously Google live-tested | **19** |
-| Targeted direct-answer guides | **17** |
-| Updated/added logical headings | **156** |
+| Targeted direct-answer guides | **18** |
+| Updated/added logical headings | **157** |
 | Contextual internal-link placements | **89** |
 | Priority sitemap-matched excluded URLs live-tested | **16 / 79** |
 | Accepted Google priority crawl requests | **5** |
@@ -169,7 +170,7 @@ Targets are aspirational and not measured current scores or guarantees of organi
 | Developer directory metadata | Previously Google-tested; Phase 2 refined title and description verified in live public DOM; Google retest pending; canonical preserved |
 | Keyword differentiation | Eight exact query observations analyzed, twenty-two unique priority metadata URLs public-DOM verified (nineteen previously Google-tested; directory, Top 20, contractor and agency-offers retests pending); partnership, pooled investment, joint venture, buyer, Dubai South builder and development due-diligence intent differentiated |
 | PageSpeed | Mobile/desktop baseline captured; performance fixes and post-change retest pending |
-| AEO, GEO, internal linking | Seventeen targeted direct-answer introductions, one hundred fifty-six updated/added headings and eighty-nine contextual internal link placements verified across seventeen guides; broader implementation pending |
+| AEO, GEO, internal linking | Eighteen targeted direct-answer introductions, one hundred fifty-seven updated/added headings and eighty-nine contextual internal link placements verified across eighteen guides; broader implementation pending |
 
 **Indexation cohort:** The historical GSC report identifies 190 crawled-currently-not-indexed URLs: 97 page/other, 42 AJAX endpoints, 31 assets, 17 query variants, 2 feeds, 1 taxonomy. 79 exact sitemap matches across the cohort are the priority review queue, not an additional category. The historical figures still need Google report reprocessing; the live tests do not prove Google index inclusion.
 
@@ -314,6 +315,8 @@ No ranking, snippet appearance, CTR gain or indexing gain is claimed yet. The ho
 
 **Organic traffic growth program — Phase 5 (18 December):** The agency-offers guide remains crawled-currently-not-indexed, with no referring page detected in Google. Pre-change smartphone live test at 2:21 PM passed; published a differentiated buyer-comparison title and description, verified in public DOM. 16/79 eligible priority live tests, 63 remaining; 22 metadata URLs public-DOM verified. [Phase 5 evidence](evidence/phase-verification-reports/organic-traffic-growth-phase-05-2026-12-18.md). Contractor directory template content edit remains pending safe access; no blind edits to older fallback HTML.
 
+**Organic traffic growth program — Phase 6 (18 December):** Published and verified the agency-offers introduction in the active Elementor desktop/mobile article. Both variants now use a practical buyer comparison and official DLD source. One logical section confirmed, 26 other sections not yet verified. Fallback was restored; Google retest and actual indexation/traffic impact pending. [Phase 6 evidence](evidence/phase-verification-reports/organic-traffic-growth-phase-06-2026-12-18.md).
+
 Historical GSC property-level query totals, 16 September–15 December 2026:
 
 | Exact query | Clicks | Impressions | CTR | Strategy |
@@ -414,7 +417,7 @@ Historical Google reports show both agent-login and password-reset indexed. Agen
 | High | Utility-page indexability and sitemap cleanup | Password-reset noindex implemented and sitemap absence verified; Google noindex live-confirmed; removal pending; 10/10 historical statuses reviewed; password-reset live noindex confirmed; signed-out function and remaining XML cleanup pending |
 | Critical | Differentiate development partnership, directory and overlapping developer pages | Top Developers comparison intent implemented; mobile opening parity verified; [five profile rewrites prepared](implementation/top-developers-profile-rewrite-draft-2026-12-18.md), publication pending editor recovery |
 | Critical | Optimize high-impression, low-CTR landing pages | Twenty-two unique URLs public-DOM verified; nineteen previously Google-tested; directory, Top 20, contractor and agency-offers retests pending; continue |
-| High | Improve contextual internal linking, direct answers and reference-backed content | Seventeen targeted guides implemented; broader work pending |
+| High | Improve contextual internal linking, direct answers and reference-backed content | Eighteen targeted guides enhanced; finish agency-offers article and broader implementation |
 | High | Improve layout stability, mobile and desktop performance | Baseline measured; fixes pending |
 | High | Validate site-wide structured data and local/business entity signals | Pending audit |
 | High | Audit independent backlinks and pursue authoritative outreach | Pending |
@@ -442,6 +445,7 @@ Next milestone: 85–90% estimated readiness after substantial verified progress
 | Root cause and execution diagram | [Diagnosis and workflow](evidence/organic-growth-diagnosis-workflow-2026-12-18.svg) |
 | Before and after search metadata | [Published implementation comparison](evidence/organic-traffic-before-after-metadata-2026-12-18.svg) |
 | Agency offers recovery | [Actual index status, live test and published metadata](evidence/phase-verification-reports/organic-traffic-growth-phase-05-2026-12-18.md) |
+| Agency offers editorial improvement | [Verified public responsive opening and DLD reference](evidence/phase-verification-reports/organic-traffic-growth-phase-06-2026-12-18.md) |
 | Contractor directory growth plan | [Published metadata and live verification](evidence/phase-verification-reports/organic-traffic-growth-phase-04-2026-12-18.md) · [Prior diagnostic and pending content checklist](implementation/contractor-directory-growth-phase-04-2026-12-18.md) |
 | Traffic growth phases | [Phase 1](evidence/phase-verification-reports/organic-traffic-growth-phase-01-2026-12-18.md) · [Phase 2](evidence/phase-verification-reports/organic-traffic-growth-phase-02-2026-12-18.md) · [Phase 3](evidence/phase-verification-reports/organic-traffic-growth-phase-03-2026-12-18.md) |
 | Business impact measurement | [Organic growth measurement plan](reports/organic-growth-measurement-plan-2026-12-18.md) |
