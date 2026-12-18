@@ -43,3 +43,9 @@
 - Historical exclusion remains; no new indexing request or unique cohort increment. Hidden original mobile article and remaining unsupported claims require review.
 - Refreshed README dashboard with 14 metadata updates, 12 enhanced guides, 16 headings and 31 contextual links; 76% baseline retained.
 - [Evidence](evidence/google-search-console/top-developers-on-page-verification-2026-12-18.md).
+
+## 2026-12-18 — Top Developers responsive article parity
+- Synchronized five mobile counterpart widgets (three text, two H2), removed redundant mobile introductory H2 and preserved article layout. Normal rendered DOM confirms all five match desktop text and four links are present.
+- Elementor mobile portrait width 360 px, phone article container client and scroll width 345 px, four links visible, desktop counterpart hidden.
+- No new Google live test, unique implementation count, ranking or index gain claimed. Other legacy sections and claims remain for review.
+- [Responsive evidence](evidence/phase-verification-reports/top-developers-mobile-parity-2026-12-18.md).
