@@ -164,3 +164,10 @@
 - Three contextual internal links and two official DLD reference placements, earlier yield example retained. Existing canonical, metadata and robots preserved.
 - Cumulative 138 headings, 71 contextual internal link placements, 17 targeted guides, 19 metadata updates. No new Google live test, recrawl request or measured ranking/CTR improvement. Readiness remains provisional 76%.
 - [Actual verification](evidence/phase-verification-reports/high-roi-property-type-comparison-2026-12-18.md).
+
+
+## 2026-12-18 — High ROI strategy, luxury and rental income
+- Three logical sections published across both responsive layouts, 6/6 widget pairs and links verified in the normal public DOM.
+- Three contextual internal link placements, two official DLD reference placements, and hypothetical vacancy sensitivity example added. Original metadata/canonical/robots and prior yield example retained.
+- 141 headings, 74 contextual internal placements, 17 targeted guides and 19 metadata updates. No new crawl request or measured organic gains. Provisional readiness remains 76%.
+- [Actual verification](evidence/phase-verification-reports/high-roi-strategy-luxury-rental-income-2026-12-18.md).
