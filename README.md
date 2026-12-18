@@ -3,13 +3,13 @@
 
 [Live website](https://dubaipropertydevelopment.com/) · [Zenith Group master SEO portfolio](https://github.com/shah-hussain-bangash/END-TO-END-SEO-ZENITH-GROUP) · [Evidence index](#evidence-and-deliverables) · [Roadmap](#next-implementation-priorities)
 
-**Last verified:** 17 December 2026 (Dubai). This is an ongoing real-world SEO implementation case study, with an evidence-first workflow. Preserve existing production URLs, layout and business functionality; measure outcomes after Google reprocessing.
+**Last verified:** 18 December 2026 (Dubai). This is an ongoing real-world SEO implementation case study, with an evidence-first workflow. Preserve existing production URLs, layout and business functionality; measure outcomes after Google reprocessing.
 
 ## SEO performance dashboard
 
-![Dubai Property Development — complete SEO readiness dashboard, category targets, measured baseline and verified implementation progress, 17 December 2026](evidence/seo-readiness-dashboard-2026-12-17.svg)
+![Dubai Property Development — complete SEO readiness dashboard, category targets, measured baseline and verified implementation progress, 18 December 2026](evidence/seo-readiness-dashboard-2026-12-18.svg)
 
-[Open full-resolution dashboard](evidence/seo-readiness-dashboard-2026-12-17.svg) · Working SEO estimates, dated measured baselines and verified implementation counts; not a Google-issued overall score.
+[Open full-resolution dashboard](evidence/seo-readiness-dashboard-2026-12-18.svg) · Working SEO estimates, dated measured baselines and verified implementation counts; not a Google-issued overall score.
 
 ## Executive summary
 
@@ -35,12 +35,12 @@ See [initial audit](audits/initial-seo-audit.md), [GSC baseline](evidence/google
 
 ## Current readiness assessment and aspirational targets
 
-**Estimated readiness: approximately 76% (judgment range 70–82%).** This is a dated, provisional working assessment, not an official Google score, independent tool audit or guarantee of ranking. The simple average of the nine rated categories is 76.4%; off-page SEO is excluded because it has not been fully audited. Local SEO, AEO, GEO and site-wide structured data estimates have lower confidence.
+**Estimated readiness: approximately 76% (judgment range 70–82%; 17 December baseline retained).** This is a dated, provisional working assessment, not an official Google score, independent tool audit or guarantee of ranking. The simple average of the nine rated categories is 76.4%; off-page SEO is excluded because it has not been fully audited. Local SEO, AEO, GEO and site-wide structured data estimates have lower confidence.
 
 | Area | Working estimate | Aspirational target | Key qualification |
 |---|---:|---:|---|
 | Technical SEO | 75% | 100% | Individual crawl/indexability recovery remains |
-| On-page SEO | 82% | 98% | Thirteen priority public metadata updates verified (all thirteen Google-tested) |
+| On-page SEO | 82% | 98% | Fourteen priority public metadata updates verified (all fourteen Google-tested) |
 | Content SEO | 74% | 95% | Overlapping developer and investment articles |
 | AEO | 70% | 95% | Direct-answer content needs broader implementation |
 | GEO | 68% | 95% | Entity clarity, sources, and content differentiation remain |
@@ -63,9 +63,9 @@ Targets are aspirational and not measured current scores or guarantees of organi
 | Sitemap inventory | Historical baseline: 292 entries; current three-child check: 290 entries, password-reset absent; not a full HTTP crawl |
 | Homepage metadata | Updated and confirmed in Google-tested public HTML |
 | Developer directory metadata | Updated and confirmed in Google-tested public HTML; canonical preserved |
-| Keyword differentiation | Three exact queries analyzed, thirteen priority metadata updates verified (all thirteen Google-tested); partnership, pooled investment, joint venture, buyer, Dubai South builder and development due-diligence intent differentiated |
+| Keyword differentiation | Three exact queries analyzed, fourteen priority metadata updates verified (all fourteen Google-tested); partnership, pooled investment, joint venture, buyer, Dubai South builder and development due-diligence intent differentiated |
 | PageSpeed | Mobile/desktop baseline captured; performance fixes and post-change retest pending |
-| AEO, GEO, internal linking | Eleven targeted direct-answer introductions, fourteen updated/added headings and twenty-seven new contextual internal links verified across eleven guides; broader implementation pending |
+| AEO, GEO, internal linking | Twelve targeted direct-answer introductions, sixteen updated/added headings and thirty-one new contextual internal links verified across twelve guides; broader implementation pending |
 
 **Indexation cohort:** The historical GSC report identifies 190 crawled-currently-not-indexed URLs: 97 page/other, 42 AJAX endpoints, 31 assets, 17 query variants, 2 feeds, 1 taxonomy. 79 exact sitemap matches across the cohort are the priority review queue, not an additional category. The historical figures still need Google report reprocessing; the live tests do not prove Google index inclusion.
 
@@ -163,6 +163,14 @@ Both guides were already indexed, so these are not recovered unindexed URLs. No 
 - **Verification:** Two revised Elementor headings and text widgets, direct answer, five comparison indicators and four contextual internal links observed on the normal URL. Google live test at 5:24:07 PM Dubai passed; tested HTML confirmed new title and description, self-canonical and one valid breadcrumb. Remaining 26 sections, H1, historical financial claims and signed-out/mobile review pending. Historical exclusion remains; already counted in batch 01 unique URL tests.
 - [Public page](https://dubaipropertydevelopment.com/property-investment-trends-in-dubai/) · [Implementation and Google verification](evidence/google-search-console/investment-trends-on-page-verification-2026-12-17.md)
 
+### Top developers in Dubai — project selection and comparison intent
+
+- **Before:** Top Developers In Dubai | Trusted Real Estate Builders
+- **After:** Top Developers In Dubai | Project Comparison Guide
+- **Meta description:** Compare Dubai developers by project location, delivery history, construction status, payment terms and after-sales support before shortlisting a property.
+- **Verification:** Two H2s and three text widgets revised; direct answer, six comparison criteria and four contextual links verified on the normal URL. Google smartphone live test 18 December at 9:10:29 AM passed; tested HTML confirmed updated title and description, self-canonical and one valid breadcrumb. Historical exclusion still reported; already counted in batch 01. Hidden original mobile article copy and remaining unsupported claims require review. No new recrawl request.
+- [Public page](https://dubaipropertydevelopment.com/top-developers-in-dubai/) · [Implementation and Google verification](evidence/google-search-console/top-developers-on-page-verification-2026-12-18.md)
+
 No ranking, snippet appearance, CTR gain or indexing gain is claimed yet. The homepage recrawl request was rejected due to the daily quota; no new directory request was made. The stronger Top 50 guide's existing URL and content are protected.
 
 ## Search intent and CTR opportunities
@@ -231,9 +239,9 @@ Historical Google reports show both agent-login and password-reset indexed. Agen
 |---|---|---|
 | Critical | Review remaining 68 sitemap-matched unindexed URLs | In progress |
 | High | Utility-page indexability and sitemap cleanup | Password-reset noindex implemented and sitemap absence verified; Google noindex live-confirmed; removal pending; 10/10 historical statuses reviewed; password-reset live noindex confirmed; signed-out function and remaining XML cleanup pending |
-| Critical | Differentiate development partnership, directory and overlapping developer pages | In progress |
-| Critical | Optimize high-impression, low-CTR landing pages | Thirteen public metadata snippets verified (all thirteen Google-tested); continue |
-| High | Improve contextual internal linking, direct answers and reference-backed content | Eleven targeted guides implemented; broader work pending |
+| Critical | Differentiate development partnership, directory and overlapping developer pages | Top Developers comparison intent implemented; hidden legacy mobile copy and remaining claims need review |
+| Critical | Optimize high-impression, low-CTR landing pages | Fourteen public metadata snippets verified (all fourteen Google-tested); continue |
+| High | Improve contextual internal linking, direct answers and reference-backed content | Twelve targeted guides implemented; broader work pending |
 | High | Improve layout stability, mobile and desktop performance | Baseline measured; fixes pending |
 | High | Validate site-wide structured data and local/business entity signals | Pending audit |
 | High | Audit independent backlinks and pursue authoritative outreach | Pending |
