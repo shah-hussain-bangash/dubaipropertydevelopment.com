@@ -59,13 +59,13 @@ Targets are aspirational and not measured current scores or guarantees of organi
 | Historical redirect errors | 14/14 examples pass individual Google live fetch tests; historical report clearance and exact HTTP chains are not yet confirmed |
 | Historical 404 examples | All eight triaged; seven live-tested: one recovered at fetch level and six returned 404; one wildcard-like non-content entry classified without live test |
 | Priority indexation recovery | 14/79 historical sitemap-matched URLs individually live-tested, all fourteen technically eligible; 65 remaining |
-| Indexing requests | Three accepted: canonical investment article, revised blockchain article and investor-deals article; no newly indexed URLs confirmed |
+| Indexing requests | Four accepted: canonical investment article, revised blockchain article, investor-deals article and AI real estate article; no newly indexed URLs confirmed |
 | Sitemap inventory | Historical baseline: 292 entries; current three-child check: 290 entries, password-reset absent; not a full HTTP crawl |
 | Homepage metadata | Updated and confirmed in Google-tested public HTML |
 | Developer directory metadata | Updated and confirmed in Google-tested public HTML; canonical preserved |
 | Keyword differentiation | Three exact queries analyzed, seventeen priority metadata updates verified (all seventeen Google-tested); partnership, pooled investment, joint venture, buyer, Dubai South builder and development due-diligence intent differentiated |
 | PageSpeed | Mobile/desktop baseline captured; performance fixes and post-change retest pending |
-| AEO, GEO, internal linking | Fifteen targeted direct-answer introductions, eighty-six updated/added headings and fifty-three contextual internal link placements verified across fifteen guides; broader implementation pending |
+| AEO, GEO, internal linking | Fifteen targeted direct-answer introductions, ninety-nine updated/added headings and fifty-six contextual internal link placements verified across fifteen guides; broader implementation pending |
 
 **Indexation cohort:** The historical GSC report identifies 190 crawled-currently-not-indexed URLs: 97 page/other, 42 AJAX endpoints, 31 assets, 17 query variants, 2 feeds, 1 taxonomy. 79 exact sitemap matches across the cohort are the priority review queue, not an additional category. The historical figures still need Google report reprocessing; the live tests do not prove Google index inclusion.
 
@@ -264,6 +264,8 @@ Historical Google reports show both agent-login and password-reset indexed. Agen
 **AI in Dubai real estate (18 December):** published new intent-specific metadata and five answer-first sections with three contextual links and three official DLD sources, including December 2026 announcements. Public desktop/mobile pairs matched 5/5. Google smartphone live test 11:12:41 AM passed and tested HTML confirmed both metadata fields and canonical. Historical crawled-currently-not-indexed status and sitemap temporary processing error observed. Remaining 10 logical main-article sections and desktop keyword lists require review; no new request or actual indexing confirmed. [Actual verification](evidence/google-search-console/ai-real-estate-on-page-verification-2026-12-18.md).
 
 **AI main-article claim correction (18 December):** ten additional logical sections rewritten in both responsive editions; verified 10/10 matching headings and body pairs in public DOM, three contextual links and four official reference placements. Google smartphone live test 11:22:05 AM passed, with valid breadcrumb and self-canonical. Main article revisions complete (15 sections); 12 remaining desktop keyword lists require FAQ cleanup before recrawl request. [Actual verification](evidence/google-search-console/ai-real-estate-article-claim-correction-2026-12-18.md).
+
+**AI FAQ cleanup and recrawl (18 December):** replaced 120 keyword-only paragraphs with 12 genuine FAQs, 13 logical headings, three contextual links and two official DLD references. Public DOM verified 12/12 matching desktop/mobile questions and answers with matching links. Google smartphone live test 11:29:21 AM passed; indexing request accepted into priority crawl queue. No new actual indexing or performance improvements measured. [Actual verification](evidence/google-search-console/ai-real-estate-faq-keyword-cleanup-and-recrawl-2026-12-18.md).
 
 ## Next implementation priorities
 
