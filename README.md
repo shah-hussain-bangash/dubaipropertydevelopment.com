@@ -33,7 +33,7 @@ The earlier 16 September–15 December baseline of 538 clicks and 130,005 impres
 | Observed issue | Diagnosis | Corrective action |
 |---|---|---|
 | 205 of 625 known URLs indexed | Significant historical exclusion; some exclusions legitimate | Classify utilities, assets, duplicates; recover valuable canonical content |
-| 190 crawled-currently-not-indexed URLs; 79 sitemap matches | Priority content needs individual inspection; not all 190 are pages | 16/79 unique URLs live-tested; 63 remain; improve content and linking |
+| 190 crawled-currently-not-indexed URLs; 79 sitemap matches | Priority content needs individual inspection; not all 190 are pages | 17/79 unique URLs live-tested; 62 remain; improve content and linking |
 | Average Google position 35.8 | Limited visibility in high-click ranking positions | Differentiate search intent, improve original value and independent authority |
 | 0.41% site-wide CTR | Search visibility is not converting efficiently into clicks | Refine titles/descriptions for high-impression URLs; measure by page/query |
 | Repetitive keyword lists and outdated claims | Content quality and trust issues identified on specific guides | Replace repetitive material with useful, evidence-based answers and check responsive parity |
@@ -83,17 +83,18 @@ Observed Search Console page report, 17 Sep–16 Dec 2026. CTR calculated from c
 | 23 | Published agency-directory title, description and focus keyword based on real search demand | [Phase 23 verification](evidence/phase-verification-reports/organic-traffic-growth-phase-23-2026-12-18.md) · [CTR and snippet visual](evidence/agency-ctr-phase-23-2026-12-18.svg) | Google live-tested HTML verified; actual CTR uplift pending |
 | 24 | Retested previously optimized A–Z directory in Google; requested priority recrawl; diagnosed agency article editor mismatch | [Verification and unpublished content draft](evidence/phase-verification-reports/organic-traffic-growth-phase-24-2026-12-18.md) · [Visual](evidence/directory-recrawl-phase-24-2026-12-18.svg) | Google live-tested exact metadata and accepted recrawl; agency content edit pending safe access |
 | 25 | Verified Top 20 developer and contractor metadata via Google live tests; submitted both for priority recrawl | [Phase 25 verification](evidence/phase-verification-reports/organic-traffic-growth-phase-25-2026-12-18.md) · [Two-page verification visual](evidence/directory-recrawl-phase-25-2026-12-18.svg) | Both previously indexed, exact metadata verified, two recrawls accepted; fresh traffic measurements pending |
+| 26 | Inspected new luxury-property-agent exclusion; published buyer-guide metadata and verified Google-tested HTML | [Phase 26 verification](evidence/phase-verification-reports/organic-traffic-growth-phase-26-2026-12-18.md) · [Before/after visual](evidence/luxury-agents-indexation-phase-26-2026-12-18.svg) | 17/79 priority exclusions live-tested; recrawl deferred pending content and links |
 
 ### Verified delivery at a glance
 
 | Technical and editorial implementation | Verified progress |
 |---|---:|
-| Unique landing-page metadata URLs verified in delivered HTML | **24** |
-| Of those, URLs previously Google live-tested | **24 / 24** |
+| Unique landing-page metadata URLs verified in delivered HTML | **25** |
+| Of those, URLs previously Google live-tested | **25 / 25** |
 | Targeted direct-answer guides | **19** |
 | Updated/added logical headings | **203** |
 | Contextual internal-link placements | **112** |
-| Priority sitemap-matched excluded URLs live-tested | **16 / 79** |
+| Priority sitemap-matched excluded URLs live-tested | **17 / 79** |
 | Accepted Google priority-exclusion crawl requests (historical tracked cohort) | **5** |
 | Additional already-indexed directory recrawls (Phases 24–25) | **3 confirmed** |
 
@@ -166,7 +167,7 @@ See [initial audit](audits/initial-seo-audit.md), [GSC baseline](evidence/google
 | Area | Working estimate | Aspirational target | Key qualification |
 |---|---:|---:|---|
 | Technical SEO | 75% | 100% | Individual crawl/indexability recovery remains |
-| On-page SEO | 82% | 98% | Twenty-four unique landing-page metadata URLs verified in delivered HTML; twenty-four Google-tested; latest A–Z, Top 20 and contractor metadata retests passed |
+| On-page SEO | 82% | 98% | Twenty-five unique landing-page metadata URLs verified in delivered HTML; twenty-five Google-tested; latest A–Z, Top 20 and contractor metadata retests passed |
 | Content SEO | 74% | 95% | Overlapping developer and investment articles |
 | AEO | 70% | 95% | Direct-answer content needs broader implementation |
 | GEO | 68% | 95% | Entity clarity, sources, and content differentiation remain |
@@ -184,12 +185,12 @@ Targets are aspirational and not measured current scores or guarantees of organi
 |---|---|
 | Historical redirect errors | 14/14 examples pass individual Google live fetch tests; historical report clearance and exact HTTP chains are not yet confirmed |
 | Historical 404 examples | All eight triaged; seven live-tested: one recovered at fetch level and six returned 404; one wildcard-like non-content entry classified without live test |
-| Priority indexation recovery | 16/79 historical sitemap-matched URLs individually live-tested, all sixteen technically eligible; 63 remaining |
+| Priority indexation recovery | 17/79 historical sitemap-matched URLs individually live-tested, all seventeen technically eligible; 62 remaining |
 | Indexing requests | Five accepted: canonical investment article, revised blockchain article, investor-deals article, AI real estate article and community guide; no newly indexed URLs confirmed |
 | Sitemap inventory | Historical baseline: 292 entries; current three-child check: 290 entries, password-reset absent; not a full HTTP crawl |
 | Homepage metadata | Updated and confirmed in Google-tested public HTML |
 | Developer directory metadata | Previously Google-tested; Phase 2 refined title and description verified in live public DOM; Phase 24 Google retest passed, exact metadata and canonical confirmed; recrawl accepted |
-| Keyword differentiation | Eight exact query observations analyzed, twenty-four unique landing-page metadata URLs verified in delivered HTML (twenty-four Google-tested; A–Z, Top 20 and contractor retests passed); partnership, pooled investment, joint venture, buyer, Dubai South builder and development due-diligence intent differentiated |
+| Keyword differentiation | Eight exact query observations analyzed, twenty-five unique landing-page metadata URLs verified in delivered HTML (twenty-five Google-tested; A–Z, Top 20 and contractor retests passed); partnership, pooled investment, joint venture, buyer, Dubai South builder and development due-diligence intent differentiated |
 | PageSpeed | Mobile/desktop baseline captured; performance fixes and post-change retest pending |
 | AEO, GEO, internal linking | Eighteen targeted direct-answer introductions, one hundred seventy-seven updated/added headings and one hundred one contextual internal link placements verified across eighteen guides; broader implementation pending |
 
@@ -390,6 +391,10 @@ No ranking, snippet appearance, CTR gain or indexing gain is claimed yet. The ho
 
 ![Two verified directory recrawls and tracked metadata coverage](evidence/directory-recrawl-phase-25-2026-12-18.svg)
 
+**Organic traffic growth program — Phase 26 (18 December):** The luxury property agents article was a new priority example in Google's dated sitemap-filtered crawled-not-indexed report. Historical inspection showed no referring page detected. Pre-change smartphone test at 5:22:52 PM passed; published differentiated buyer-guide title and description (removed unsupported investment-return claim from snippet) in WordPress. Post-change Google live test at 5:25:40 PM confirmed exact updated metadata, successful fetch, index eligibility, self-canonical and one valid breadcrumb. 17/79 unique eligible priority inspections; 62 remain. 25 metadata URLs verified in delivered HTML and live-tested at least once. No new recrawl request or actual traffic uplift; body and links pending. [Evidence](evidence/phase-verification-reports/organic-traffic-growth-phase-26-2026-12-18.md).
+
+![Luxury property agents before and after metadata with indexing recovery progress](evidence/luxury-agents-indexation-phase-26-2026-12-18.svg)
+
 ### Submitted sitemap coverage — measured Google data
 
 ![Sitemap and indexation coverage dashboard: 184 indexed, 105 excluded, 287 live XML URLs at Phase 18](evidence/sitemap-coverage-dashboard-2026-12-18.svg)
@@ -492,10 +497,10 @@ Historical Google reports show both agent-login and password-reset indexed. Agen
 
 | Priority | Task | Current status |
 |---|---|---|
-| Critical | Review remaining 63 sitemap-matched unindexed URLs | In progress |
+| Critical | Review remaining 62 sitemap-matched unindexed URLs | In progress |
 | High | Utility-page indexability and sitemap cleanup | Password-reset noindex implemented and sitemap absence verified; Google noindex live-confirmed; removal pending; 10/10 historical statuses reviewed; password-reset live noindex confirmed; signed-out function and remaining XML cleanup pending |
 | Critical | Differentiate development partnership, directory and overlapping developer pages | Top Developers comparison intent implemented; mobile opening parity verified; [five profile rewrites prepared](implementation/top-developers-profile-rewrite-draft-2026-12-18.md), publication pending editor recovery |
-| Critical | Optimize high-impression, low-CTR landing pages | Twenty-four unique URLs verified in delivered HTML; twenty-four Google-tested; A–Z, Top 20 and contractor retests passed; continue content improvements |
+| Critical | Optimize high-impression, low-CTR landing pages | Twenty-five unique URLs verified in delivered HTML; twenty-five Google-tested; A–Z, Top 20 and contractor retests passed; continue content improvements |
 | High | Improve contextual internal linking, direct answers and reference-backed content | Eighteen targeted guides enhanced; finish agency-offers article and broader implementation |
 | High | Improve layout stability, mobile and desktop performance | Baseline measured; fixes pending |
 | High | Validate site-wide structured data and local/business entity signals | Pending audit |
@@ -544,6 +549,7 @@ Next milestone: 85–90% estimated readiness after substantial verified progress
 | Agency-directory CTR optimization | [Phase 23 verification](evidence/phase-verification-reports/organic-traffic-growth-phase-23-2026-12-18.md) · [Observed metrics and metadata visual](evidence/agency-ctr-phase-23-2026-12-18.svg) |
 | Directory Google retest and agency content diagnostic | [Phase 24 evidence and draft](evidence/phase-verification-reports/organic-traffic-growth-phase-24-2026-12-18.md) · [Visual](evidence/directory-recrawl-phase-24-2026-12-18.svg) |
 | Top 20 and contractor Google metadata verification | [Phase 25 report](evidence/phase-verification-reports/organic-traffic-growth-phase-25-2026-12-18.md) · [Visual](evidence/directory-recrawl-phase-25-2026-12-18.svg) |
+| Luxury agent indexation and metadata improvement | [Phase 26 evidence](evidence/phase-verification-reports/organic-traffic-growth-phase-26-2026-12-18.md) · [Before/after visual](evidence/luxury-agents-indexation-phase-26-2026-12-18.svg) |
 | Contractor directory growth plan | [Published metadata and live verification](evidence/phase-verification-reports/organic-traffic-growth-phase-04-2026-12-18.md) · [Prior diagnostic and pending content checklist](implementation/contractor-directory-growth-phase-04-2026-12-18.md) |
 | Traffic growth phases | [Phase 1](evidence/phase-verification-reports/organic-traffic-growth-phase-01-2026-12-18.md) · [Phase 2](evidence/phase-verification-reports/organic-traffic-growth-phase-02-2026-12-18.md) · [Phase 3](evidence/phase-verification-reports/organic-traffic-growth-phase-03-2026-12-18.md) |
 | Business impact measurement | [Organic growth measurement plan](reports/organic-growth-measurement-plan-2026-12-18.md) |
