@@ -281,3 +281,7 @@
 ## 2026-12-18 — Organic traffic growth phase 15
 - Completed final three responsive article sections, two contextual placements and illustrative rental income calculation. 183 headings, 105 contextual links, 27/27 main agency sections verified.
 - Google live test 3:15:22 PM passed; existing exclusion remains. 12 keyword lists still need cleanup; no indexing request or traffic gains claimed. [Evidence](evidence/phase-verification-reports/organic-traffic-growth-phase-15-2026-12-18.md).
+
+## 2026-12-18 — Organic traffic growth phase 16
+- Removed 120 keyword-only paragraphs, published 12 responsive FAQs and three contextual internal link placements. 196 logical headings, 108 link placements; main article and FAQs complete.
+- Google smartphone live test 3:35:19 PM passed; indexing request accepted. Three checked referring-page candidates lack a link to this article. Actual indexation and traffic pending. [Evidence](evidence/phase-verification-reports/organic-traffic-growth-phase-16-2026-12-18.md).
