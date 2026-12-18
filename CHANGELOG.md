@@ -150,3 +150,10 @@
 - Published a differentiated yield-and-risk title and description; exact values verified in normal page and Google-tested HTML. Google smartphone live test 12:02:37 PM passed, existing index inclusion confirmed in indexed report.
 - Nineteen verified metadata updates; priority unindexed cohort remains 15/79; no recrawl request or measured CTR gain claimed. Readiness stays 76%.
 - [Verification evidence](evidence/google-search-console/high-roi-property-ctr-optimization-2026-12-18.md).
+
+
+## 2026-12-18 — High ROI introduction and yield example
+- Published two heading and text sections across both responsive layouts, four matching widget pairs verified publicly.
+- Added one contextual internal link and two DLD references; hypothetical 8% gross / 5.7% net example.
+- Cumulative 17 guides, 135 headings, 68 contextual internal links, 19 metadata updates. No additional index request or Google live test; 76% provisional readiness maintained.
+- [Verification](evidence/phase-verification-reports/high-roi-intro-yield-responsive-verification-2026-12-18.md).
