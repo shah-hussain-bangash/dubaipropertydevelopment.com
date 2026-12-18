@@ -67,3 +67,8 @@
 - Replaced 12 repetitive search-list text widgets (120 entries) and 13 headings with a 12-question FAQ; added matching mobile FAQ to original closing widget. Verified all 12 questions and answers match, three contextual internal links and three source links in each edition; no FAQ schema added.
 - Google smartphone live test 10:15:49 AM Dubai passed. Cumulative 15 metadata updates, 13 guides, 31 headings and 37 internal link placements. Unique cohort 12/79 unchanged.
 - [Actual verification](evidence/google-search-console/blockchain-faq-keyword-cleanup-2026-12-18.md); no ranking, indexing or CWV gain measured.
+
+
+## 2026-12-18 — Indexation recovery batch 10
+- Submitted revised blockchain article once; Google confirmed priority crawl queue. Two new unique sitemap-matched excluded pages live-tested: investor deals and AI real estate; both eligible. 14/79 unique priority URLs tested, 65 pending, two confirmed requests total.
+- Public pages reviewed; identified snippet and body claims requiring targeted revision. No new website edits or actual index inclusion confirmed. [Actual verification](evidence/google-search-console/indexation-recovery-batch-10-2026-12-18.md).
