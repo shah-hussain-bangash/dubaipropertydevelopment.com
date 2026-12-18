@@ -72,3 +72,10 @@
 ## 2026-12-18 — Indexation recovery batch 10
 - Submitted revised blockchain article once; Google confirmed priority crawl queue. Two new unique sitemap-matched excluded pages live-tested: investor deals and AI real estate; both eligible. 14/79 unique priority URLs tested, 65 pending, two confirmed requests total.
 - Public pages reviewed; identified snippet and body claims requiring targeted revision. No new website edits or actual index inclusion confirmed. [Actual verification](evidence/google-search-console/indexation-recovery-batch-10-2026-12-18.md).
+
+
+## 2026-12-18 — Investor deals comparison guide
+
+- Published and verified Rank Math metadata, four logical opening sections in both responsive editions, three contextual links and three source references.
+- Google smartphone live test 10:39:54 AM passed with new metadata and one valid breadcrumb. Cumulative 16 metadata updates, 14 guides, 35 headings and 40 contextual link placements. Cohort unchanged at 14/79.
+- Older article sections, actual indexing, rankings, CTR and CWV remain pending. [Actual verification](evidence/google-search-console/investor-deals-on-page-verification-2026-12-18.md).
