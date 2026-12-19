@@ -7,7 +7,14 @@
 
 **Last verified:** 19 December 2026 (Dubai). This is a live production SEO case study. Evidence is separated into measured observations, published changes, Google verification and outcomes still pending.
 
-### Latest implementation — Phase 60 (19 December 2026)
+### Latest implementation — Phase 61 (19 December 2026)
+
+- Identified the existing Top 10 agency guide as the primary opportunity for agency-company search intent. Preserved its existing metadata and content because direct browser delivery and editor structure could not be safely verified.
+- Published directory-to-guide contextual linking and distinct browsing versus comparison guidance on the broader agency directory; retained the existing directory and enquiry paths. Verified the new link on the published URL with a verification query string.
+- Target Google index and pre-link live test passed at 1:42 PM Dubai with a valid breadcrumb. Source-directory Google retest, independent anonymous browser delivery and measured traffic impact remain pending.
+- [Phase 61 implementation and verification evidence](evidence/phase-verification-reports/organic-traffic-growth-phase-61-2026-12-19.md)
+
+### Phase 60 implementation (19 December 2026)
 
 - Differentiated the Top 20 Dubai shortlist from the wider Top 50 directory using a focused comparison checklist and explicit Dubai-only scope. Preserved the Top 50 guide, original metadata, canonical URL, profile data and existing internal links.
 - Verified the new content on the normal published URL and confirmed one visible H1. Google live test at 1:33 PM Dubai passed indexability with one valid breadcrumb; traffic impact remains unmeasured.
