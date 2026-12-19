@@ -86,21 +86,22 @@ Observed Search Console page report, 17 Sep–16 Dec 2026. CTR calculated from c
 | 26 | Inspected new luxury-property-agent exclusion; published buyer-guide metadata and verified Google-tested HTML | [Phase 26 verification](evidence/phase-verification-reports/organic-traffic-growth-phase-26-2026-12-18.md) · [Before/after visual](evidence/luxury-agents-indexation-phase-26-2026-12-18.svg) | 17/79 priority exclusions live-tested; recrawl deferred pending content and links |
 | 27 | Published buyer-selection guidance, three internal links and one DLD reference in desktop and mobile Elementor opening widgets | [Phase 27 verification](evidence/phase-verification-reports/organic-traffic-growth-phase-27-2026-12-19.md) · [Content visual](evidence/luxury-agents-content-phase-27-2026-12-19.svg) | Google smartphone tested HTML confirmed new content; actual index inclusion and traffic uplift pending |
 | 28 | Published Top 10 developer shortlist title and description after mapping 28-day search demand to landing pages | [Phase 28 verification](evidence/phase-verification-reports/organic-traffic-growth-phase-28-2026-12-19.md) · [Before/after visual](evidence/top-10-developers-ctr-phase-28-2026-12-19.svg) | Live HTML and ten profiles verified; Google smartphone test passed, priority recrawl accepted; traffic impact pending |
+| 29 | Published Dubai economy and income-source metadata and focus keyword based on 28-day query-to-page search intent | [Phase 29 verification](evidence/phase-verification-reports/organic-traffic-growth-phase-29-2026-12-19.md) · [Before/after visual](evidence/dubai-economic-analysis-ctr-phase-29-2026-12-19.svg) | Google-tested HTML confirmed exact new metadata; previously indexed page; priority recrawl accepted; traffic impact pending |
 
 ### Verified delivery at a glance
 
 | Technical and editorial implementation | Verified progress |
 |---|---:|
-| Unique landing-page metadata URLs verified in delivered HTML | **26** |
-| Of those, URLs previously Google live-tested | **26 / 26** |
+| Unique landing-page metadata URLs verified in delivered HTML | **27** |
+| Of those, URLs previously Google live-tested | **27 / 27** |
 | Targeted direct-answer guides | **20** |
 | Updated/added logical headings | **203** |
 | Contextual internal-link placements | **115** |
 | Priority sitemap-matched excluded URLs live-tested | **17 / 79** |
 | Accepted Google priority-exclusion crawl requests (historical tracked cohort) | **5** |
-| Additional already-indexed directory recrawls (Phases 24–25, 28) | **4 confirmed** |
+| Additional already-indexed landing-page recrawls (Phases 24–25, 28–29) | **5 confirmed** |
 
-These are production and verification counts, distinct from actual ranking or traffic uplift. Phase 23 was verified via Google live-tested HTML; direct browser navigation timed out. The Phase 2 A–Z directory revision passed in Phase 24; both Top 20 and contractor revisions passed in Phase 25. All three recrawl requests were accepted. The Phase 28 Top 10 developer shortlist also passed and its recrawl request was accepted.
+These are production and verification counts, distinct from actual ranking or traffic uplift. Phase 23 was verified via Google live-tested HTML; direct browser navigation timed out. The Phase 2 A–Z directory revision passed in Phase 24; both Top 20 and contractor revisions passed in Phase 25. All three recrawl requests were accepted. The Phase 28 Top 10 developer shortlist and Phase 29 economic analysis guide also passed and their recrawl requests were accepted.
 
 ## Measuring after the changes — traffic, leads and business impact
 
@@ -169,7 +170,7 @@ See [initial audit](audits/initial-seo-audit.md), [GSC baseline](evidence/google
 | Area | Working estimate | Aspirational target | Key qualification |
 |---|---:|---:|---|
 | Technical SEO | 75% | 100% | Individual crawl/indexability recovery remains |
-| On-page SEO | 82% | 98% | Twenty-six unique landing-page metadata URLs verified in delivered HTML; twenty-six Google-tested; latest A–Z, Top 20 and contractor metadata retests passed |
+| On-page SEO | 82% | 98% | Twenty-seven unique landing-page metadata URLs verified in delivered HTML; twenty-seven Google-tested; latest A–Z, Top 20 and contractor metadata retests passed |
 | Content SEO | 74% | 95% | Overlapping developer and investment articles |
 | AEO | 70% | 95% | Direct-answer content needs broader implementation |
 | GEO | 68% | 95% | Entity clarity, sources, and content differentiation remain |
@@ -192,7 +193,7 @@ Targets are aspirational and not measured current scores or guarantees of organi
 | Sitemap inventory | Historical baseline: 292 entries; current three-child check: 290 entries, password-reset absent; not a full HTTP crawl |
 | Homepage metadata | Updated and confirmed in Google-tested public HTML |
 | Developer directory metadata | Previously Google-tested; Phase 2 refined title and description verified in live public DOM; Phase 24 Google retest passed, exact metadata and canonical confirmed; recrawl accepted |
-| Keyword differentiation | Eight exact query observations analyzed, twenty-six unique landing-page metadata URLs verified in delivered HTML (twenty-six Google-tested; A–Z, Top 20 and contractor retests passed); partnership, pooled investment, joint venture, buyer, Dubai South builder and development due-diligence intent differentiated |
+| Keyword differentiation | Eight exact query observations analyzed, twenty-seven unique landing-page metadata URLs verified in delivered HTML (twenty-seven Google-tested; A–Z, Top 20 and contractor retests passed); partnership, pooled investment, joint venture, buyer, Dubai South builder and development due-diligence intent differentiated |
 | PageSpeed | Mobile/desktop baseline captured; performance fixes and post-change retest pending |
 | AEO, GEO, internal linking | Eighteen targeted direct-answer introductions, one hundred seventy-seven updated/added headings and one hundred one contextual internal link placements verified across eighteen guides; broader implementation pending |
 
@@ -409,6 +410,12 @@ No ranking, snippet appearance, CTR gain or indexing gain is claimed yet. The ho
 
 [Detailed Phase 28 report](evidence/phase-verification-reports/organic-traffic-growth-phase-28-2026-12-19.md).
 
+**Phase 29 (19 December) — informational search discovery:** Dubai economic analysis was selected for near-page-one economy and income-source queries. Replaced default metadata with specific title, description and Dubai economy focus keyword, preserving URL and content. Google historical inspection confirmed existing index inclusion; direct public browser navigation timed out. Google smartphone live test at 09:24:42 AM confirmed exact new metadata, crawl/index eligibility, self-canonical and one valid breadcrumb; priority recrawl accepted. Actual traffic, ranking and enquiry change pending. New traffic data withheld pending publication permission.
+
+![Dubai economic analysis snippet and verification](evidence/dubai-economic-analysis-ctr-phase-29-2026-12-19.svg)
+
+[Detailed Phase 29 report](evidence/phase-verification-reports/organic-traffic-growth-phase-29-2026-12-19.md).
+
 ### Submitted sitemap coverage — measured Google data
 
 ![Sitemap and indexation coverage dashboard: 184 indexed, 105 excluded, 287 live XML URLs at Phase 18](evidence/sitemap-coverage-dashboard-2026-12-18.svg)
@@ -514,7 +521,7 @@ Historical Google reports show both agent-login and password-reset indexed. Agen
 | Critical | Review remaining 62 sitemap-matched unindexed URLs | In progress |
 | High | Utility-page indexability and sitemap cleanup | Password-reset noindex implemented and sitemap absence verified; Google noindex live-confirmed; removal pending; 10/10 historical statuses reviewed; password-reset live noindex confirmed; signed-out function and remaining XML cleanup pending |
 | Critical | Differentiate development partnership, directory and overlapping developer pages | Top Developers comparison intent implemented; mobile opening parity verified; [five profile rewrites prepared](implementation/top-developers-profile-rewrite-draft-2026-12-18.md), publication pending editor recovery |
-| Critical | Optimize high-impression, low-CTR landing pages | Twenty-six unique URLs verified in delivered HTML; twenty-six Google-tested; A–Z, Top 20 and contractor retests passed; continue content improvements |
+| Critical | Optimize high-impression, low-CTR landing pages | Twenty-seven unique URLs verified in delivered HTML; twenty-seven Google-tested; A–Z, Top 20 and contractor retests passed; continue content improvements |
 | High | Improve contextual internal linking, direct answers and reference-backed content | Eighteen targeted guides enhanced; finish agency-offers article and broader implementation |
 | High | Improve layout stability, mobile and desktop performance | Baseline measured; fixes pending |
 | High | Validate site-wide structured data and local/business entity signals | Pending audit |
@@ -566,6 +573,7 @@ Next milestone: 85–90% estimated readiness after substantial verified progress
 | Luxury agent indexation and metadata improvement | [Phase 26 evidence](evidence/phase-verification-reports/organic-traffic-growth-phase-26-2026-12-18.md) · [Before/after visual](evidence/luxury-agents-indexation-phase-26-2026-12-18.svg) |
 | Luxury agent buyer-intent content | [Phase 27 evidence](evidence/phase-verification-reports/organic-traffic-growth-phase-27-2026-12-19.md) · [Implementation visual](evidence/luxury-agents-content-phase-27-2026-12-19.svg) |
 | Top 10 developer shortlist CTR improvement | [Phase 28 evidence](evidence/phase-verification-reports/organic-traffic-growth-phase-28-2026-12-19.md) · [Snippet visual](evidence/top-10-developers-ctr-phase-28-2026-12-19.svg) |
+| Dubai economic analysis search discovery | [Phase 29 evidence](evidence/phase-verification-reports/organic-traffic-growth-phase-29-2026-12-19.md) · [Snippet visual](evidence/dubai-economic-analysis-ctr-phase-29-2026-12-19.svg) |
 | Contractor directory growth plan | [Published metadata and live verification](evidence/phase-verification-reports/organic-traffic-growth-phase-04-2026-12-18.md) · [Prior diagnostic and pending content checklist](implementation/contractor-directory-growth-phase-04-2026-12-18.md) |
 | Traffic growth phases | [Phase 1](evidence/phase-verification-reports/organic-traffic-growth-phase-01-2026-12-18.md) · [Phase 2](evidence/phase-verification-reports/organic-traffic-growth-phase-02-2026-12-18.md) · [Phase 3](evidence/phase-verification-reports/organic-traffic-growth-phase-03-2026-12-18.md) |
 | Business impact measurement | [Organic growth measurement plan](reports/organic-growth-measurement-plan-2026-12-18.md) |
