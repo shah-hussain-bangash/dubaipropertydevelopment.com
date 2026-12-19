@@ -388,3 +388,10 @@
 - Confirmed public template content could not safely be edited in Elementor; no production publish, redirects or recrawl requests.
 - Reviewed referring-site diversity and documented independent authority and enquiry attribution priorities.
 - Added [diagnostic report](evidence/phase-verification-reports/organic-traffic-growth-phase-34-2026-12-19.md) and [visual](evidence/developer-intent-backlink-audit-phase-34-2026-12-19.svg); no measured uplift or acquired backlinks claimed.
+
+## 2026-12-19 — Phase 35 analytics recovery and integration
+- Verified original active Analytics property matches the installed tag; inactive duplicate identified and preserved without changes.
+- Audited enquiry-event coverage; qualified lead measurement unverified.
+- With owner consent, linked the active web stream to the verified Search Console property; Google confirmed the link.
+- Documented developer template discrepancy and independent outreach plan; no website body edits or acquired backlinks.
+- Added [verification](evidence/phase-verification-reports/organic-traffic-growth-phase-35-2026-12-19.md) and [diagram](evidence/analytics-destination-recovery-phase-35-2026-12-19.svg). No new private metrics disclosed.
