@@ -343,3 +343,9 @@
 - Signed-in public DOM and new Google smartphone live-tested HTML verified; eligibility and canonical preserved, one valid breadcrumb.
 - Further content cleanup and inbound discovery needed before recrawl; no new indexation or traffic result. 17/79 priority URLs tested.
 - [Evidence](evidence/phase-verification-reports/organic-traffic-growth-phase-27-2026-12-19.md) · [Visual](evidence/luxury-agents-content-phase-27-2026-12-19.svg).
+
+## 2026-12-19 — Organic traffic growth phase 28
+- Selected Top 10 developer shortlist from query-to-page Search Console review; removed stale 2025 description and improved title/description to match projects and brochures.
+- WordPress save, production DOM, ten profiles and exact Google-tested metadata verified. Previously indexed; priority recrawl accepted.
+- No new index inclusion, CTR or traffic result; new private performance figures withheld pending permission.
+- [Evidence](evidence/phase-verification-reports/organic-traffic-growth-phase-28-2026-12-19.md) · [Visual](evidence/top-10-developers-ctr-phase-28-2026-12-19.svg).
