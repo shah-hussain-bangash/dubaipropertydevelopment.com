@@ -57,6 +57,18 @@ The forecast's Phase 31 desktop improvement was synchronized to its previously o
 
 Mapped a near-first-page development search opportunity to its strongest existing landing page (the homepage) and supporting commercial URL. Published a scoped partnership-content improvement and contextual homepage link on the B2B service page. Public rendering and mobile editor preview confirmed; Google live-tested HTML verified and recrawl accepted. [Phase 33 implementation and proof](evidence/phase-verification-reports/organic-traffic-growth-phase-33-2026-12-19.md).
 
+### Phase 34 — Developer search overlap and referring-domain review
+
+Compared the existing developer guides and verified overlapping introductory copy and shared profiles; the broad guide is protected. Elementor did not expose the shortlist public template. Reviewed referring-site diversity and proposed independent editorial references. [Diagnostic report](evidence/phase-verification-reports/organic-traffic-growth-phase-34-2026-12-19.md). No live content change or traffic uplift claimed.
+
+![Developer intent diagnostic](evidence/developer-intent-backlink-audit-phase-34-2026-12-19.svg)
+
+### Phase 35 — Restore trustworthy organic traffic reporting
+
+Identified the existing Google tag's original, active Analytics property rather than the inactive duplicate. Verified event instrumentation gaps, reviewed organic acquisition, and linked the site's Search Console property to the active GA4 stream with owner approval. Google confirmed the link was created successfully. Website tag preserved; qualified enquiry validation and search-report availability pending. [Verification and monitoring plan](evidence/phase-verification-reports/organic-traffic-growth-phase-35-2026-12-19.md).
+
+![Analytics destination recovery](evidence/analytics-destination-recovery-phase-35-2026-12-19.svg)
+
 ### Search demand: landing-page prioritization
 
 | Landing page | Impressions | Clicks | CTR | Decision |
@@ -112,6 +124,9 @@ Observed Search Console page report, 17 Sep–16 Dec 2026. CTR calculated from c
 | 32 | Located agency guide's WordPress record and confirmed editor/rendering mismatch; synchronized forecast section across mobile and desktop | [Phase 32 verification](evidence/phase-verification-reports/organic-traffic-growth-phase-32-2026-12-19.md) · [Responsive evidence diagram](evidence/forecast-mobile-parity-phase-32-2026-12-19.svg) | Both URLs Google live-tested; exact forecast text and links verified; agency body edit and traffic uplift pending |
 
 | 33 | Mapped development search intent to homepage and supporting B2B service URL; published useful partnership guidance and a contextual homepage link | [Phase 33 verification](evidence/phase-verification-reports/organic-traffic-growth-phase-33-2026-12-19.md) · [Internal-link diagram](evidence/development-services-internal-link-phase-33-2026-12-19.svg) | Live page and editor mobile verified; Google-tested HTML confirmed; priority recrawl accepted; traffic uplift pending |
+
+| 34 | Developer intent overlap, template constraints and referring-domain audit | [Diagnostic](evidence/phase-verification-reports/organic-traffic-growth-phase-34-2026-12-19.md) · [Diagram](evidence/developer-intent-backlink-audit-phase-34-2026-12-19.svg) | Investigated; no live content change |
+| 35 | Active GA4 property recovered and Search Console linked to existing stream; enquiry tracking audit | [Verification](evidence/phase-verification-reports/organic-traffic-growth-phase-35-2026-12-19.md) · [Diagram](evidence/analytics-destination-recovery-phase-35-2026-12-19.svg) | Integration created and verified; qualified lead tracking pending |
 
 ### Verified delivery at a glance
 
