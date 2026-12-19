@@ -7,7 +7,14 @@
 
 **Last verified:** 19 December 2026 (Dubai). This is a live production SEO case study. Evidence is separated into measured observations, published changes, Google verification and outcomes still pending.
 
-### Latest implementation — Phase 61 (19 December 2026)
+### Latest implementation — Phase 62 (19 December 2026)
+
+- Corrected the broader agency directory's inaccurate 20-entry/developer-related snippet to a 19-listing agency directory title and buyer/seller/renter-focused description. Preserved permalink, canonical, page content and contextual links.
+- Normal published URL verified exact metadata, one visible H1 and Phase 61 contextual guide link; Google live test at 1:48 PM Dubai verified exact metadata, indexability and one valid breadcrumb.
+- Recrawl request rejected due to daily quota; separate Top 10 guide browser navigation again timed out, so its template remains unchanged. Organic traffic lift remains unmeasured.
+- [Phase 62 implementation and verification evidence](evidence/phase-verification-reports/organic-traffic-growth-phase-62-2026-12-19.md)
+
+### Phase 61 implementation (19 December 2026)
 
 - Identified the existing Top 10 agency guide as the primary opportunity for agency-company search intent. Preserved its existing metadata and content because direct browser delivery and editor structure could not be safely verified.
 - Published directory-to-guide contextual linking and distinct browsing versus comparison guidance on the broader agency directory; retained the existing directory and enquiry paths. Verified the new link on the published URL with a verification query string.
