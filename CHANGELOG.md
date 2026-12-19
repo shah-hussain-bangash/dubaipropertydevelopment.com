@@ -361,3 +361,10 @@
 - Google smartphone live-tested HTML confirmed the new guidance and crawl/index eligibility, self-canonical, one valid breadcrumb. Historical inspection showed existing index inclusion.
 - Recrawl deferred pending review of remaining unsupported claims. No new traffic uplift or index inclusion claimed; new performance figures withheld pending permission.
 - [Evidence](evidence/phase-verification-reports/organic-traffic-growth-phase-30-2026-12-19.md) · [Visual](evidence/property-market-forecast-content-phase-30-2026-12-19.svg).
+
+
+## 2026-12-19 — Organic traffic growth Phase 31
+- Mapped a near-first-page query to the existing agency guide, preserving its URL; direct agency edit blocked by navigation timeout and editor search.
+- Replaced one forecast text widget's unsourced claims and repetitive phrasing with comparable-property guidance, a DLD reference and a contextual agency-guide link; WordPress Publish completed and desktop preview confirmed.
+- Mobile counterpart, public rendering, post-change Google validation and traffic uplift pending. New private GSC metrics omitted.
+- [Phase 31 evidence](evidence/phase-verification-reports/organic-traffic-growth-phase-31-2026-12-19.md) · [Authored change diagram](evidence/forecast-agency-link-phase-31-2026-12-19.svg).
