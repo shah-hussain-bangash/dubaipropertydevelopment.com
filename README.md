@@ -7,7 +7,13 @@
 
 **Last verified:** 19 December 2026 (Dubai). This is a live production SEO case study. Evidence is separated into measured observations, published changes, Google verification and outcomes still pending.
 
-### Latest implementation — Phase 59 (19 December 2026)
+### Latest implementation — Phase 60 (19 December 2026)
+
+- Differentiated the Top 20 Dubai shortlist from the wider Top 50 directory using a focused comparison checklist and explicit Dubai-only scope. Preserved the Top 50 guide, original metadata, canonical URL, profile data and existing internal links.
+- Verified the new content on the normal published URL and confirmed one visible H1. Google live test at 1:33 PM Dubai passed indexability with one valid breadcrumb; traffic impact remains unmeasured.
+- [Phase 60 implementation and verification evidence](evidence/phase-verification-reports/organic-traffic-growth-phase-60-2026-12-19.md)
+
+### Phase 59 implementation (19 December 2026)
 
 - Improved the existing partnership-versus-off-plan guide in both responsive Elementor versions. Replaced repetitive promotional conclusion text with an explicit comparison and two contextual paths to B2B development services and the developer directory. Existing homepage link and homepage metadata preserved.
 - Normal published URL confirmed revised content and links; Google live test at 1:06 PM Dubai passed indexability with one valid breadcrumb. Post-change organic clicks and enquiries remain unmeasured.
