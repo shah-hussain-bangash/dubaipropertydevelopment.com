@@ -69,6 +69,12 @@ Identified the existing Google tag's original, active Analytics property rather 
 
 ![Analytics destination recovery](evidence/analytics-destination-recovery-phase-35-2026-12-19.svg)
 
+### Phase 36 — Reconcile organic attribution and enquiry measurement
+
+![Organic attribution and enquiry measurement audit](evidence/organic-attribution-audit-phase-36-2026-12-19.svg)
+
+Compared Search Console Web clicks and GA4 Google organic sessions for matching dates. A material discrepancy and homepage concentration warrant an attribution investigation; recorded agency form submissions are not yet verified GA4 key events or qualified organic enquiries. The existing agency guide remains the primary near-first-page CTR opportunity. No new private analytics figures disclosed, no production changes or measured uplift claimed. [Diagnostic evidence and validation gates](evidence/phase-verification-reports/organic-traffic-growth-phase-36-2026-12-19.md).
+
 ### Search demand: landing-page prioritization
 
 | Landing page | Impressions | Clicks | CTR | Decision |
@@ -127,6 +133,7 @@ Observed Search Console page report, 17 Sep–16 Dec 2026. CTR calculated from c
 
 | 34 | Developer intent overlap, template constraints and referring-domain audit | [Diagnostic](evidence/phase-verification-reports/organic-traffic-growth-phase-34-2026-12-19.md) · [Diagram](evidence/developer-intent-backlink-audit-phase-34-2026-12-19.svg) | Investigated; no live content change |
 | 35 | Active GA4 property recovered and Search Console linked to existing stream; enquiry tracking audit | [Verification](evidence/phase-verification-reports/organic-traffic-growth-phase-35-2026-12-19.md) · [Diagram](evidence/analytics-destination-recovery-phase-35-2026-12-19.svg) | Integration created and verified; qualified lead tracking pending |
+| 36 | Matched-date Search Console/GA4 attribution comparison, agency query mapping and successful-form measurement gap | [Diagnostic](evidence/phase-verification-reports/organic-traffic-growth-phase-36-2026-12-19.md) · [Diagram](evidence/organic-attribution-audit-phase-36-2026-12-19.svg) | Diagnostic verified; remediation and test pending |
 
 ### Verified delivery at a glance
 
@@ -562,6 +569,7 @@ Historical Google reports show both agent-login and password-reset indexed. Agen
 
 | Priority | Task | Current status |
 |---|---|---|
+| Critical | Reconcile organic sessions and Search Console clicks; validate success-only enquiry event | Phase 36 diagnostic; deployment and controlled test pending |
 | Critical | Review remaining 62 sitemap-matched unindexed URLs | In progress |
 | High | Utility-page indexability and sitemap cleanup | Password-reset noindex implemented and sitemap absence verified; Google noindex live-confirmed; removal pending; 10/10 historical statuses reviewed; password-reset live noindex confirmed; signed-out function and remaining XML cleanup pending |
 | Critical | Differentiate development partnership, directory and overlapping developer pages | Top Developers comparison intent implemented; mobile opening parity verified; [five profile rewrites prepared](implementation/top-developers-profile-rewrite-draft-2026-12-18.md), publication pending editor recovery |
