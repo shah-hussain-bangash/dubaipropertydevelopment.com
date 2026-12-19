@@ -5,7 +5,7 @@
 
 > **Business challenge:** A large Dubai real estate website has meaningful search visibility, but low click capture and substantial indexation exclusions. The goal is to grow qualified organic traffic and enquiries by diagnosing ranking, crawl/index coverage, page intent, content quality, authority and conversion measurement — not simply generating more articles or chasing an SEO score.
 
-**Last verified:** 18 December 2026 (Dubai). This is a live production SEO case study. Evidence is separated into measured observations, published changes, Google verification and outcomes still pending.
+**Last verified:** 19 December 2026 (Dubai). This is a live production SEO case study. Evidence is separated into measured observations, published changes, Google verification and outcomes still pending.
 
 ## Current organic traffic & how we are improving it
 
@@ -84,6 +84,7 @@ Observed Search Console page report, 17 Sep–16 Dec 2026. CTR calculated from c
 | 24 | Retested previously optimized A–Z directory in Google; requested priority recrawl; diagnosed agency article editor mismatch | [Verification and unpublished content draft](evidence/phase-verification-reports/organic-traffic-growth-phase-24-2026-12-18.md) · [Visual](evidence/directory-recrawl-phase-24-2026-12-18.svg) | Google live-tested exact metadata and accepted recrawl; agency content edit pending safe access |
 | 25 | Verified Top 20 developer and contractor metadata via Google live tests; submitted both for priority recrawl | [Phase 25 verification](evidence/phase-verification-reports/organic-traffic-growth-phase-25-2026-12-18.md) · [Two-page verification visual](evidence/directory-recrawl-phase-25-2026-12-18.svg) | Both previously indexed, exact metadata verified, two recrawls accepted; fresh traffic measurements pending |
 | 26 | Inspected new luxury-property-agent exclusion; published buyer-guide metadata and verified Google-tested HTML | [Phase 26 verification](evidence/phase-verification-reports/organic-traffic-growth-phase-26-2026-12-18.md) · [Before/after visual](evidence/luxury-agents-indexation-phase-26-2026-12-18.svg) | 17/79 priority exclusions live-tested; recrawl deferred pending content and links |
+| 27 | Published buyer-selection guidance, three internal links and one DLD reference in desktop and mobile Elementor opening widgets | [Phase 27 verification](evidence/phase-verification-reports/organic-traffic-growth-phase-27-2026-12-19.md) · [Content visual](evidence/luxury-agents-content-phase-27-2026-12-19.svg) | Google smartphone tested HTML confirmed new content; actual index inclusion and traffic uplift pending |
 
 ### Verified delivery at a glance
 
@@ -91,9 +92,9 @@ Observed Search Console page report, 17 Sep–16 Dec 2026. CTR calculated from c
 |---|---:|
 | Unique landing-page metadata URLs verified in delivered HTML | **25** |
 | Of those, URLs previously Google live-tested | **25 / 25** |
-| Targeted direct-answer guides | **19** |
+| Targeted direct-answer guides | **20** |
 | Updated/added logical headings | **203** |
-| Contextual internal-link placements | **112** |
+| Contextual internal-link placements | **115** |
 | Priority sitemap-matched excluded URLs live-tested | **17 / 79** |
 | Accepted Google priority-exclusion crawl requests (historical tracked cohort) | **5** |
 | Additional already-indexed directory recrawls (Phases 24–25) | **3 confirmed** |
@@ -395,6 +396,12 @@ No ranking, snippet appearance, CTR gain or indexing gain is claimed yet. The ho
 
 ![Luxury property agents before and after metadata with indexing recovery progress](evidence/luxury-agents-indexation-phase-26-2026-12-18.svg)
 
+**Phase 27 (19 December) — buyer intent and qualified traffic:** Replaced the keyword-heavy opening and unsupported return assurance on the luxury property agents article in both Elementor responsive copies. Published three distinct editorial internal links and one DLD reference. Signed-in production DOM and the 09:03:07 AM Google smartphone live-tested HTML confirmed the new guidance. Remaining repetitive sections, keyword lists and inbound links need work before recrawl. No new unique priority URL or measured traffic gain.
+
+![Luxury agent content before and after](evidence/luxury-agents-content-phase-27-2026-12-19.svg)
+
+[Detailed Phase 27 report](evidence/phase-verification-reports/organic-traffic-growth-phase-27-2026-12-19.md).
+
 ### Submitted sitemap coverage — measured Google data
 
 ![Sitemap and indexation coverage dashboard: 184 indexed, 105 excluded, 287 live XML URLs at Phase 18](evidence/sitemap-coverage-dashboard-2026-12-18.svg)
@@ -550,6 +557,7 @@ Next milestone: 85–90% estimated readiness after substantial verified progress
 | Directory Google retest and agency content diagnostic | [Phase 24 evidence and draft](evidence/phase-verification-reports/organic-traffic-growth-phase-24-2026-12-18.md) · [Visual](evidence/directory-recrawl-phase-24-2026-12-18.svg) |
 | Top 20 and contractor Google metadata verification | [Phase 25 report](evidence/phase-verification-reports/organic-traffic-growth-phase-25-2026-12-18.md) · [Visual](evidence/directory-recrawl-phase-25-2026-12-18.svg) |
 | Luxury agent indexation and metadata improvement | [Phase 26 evidence](evidence/phase-verification-reports/organic-traffic-growth-phase-26-2026-12-18.md) · [Before/after visual](evidence/luxury-agents-indexation-phase-26-2026-12-18.svg) |
+| Luxury agent buyer-intent content | [Phase 27 evidence](evidence/phase-verification-reports/organic-traffic-growth-phase-27-2026-12-19.md) · [Implementation visual](evidence/luxury-agents-content-phase-27-2026-12-19.svg) |
 | Contractor directory growth plan | [Published metadata and live verification](evidence/phase-verification-reports/organic-traffic-growth-phase-04-2026-12-18.md) · [Prior diagnostic and pending content checklist](implementation/contractor-directory-growth-phase-04-2026-12-18.md) |
 | Traffic growth phases | [Phase 1](evidence/phase-verification-reports/organic-traffic-growth-phase-01-2026-12-18.md) · [Phase 2](evidence/phase-verification-reports/organic-traffic-growth-phase-02-2026-12-18.md) · [Phase 3](evidence/phase-verification-reports/organic-traffic-growth-phase-03-2026-12-18.md) |
 | Business impact measurement | [Organic growth measurement plan](reports/organic-growth-measurement-plan-2026-12-18.md) |
