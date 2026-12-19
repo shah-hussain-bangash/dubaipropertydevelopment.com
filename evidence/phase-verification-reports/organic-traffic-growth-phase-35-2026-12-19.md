@@ -1,7 +1,7 @@
 # Phase 35 — Active Analytics property recovery and developer template diagnosis
 
 **Date:** 19 December 2026 (Dubai)  
-**Status:** Verified diagnostic; no production content, tag or analytics configuration change in this checkpoint.
+**Status:** Verified diagnostic and completed Search Console–GA4 integration; no production website content or tag changes.
 
 ## Verified measurement findings
 
@@ -10,7 +10,7 @@
 - Located the original Dubai Property Development property using the all-accounts property selector. Its web stream measurement identifier matched the on-site tag, and its stream reported receiving traffic in the past 48 hours.
 - The original property has enhanced measurement enabled and received page views, contact-link clicks and form starts. Configured lead qualification and closed-conversion key events showed no recently detected stream data; form submission and qualified lead attribution remain unverified.
 - Reviewed the original property's acquisition report. Organic search is its largest reported acquisition channel. The recently reported increase requires reconciliation with Search Console and traffic-quality checks; no causal SEO uplift can be asserted.
-- GA4 recommended linking the existing Search Console property. Await owner consent because authorized Analytics users would gain access to integrated search reporting. No link established during this diagnostic.
+- GA4 recommended linking the existing Search Console property. With explicit owner consent, created the link to the original active web stream. Google displayed “Link created successfully” and the saved link appeared in the integration table dated 19 December 2026. Existing Google tag and property were preserved. Integrated report availability and successful enquiry events remain pending.
 
 ## Developer template root cause
 
@@ -36,3 +36,6 @@ Build a verifiable Dubai project due-diligence checklist using the [Dubai Land D
 5. Test using DebugView/Realtime and validate against actual CRM records, counting one successful submission once.
 
 No account IDs, measurement IDs, raw private GA4/GSC metrics, or account screenshots are included. No new SEO traffic gain or verified enquiry count claimed.
+
+![Analytics destination diagnosis](../analytics-destination-recovery-phase-35-2026-12-19.svg)
+
