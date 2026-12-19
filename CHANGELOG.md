@@ -395,3 +395,9 @@
 - With owner consent, linked the active web stream to the verified Search Console property; Google confirmed the link.
 - Documented developer template discrepancy and independent outreach plan; no website body edits or acquired backlinks.
 - Added [verification](evidence/phase-verification-reports/organic-traffic-growth-phase-35-2026-12-19.md) and [diagram](evidence/analytics-destination-recovery-phase-35-2026-12-19.svg). No new private metrics disclosed.
+
+## 2026-12-19 — Phase 36 organic attribution and lead measurement audit
+- Compared aligned-date Search Console Web clicks and GA4 Google organic sessions; identified attribution discrepancy and homepage concentration for investigation.
+- Mapped near-first-page agency query to existing primary guide; direct visitor navigation timed out. Inspected agency form configuration and confirmed submission records, but no verified GA4 enquiry key events.
+- Documented success-only event, privacy and controlled validation gates; no production edits, event setup, test submission or traffic uplift claimed. No newly observed private analytics figures disclosed.
+- [Diagnostic and next actions](evidence/phase-verification-reports/organic-traffic-growth-phase-36-2026-12-19.md).
