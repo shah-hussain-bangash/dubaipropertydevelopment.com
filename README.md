@@ -45,6 +45,12 @@ The earlier 16 September–15 December baseline of 538 clicks and 130,005 impres
 
 Search Console query-to-page mapping identified the existing agency guide as the primary opportunity for a near-first-page query, rather than creating additional competing content. The forecast article was updated with a buyer-focused section and a contextual link to that guide. The direct agency edit remains blocked by visitor navigation timeout and editor search; mobile parity, independent public rendering and Google reprocessing remain pending. No new private traffic or query figures are disclosed. [Implementation and limitations](evidence/phase-verification-reports/organic-traffic-growth-phase-31-2026-12-19.md).
 
+### Phase 32 — Mobile-first verification
+
+![Mobile forecast content synchronization](evidence/forecast-mobile-parity-phase-32-2026-12-19.svg)
+
+The forecast's Phase 31 desktop improvement was synchronized to its previously outdated mobile counterpart. Google smartphone live-tested HTML confirmed the exact revised wording, DLD reference and agency guide link. The primary agency guide also passed a fresh live test; its Elementor layout is empty, so its public rendering source must be located before body changes. [Detailed verification](evidence/phase-verification-reports/organic-traffic-growth-phase-32-2026-12-19.md).
+
 ### Search demand: landing-page prioritization
 
 | Landing page | Impressions | Clicks | CTR | Decision |
@@ -96,6 +102,8 @@ Observed Search Console page report, 17 Sep–16 Dec 2026. CTR calculated from c
 | 30 | Published forecast direct-answer opening in desktop and mobile Elementor widgets, conditional scenarios, source and internal links | [Phase 30 verification](evidence/phase-verification-reports/organic-traffic-growth-phase-30-2026-12-19.md) · [Before/after visual](evidence/property-market-forecast-content-phase-30-2026-12-19.svg) | Google smartphone live test confirmed updated HTML and eligibility; prior index inclusion; recrawl deferred; traffic impact pending |
 
 | 31 | Mapped near-first-page search demand to the primary agency directory; corrected the forecast’s second text widget and added a contextual agency-guide link | [Phase 31 evidence](evidence/phase-verification-reports/organic-traffic-growth-phase-31-2026-12-19.md) · [Change diagram](evidence/forecast-agency-link-phase-31-2026-12-19.svg) | WordPress save and desktop editor preview observed; mobile/public rendering, Google retest and organic uplift pending |
+
+| 32 | Located agency guide's WordPress record and confirmed editor/rendering mismatch; synchronized forecast section across mobile and desktop | [Phase 32 verification](evidence/phase-verification-reports/organic-traffic-growth-phase-32-2026-12-19.md) · [Responsive evidence diagram](evidence/forecast-mobile-parity-phase-32-2026-12-19.svg) | Both URLs Google live-tested; exact forecast text and links verified; agency body edit and traffic uplift pending |
 
 ### Verified delivery at a glance
 
