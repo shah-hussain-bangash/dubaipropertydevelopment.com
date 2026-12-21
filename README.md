@@ -21,11 +21,18 @@
 
 ![Verified mobile homepage lab results, Phase 95](evidence/phase-100-mobile-performance-dashboard.svg)
 
-**Latest status:** Phase 100 completed portfolio consolidation; Phase 101 published targeted homepage metadata; Phases 102–103 improved market-analysis and investment-trends guides; Phase 104 implemented four exact legacy taxonomy redirects; Phase 105 qualified two additional editorial opportunities, freshly verified both live resources and verified sending the two approved drafts. The traffic-growth campaign continues. Mobile LCP remains poor (10.6s in the final lab run), field Core Web Vitals are unavailable, attribution and lead-event QA remain unresolved, and organic clicks have not been demonstrated to increase. Historical search metrics in this README are dated observations. No new private search/analytics figures are disclosed.
+**Latest status:** Phase 100 completed portfolio consolidation; Phase 101 published targeted homepage metadata; Phases 102–103 improved market-analysis and investment-trends guides; Phase 104 implemented four exact legacy taxonomy redirects; Phase 105 qualified two additional editorial opportunities, freshly verified both live resources and verified sending the two approved drafts; Phase 106 published and Google-verified a practical agency comparison section informed by the query-to-page analysis. The traffic-growth campaign continues. Mobile LCP remains poor (10.6s in the final lab run), field Core Web Vitals are unavailable, attribution and lead-event QA remain unresolved, and organic clicks have not been demonstrated to increase. Historical search metrics in this README are dated observations. No new private search/analytics figures are disclosed.
 
 [Executive case study and 30/60/90-day operating plan](CASE-STUDY.md) · [Phase 95 before/after public verification](evidence/phase-verification-reports/phase-95-advanced-performance-experiment-2026-12-21.md) · [Phase 99 measurement methodology](evidence/phase-verification-reports/organic-traffic-growth-phase-99-2026-12-21.md)
 
-### Latest verification — Phase 105 (21 December 2026): Independent editorial opportunities
+### Latest implementation — Phase 106 (21 December 2026): High-impression query recovery
+
+- Reviewed the latest complete 28-day Search Console Web query and landing-page report, prioritized near-first-page agency search intent, and held recently revised homepage/B2B metadata after matching the development query to its actual landing pages.
+- Published a practical two-broker comparison, ready/off-plan decision checks, disclosure guidance and one contextual internal link to the off-plan buyer guide. Preserved all ten listed firms and prior content, SEO metadata and official broker-directory reference. Exact original and revised HTML retained for rollback.
+- Verified desktop and 325px mobile editor previews without section overflow, then independently confirmed the new content in fresh Google-tested HTML. Direct public browser navigation timed out; no new index inclusion or measured CTR growth claimed.
+- [Phase 106 implementation and verification](evidence/phase-verification-reports/organic-traffic-growth-phase-106-2026-12-21.md) · [Published HTML](implementation/phase-106-agency-broker-comparison-2026-12-21.html) · [Rollback HTML](implementation/phase-106-agency-broker-comparison-rollback-2026-12-21.html).
+
+### Previous verification — Phase 105 (21 December 2026): Independent editorial opportunities
 
 - Qualified Business Today Middle East and Property News (propertybnews.com) against public editorial channels, relevant published coverage, distinct ownership and existing outreach history. Prepared two individually tailored drafts with commercial affiliation and original illustrative methodology disclosed. Subsequently freshly verified both public guide pages and sent the two user-approved drafts; Gmail SENT labels and matching Sent-mail records verified.
 - Held previously contacted publishers to avoid duplication; no other messages sent. Editorial acceptance, acquired links, authority-score gains and traffic gains remain unverified.
