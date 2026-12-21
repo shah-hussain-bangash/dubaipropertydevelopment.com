@@ -21,11 +21,17 @@
 
 ![Verified mobile homepage lab results, Phase 95](evidence/phase-100-mobile-performance-dashboard.svg)
 
-**Latest status:** Phase 100 completed portfolio consolidation; Phase 101 published targeted homepage metadata; Phases 102–103 improved market-analysis and investment-trends guides. The traffic-growth campaign continues. Mobile LCP remains poor (10.6s in the final lab run), field Core Web Vitals are unavailable, attribution and lead-event QA remain unresolved, and organic clicks have not been demonstrated to increase. Historical search metrics in this README are dated observations. No new private search/analytics figures are disclosed.
+**Latest status:** Phase 100 completed portfolio consolidation; Phase 101 published targeted homepage metadata; Phases 102–103 improved market-analysis and investment-trends guides; Phase 104 implemented four exact legacy taxonomy redirects. The traffic-growth campaign continues. Mobile LCP remains poor (10.6s in the final lab run), field Core Web Vitals are unavailable, attribution and lead-event QA remain unresolved, and organic clicks have not been demonstrated to increase. Historical search metrics in this README are dated observations. No new private search/analytics figures are disclosed.
 
 [Executive case study and 30/60/90-day operating plan](CASE-STUDY.md) · [Phase 95 before/after public verification](evidence/phase-verification-reports/phase-95-advanced-performance-experiment-2026-12-21.md) · [Phase 99 measurement methodology](evidence/phase-verification-reports/organic-traffic-growth-phase-99-2026-12-21.md)
 
-### Latest implementation — Phase 103 (21 December 2026): Investment trends demand and location comparison
+### Latest implementation — Phase 104 (21 December 2026): Property-feature archive route recovery
+
+- Confirmed the WordPress-generated feature archives use the new /feature/ base for Natural Light, Patio, Solar Panels and Furnished Floors. Scoped four active exact 301 rules from their former /property_feature/ paths, preserving the equivalent term and existing noindex directive.
+- Verified the rules and subsequent hits in Rank Math and separately checked the corresponding archive titles in Google-tested HTML. Direct browser navigation timed out, so raw HTTP chain verification remains pending. No blanket redirects; download and testing paths retained without an equivalent replacement.
+- [Phase 104 implementation, verification and rollback](evidence/phase-verification-reports/organic-traffic-growth-phase-104-2026-12-21.md). No historical coverage clearance, new index inclusion or traffic increase claimed.
+
+### Previous implementation — Phase 103 (21 December 2026): Investment trends demand and location comparison
 
 - Replaced two legacy sections in four responsive native widgets with a practical demand/supply comparison, illustrative activity versus competing listings, and a property-location evaluation checklist.
 - Verified two exact desktop/mobile HTML pairs, eight revised paragraph instances, two secure DLD references, four contextual internal link placements, zero targeted legacy phrases and unchanged metadata, H1, canonical and index directives. First immediate public retrieval showed the former copy; subsequent normal URL verified all new content.
@@ -619,7 +625,7 @@ Targets are aspirational and not measured current scores or guarantees of organi
 | Workstream | Evidence-based status |
 |---|---|
 | Historical redirect errors | 14/14 examples pass individual Google live fetch tests; historical report clearance and exact HTTP chains are not yet confirmed |
-| Historical 404 examples | All eight triaged; seven live-tested: one recovered at fetch level and six returned 404; one wildcard-like non-content entry classified without live test |
+| Historical 404 examples | Initial triage retained as dated evidence; Phase 104 published four further exact taxonomy redirects and verified matching archive fetches. Two routes have no verified equivalent; non-content entry not redirected. Report clearance pending |
 | Priority indexation recovery | 17/79 historical sitemap-matched URLs individually live-tested, all seventeen technically eligible; 62 remaining |
 | Indexing requests | Five accepted: canonical investment article, revised blockchain article, investor-deals article, AI real estate article and community guide; no newly indexed URLs confirmed |
 | Sitemap inventory | Historical baseline: 292 entries; current three-child check: 290 entries, password-reset absent; not a full HTTP crawl |
