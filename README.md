@@ -7,7 +7,20 @@
 
 **Last verified:** 21 December 2026 (Dubai). This is a live production SEO case study. Evidence is separated into measured observations, published changes, Google verification and outcomes still pending.
 
-### Latest implementation — Phase 64 (21 December 2026): Traffic Recovery Program
+### Latest implementation — Phase 65 (21 December 2026): Complete developer directory recovery
+
+The complete directory recorded 25 clicks from 12,143 impressions in the 20 November–17 December period versus 40 clicks from 8,390 impressions in the preceding 28 days. These historical, previously approved figures are a recovery baseline, not outcomes.
+
+![Directory recovery baseline and verified changes](evidence/phase-65-directory-recovery.svg)
+
+- Published a page-scoped SEO title highlighting the directory's 2,000+ A–Z entries and one new direct in-page shortcut, preserving the original H1, description, canonical, index/follow directives and directory functionality.
+- Counted 2,023 company-name entries in 26 alphabet groups; verified shortcut navigation and group expansion. The Top 50 guide remained unchanged.
+- Google inspection confirmed indexing; live test at 10:02 AM Dubai passed indexability and one valid breadcrumb. Indexing request accepted. Exact Google-tested HTML unavailable; revised title and navigation confirmed via normal authenticated browser.
+- [Phase 65 implementation and verification evidence](evidence/phase-verification-reports/organic-traffic-growth-phase-65-2026-12-21.md)
+
+Independent anonymous/mobile tests and actual post-change click recovery remain unmeasured.
+
+### Phase 64 (21 December 2026): Traffic Recovery Program
 
 **Measured business problem:** matched 28-day Google Search Console data confirms visibility growth but declining click acquisition. The current period (20 November–17 December) recorded 138 clicks and 55,336 impressions versus 194 clicks and 38,125 impressions in the previous period (23 October–19 November). Clicks fell 28.9% despite impressions rising 45.1%; displayed CTR fell from 0.5% to 0.2%, while average position improved from 38.4 to 36.6.
 
