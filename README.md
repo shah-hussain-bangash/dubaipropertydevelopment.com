@@ -7,7 +7,13 @@
 
 **Last verified:** 21 December 2026 (Dubai). This is a live production SEO case study. Evidence is separated into measured observations, published changes, Google verification and outcomes still pending.
 
-### Latest implementation — Phase 94 (21 December 2026): Independent editorial backlink opportunity verification
+### Latest audit — Phase 95 (21 December 2026): Mobile Lighthouse regression and hero layout shift
+
+- Fresh homepage mobile Lighthouse 13.8.0 lab run: performance 35, LCP 11.3s, CLS 0.778, TBT 220ms, FCP 2.6s, SEO 100. Earlier single-run mobile score 76; comparison is not a controlled test or sustained field trend. No mobile field data available.
+- PSI identifies homepage skyline hero image as the affected element for the 0.778 layout shift. Other opportunities include image delivery, render-blocking resources, cache lifetimes and unused CSS/JS.
+- [Fresh Google report](https://pagespeed.web.dev/analysis/https-dubaipropertydevelopment-com/lqyeskyyihl7473qmfywf8?form_factor=mobile) · [Phase 95 verification and targeted implementation plan](evidence/phase-verification-reports/organic-traffic-growth-phase-95-2026-12-21.md). Authenticated WordPress access unavailable; repair and controlled retest pending. No deployment or performance improvement claimed.
+
+### Previous implementation — Phase 94 (21 December 2026): Independent editorial backlink opportunity verification
 
 - Reviewed seven third-party media opportunities using public editorial contacts and relevant coverage; reconciled prior outreach to prevent duplicate or repeated contact.
 - Prepared two tailored outreach drafts (later sent with explicit approval) and a third documented pitch. Retained one existing draft and held three previously contacted newsrooms. No paid link requests, forced anchors or promised publication.
