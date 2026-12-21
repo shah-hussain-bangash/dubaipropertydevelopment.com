@@ -10,8 +10,8 @@
 ### Latest implementation — Phase 94 (21 December 2026): Independent editorial backlink opportunity verification
 
 - Reviewed seven third-party media opportunities using public editorial contacts and relevant coverage; reconciled prior outreach to prevent duplicate or repeated contact.
-- Prepared two tailored, unsent outreach drafts and a third documented pitch. Retained one existing draft and held three previously contacted newsrooms. No paid link requests, forced anchors or promised publication.
-- [Outreach copy](outreach/phase-94-independent-editorial-pitches-2026-12-21.md) · [Phase 94 verification and measurement controls](evidence/phase-verification-reports/organic-traffic-growth-phase-94-2026-12-21.md). Sender approval, fresh destination checks, actual outreach, editorial acceptance, independent backlink verification and measurable traffic outcomes remain pending.
+- Prepared two tailored outreach drafts (later sent with explicit approval) and a third documented pitch. Retained one existing draft and held three previously contacted newsrooms. No paid link requests, forced anchors or promised publication.
+- [Outreach copy](outreach/phase-94-independent-editorial-pitches-2026-12-21.md) · [Phase 94 verification and measurement controls](evidence/phase-verification-reports/organic-traffic-growth-phase-94-2026-12-21.md). User subsequently approved both drafts; Gmail SENT labels and matching Sent-mail records verified on 21 December. [Sending verification](evidence/phase-verification-reports/phase-94-outreach-sending-verification-2026-12-21.md). Editorial acceptance, independent backlink verification and measurable traffic outcomes remain pending.
 
 ### Previous implementation — Phase 93 (21 December 2026): Query-led agency shortlist optimization
 
