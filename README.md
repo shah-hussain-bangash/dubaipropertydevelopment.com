@@ -7,7 +7,14 @@
 
 **Last verified:** 21 December 2026 (Dubai). This is a live production SEO case study. Evidence is separated into measured observations, published changes, Google verification and outcomes still pending.
 
-### Latest implementation — Phase 81 (21 December 2026): Native comparison content and custom renderer diagnosis
+### Latest research — Phase 82 (21 December 2026): Directory verification and reconnection gate
+
+- Identified official DLD licensed developer register as an additional verification reference, distinct from project status and the website's name directory; reviewed public competing directory navigation.
+- Prepared scoped implementation and verification checklist; no WordPress change deployed. Browser authentication failure prevented fresh private Search Console and admin verification.
+- Requested separately authorized editorial outreach and test enquiry contact details. No outreach, backlink or test enquiry claimed.
+- [Phase 82 research and access blocker](evidence/phase-verification-reports/organic-traffic-growth-phase-82-2026-12-21.md).
+
+### Phase 81 (21 December 2026): Native comparison content and custom renderer diagnosis
 
 - Identified active DPD Directory & Guide Navigation plugin whose public admin description identifies Elementor-derived responsive directory cards; exact renderer source remains unverified. Preserved all active production plugins and settings.
 - Published four native Elementor widget updates on the existing property development partnership versus off-plan comparison article, improving risk, costs, decision rights, payment and exit considerations across desktop and mobile content variants. Verified all four revised lists and 16 list items in normal public DOM, original metadata, H1, self-canonical and index/follow preserved.
