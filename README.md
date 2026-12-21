@@ -7,7 +7,14 @@
 
 **Last verified:** 21 December 2026 (Dubai). This is a live production SEO case study. Evidence is separated into measured observations, published changes, Google verification and outcomes still pending.
 
-### Latest implementation — Phase 95 follow-up (21 December 2026): Homepage LCP preload and safe script strategy
+### Latest implementation — Phase 95 advanced follow-up (21 December 2026): Mobile lighting stabilization and tested CSS rollback
+
+- Verified all three existing homepage Houzez scripts now actually emit defer. Trialed four nonessential CSS files using asynchronous media switching and noscript fallbacks; two mobile runs scored 61 and 63 with no repeatable LCP improvement, so restored the prior CSS configuration. Navigation and calculator passed non-submitting checks; metadata and original hero retained.
+- Official Elementor image optimizer installed with approval; account connection failed and plugin was deactivated (no credits or bulk optimization). No compressed derivative verified, original 753 KiB AVIF remains active.
+- Post-rollback Lighthouse identified decorative skyline-light as the sole 0.240 layout shift. Published mobile-only static gradient rule while retaining desktop motion, existing image and building overlays. **Final mobile Lighthouse 63 performance, CLS 0.000, LCP 10.6s, TBT 50ms, SEO 100**. Image compression, nonessential asset dependency audit and field measurement remain pending. All metrics are lab snapshots, not traffic or field CWV claims.
+- [Final Google report](https://pagespeed.web.dev/analysis/https-dubaipropertydevelopment-com/1zibbak03lvb0d5wkp6x2m?form_factor=mobile) · [Published PHP and rollback](implementation/phase-95-static-mobile-lighting-2026-12-21.php) · [Experiment, failures, rollback and test evidence](evidence/phase-verification-reports/phase-95-advanced-performance-experiment-2026-12-21.md).
+
+### Previous implementation — Phase 95 follow-up (21 December 2026): Homepage LCP preload and safe script strategy
 
 - Identified the skyline AVIF as LCP (753.1 KiB, estimated 497 KiB compression opportunity) and delayed request discovery. Published a homepage-only high-priority image preload and dependency-aware WordPress script strategy. Verified Houzez Studio deferred; two larger theme bundles remain synchronous. Compressed derivative could not be verified, so retained original. NitroPack free-plan limits exceeded; no subscription or global cache changes.
 - Final independent mobile Lighthouse: **63 performance, LCP 10.7s (previous 11.0s), CLS 0.023, TBT 50ms (previous 80ms), SEO 100**. Speed Index regressed 8.2s → 9.0s; estimated blocking savings 1,450ms and image opportunity 521 KiB remain. Two intermediate tests detected a meta-description regression; corrected literal head-text escape and verified description in document head plus final SEO 100. Navigation/calculator tested without submitting forms. No field data or sustained performance, ranking or traffic growth claimed.
