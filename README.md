@@ -7,7 +7,16 @@
 
 **Last verified:** 21 December 2026 (Dubai). This is a live production SEO case study. Evidence is separated into measured observations, published changes, Google verification and outcomes still pending.
 
-### Latest implementation — Phase 86 (21 December 2026): High-ROI investment scenario clarity
+### Latest implementation — Phase 87 (21 December 2026): Dubai investment guide opening accuracy
+
+- Reviewed page-specific query performance; identified weak rankings and very low click capture for the investment how-to guide.
+- Replaced two repetitive promotional opening paragraphs in each native responsive text widget with practical answer-first research, budgeting and property verification guidance. Removed targeted unsupported tax, transaction-fee and growth claims; added three official DLD references and a contextual same-tab ROI guide link.
+- Verified two matching responsive opening variants and eight reference placements in normal public DOM. Preserved title, description, H1, self-canonical and index directives.
+- [Published HTML](implementation/phase-87-investment-guide-opening-2026-12-21.html) · [Rollback HTML](implementation/phase-87-investment-guide-opening-rollback-2026-12-21.html) · [Phase 87 verification](evidence/phase-verification-reports/organic-traffic-growth-phase-87-2026-12-21.md).
+
+Remaining article sections still require accuracy and keyword cleanup; no new private numerical metrics, Google recrawl, traffic or lead gains or earned backlinks claimed.
+
+### Phase 86 (21 December 2026): High-ROI investment scenario clarity
 
 - Reviewed high-ROI guide-specific queries and its zero-click, high-impression opportunity; preserved the existing yield/risk positioning and useful article sections.
 - Published an identical hypothetical two-year cumulative ROI example to both native Elementor responsive text widgets: an illustrative gain and downside loss, with explicit cost basis, before-financing/tax qualification and no guarantee. Independently checked arithmetic.
