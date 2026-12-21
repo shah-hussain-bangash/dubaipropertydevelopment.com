@@ -7,7 +7,16 @@
 
 **Last verified:** 21 December 2026 (Dubai). This is a live production SEO case study. Evidence is separated into measured observations, published changes, Google verification and outcomes still pending.
 
-### Latest implementation — Phase 85 (21 December 2026): Agency directory brokerage verification
+### Latest implementation — Phase 86 (21 December 2026): High-ROI investment scenario clarity
+
+- Reviewed high-ROI guide-specific queries and its zero-click, high-impression opportunity; preserved the existing yield/risk positioning and useful article sections.
+- Published an identical hypothetical two-year cumulative ROI example to both native Elementor responsive text widgets: an illustrative gain and downside loss, with explicit cost basis, before-financing/tax qualification and no guarantee. Independently checked arithmetic.
+- Verified both paragraphs in normal public DOM, retained contextual link, original title, meta description, H1, self-canonical and index directives. Initial save did not persist; native editor paste and Visual mode corrected it.
+- [Published widget HTML](implementation/phase-86-high-roi-scenario-2026-12-21.html) · [Rollback HTML](implementation/phase-86-high-roi-scenario-rollback-2026-12-21.html) · [Phase 86 verification](evidence/phase-verification-reports/organic-traffic-growth-phase-86-2026-12-21.md).
+
+Full mobile/anonymous QA and fresh Google recrawl, actual traffic and lead outcomes pending; no new private numerical search metrics or earned backlinks published.
+
+### Phase 85 (21 December 2026): Agency directory brokerage verification
 
 - Reviewed agency-specific query and landing-page performance; identified meaningful visibility but weak average ranking and zero-click recovery opportunity. Kept the directory distinct from the separate Top 10 shortlist.
 - Published one native Elementor HTML-widget improvement, adding two official DLD references for brokerage-company and agent verification, selection factors and a clear no-endorsement/licensing disclaimer.
