@@ -7,7 +7,14 @@
 
 **Last verified:** 21 December 2026 (Dubai). This is a live production SEO case study. Evidence is separated into measured observations, published changes, Google verification and outcomes still pending.
 
-### Latest implementation — Phase 96 (21 December 2026): Off-plan buyer guide opening improvement
+### Latest implementation — Phase 97 (21 December 2026): Competitor-led off-plan payment-plan content gap
+
+- Reviewed four public competitor guides for purchase intent and practical content gaps; mapped seven editorial query intents without claiming unsupported search volumes or rankings.
+- Published an original AED 1.2m hypothetical 40/60 versus 60/40 cash-timing comparison in both native responsive Payment Terms widgets, including the AED 240,000 timing difference, affordability checks and an official DLD service-charge benchmark reference.
+- Verified two revised answer and scenario instances, two secure official links, zero targeted legacy payment-range paragraphs, both Phase 96 openings retained, and unchanged title, description, H1, self-canonical and index directives. Remaining booking/agreement accuracy and keyword cleanup are pending, as are competitive rankings, Google recrawl and traffic outcomes.
+- [Competitor gap analysis and public verification](evidence/phase-verification-reports/organic-traffic-growth-phase-97-2026-12-21.md) · [Published HTML](implementation/phase-97-off-plan-payment-comparison-2026-12-21.html) · [Rollback HTML](implementation/phase-97-off-plan-payment-comparison-rollback-2026-12-21.html).
+
+### Previous implementation — Phase 96 (21 December 2026): Off-plan buyer guide opening improvement
 
 - Published practical buyer due diligence in both native Elementor responsive opening widgets: project verification, contract and payment planning, downside risk and the official DLD project status reference. Added a contextual developer-risk link.
 - Verified two revised public opening instances, four link placements, zero matching legacy opening phrases, unchanged title, meta description, H1, self-canonical and indexing directives. No new index inclusion or traffic gain claimed. Private coverage and URL inspection evidence withheld pending authorization; further content cleanup and actual index inclusion remain pending.
