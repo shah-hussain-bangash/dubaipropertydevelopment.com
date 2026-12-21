@@ -7,7 +7,31 @@
 
 **Last verified:** 21 December 2026 (Dubai). This is a live production SEO case study. Evidence is separated into measured observations, published changes, Google verification and outcomes still pending.
 
-### Latest verification — Phase 99 (21 December 2026): Matched-period organic search review
+## Recruiter executive summary — Phase 100
+
+**[Read the complete five-minute portfolio case study →](CASE-STUDY.md)**
+
+| Business objective | Verified implementation / evidence |
+|---|---|
+| Improve search discoverability and relevance | Scoped metadata, intent differentiation, crawl and indexation diagnostics, contextual linking |
+| Strengthen useful investment content | Answer-first guidance, official references, removal of keyword-only blocks, original buyer scenarios |
+| Improve mobile experience | Homepage Lighthouse performance **35 → 63**, CLS **0.778 → 0.000**, TBT **220ms → 50ms** in dated lab snapshots |
+| Establish independent authority | Two approved editorial pitches sent; earned links not yet verified |
+| Measure commercial impact responsibly | Matched 28-day search comparison and controlled form QA; actual organic uplift and qualified conversions not proven |
+
+![Verified mobile homepage lab results, Phase 95](evidence/phase-100-mobile-performance-dashboard.svg)
+
+**Latest status:** Phase 100 completes the portfolio consolidation, not the traffic-growth campaign. Mobile LCP remains poor (10.6s in the final lab run), field Core Web Vitals are unavailable, attribution and lead-event QA remain unresolved, and organic clicks have not been demonstrated to increase. Historical search metrics in this README are dated observations. No new private search/analytics figures are disclosed.
+
+[Executive case study and 30/60/90-day operating plan](CASE-STUDY.md) · [Phase 95 before/after public verification](evidence/phase-verification-reports/phase-95-advanced-performance-experiment-2026-12-21.md) · [Phase 99 measurement methodology](evidence/phase-verification-reports/organic-traffic-growth-phase-99-2026-12-21.md)
+
+### Latest verification — Phase 100 (21 December 2026): Portfolio case study consolidation
+
+- Added a concise executive case study, dated before/after mobile dashboard, evidence-linked workstream summary, outcome limitations and 30/60/90-day operating roadmap.
+- Existing detailed implementation history is retained below. No production website, tracking, cache or index settings changed during this documentation phase.
+- [Case study](CASE-STUDY.md) · [Performance diagram](evidence/phase-100-mobile-performance-dashboard.svg). The chart is a visualization of recorded lab observations, not a Google screenshot.
+
+### Previous verification — Phase 99 (21 December 2026): Matched-period organic search review
 
 - Verified consecutive, equal-length Google Search Console comparison periods and reviewed site-wide, query and landing-page metrics. Prioritized click capture, distinct developer-directory intent and homepage snippet relevance.
 - Acquisition attribution and conversion validation remain unresolved. No production edits, new enquiries or ranking/traffic growth claims in this measurement phase.
@@ -490,6 +514,8 @@ These are production and verification counts, distinct from actual ranking or tr
 
 ## Measuring after the changes — traffic, leads and business impact
 
+**Latest measurement gate:** Phase 99 completed the matched 28-day search comparison; sustained click growth and attribution remain unresolved. Phase 98 form QA returned visible success, but event receipt and qualified conversions remain unconfirmed. See the [current case study](CASE-STUDY.md#4-measurement-and-business-accountability).
+
 | Milestone | Measurement approach |
 |---|---|
 | Search impact | Compare equal 28-day GSC periods and review quarterly trends after Google reprocessing |
@@ -904,6 +930,8 @@ Historical Google reports show both agent-login and password-reset indexed. Agen
 **Community guide FAQ and H1 cleanup (18 December):** replaced 120 keyword-only desktop paragraphs with 12 useful FAQ answers and matching mobile content (12/12 heading, answer and link parity verified). Corrected the single public H1; 14 logical headings updated or added, three contextual internal links and two official Dubai Land Department references. Google smartphone live test at 11:56:09 AM Dubai confirmed crawl/fetch and indexing eligibility, self-canonical and one valid breadcrumb. Google accepted the indexing request; actual index inclusion, CTR, rankings and Core Web Vitals improvements remain unconfirmed. [Actual verification](evidence/google-search-console/best-areas-community-guide-faq-h1-cleanup-and-recrawl-2026-12-18.md).
 
 ## Next implementation priorities
+
+**Current priority plan (Phase 100):** [30/60/90-day operating plan](CASE-STUDY.md#6-next-306090-day-operating-plan). The historical queue below is retained for audit continuity; later dated Phase 90–99 evidence supersedes individual older statuses.
 
 | Priority | Task | Current status |
 |---|---|---|
