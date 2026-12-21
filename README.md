@@ -7,7 +7,13 @@
 
 **Last verified:** 21 December 2026 (Dubai). This is a live production SEO case study. Evidence is separated into measured observations, published changes, Google verification and outcomes still pending.
 
-### Latest implementation — Phase 90 (21 December 2026): Financing, off-plan and investment risk guidance
+### Latest implementation — Phase 91 (21 December 2026): Answer-first rental guidance and contextual internal links
+
+- Added six direct investor Q&A prompts, an explicitly illustrative 7% gross versus 5.24% net operating yield example, holiday-home permit guidance and practical purchase checks across four sections.
+- Verified eight responsive widgets, 16 revised paragraph instances, six same-tab contextual internal link placements across two verified self-canonical destinations, six secure official reference placements, zero matches for three targeted superseded phrases and unchanged SEO metadata.
+- [Published HTML](implementation/phase-91-aeo-geo-internal-links-2026-12-21.html) · [Rollback HTML](implementation/phase-91-aeo-geo-internal-links-rollback-2026-12-21.html) · [Phase 91 verification](evidence/phase-verification-reports/organic-traffic-growth-phase-91-2026-12-21.md). Keyword-list cleanup, Google recrawl, AI visibility and measured growth remain pending.
+
+### Previous implementation — Phase 90 (21 December 2026): Financing, off-plan and investment risk guidance
 
 - Revised five investment guide sections, including overlapping luxury, off-plan and financing content. Added practical due diligence, escrow and title verification, lender cost comparison, affordability and downside scenarios.
 - Verified ten responsive widgets, 20 revised paragraph instances, eight official reference placements, zero matches for four targeted superseded phrases, and unchanged SEO title, description, H1, self-canonical and index directives.
