@@ -7,7 +7,15 @@
 
 **Last verified:** 21 December 2026 (Dubai). This is a live production SEO case study. Evidence is separated into measured observations, published changes, Google verification and outcomes still pending.
 
-### Latest verification — Phase 83 (21 December 2026): Search Console access restored
+### Latest implementation — Phase 84 (21 December 2026): Licensed developer verification reference
+
+- WordPress access restored. Published a narrowly scoped revision of the existing directory rendering rule, adding the official DLD licensed developer register alongside project-specific status checking. Preserved the disclaimer, title, self-canonical and index/follow directives.
+- Verified the normal public URL: one new official link, two existing project-status links, 26 A–Z groups, displayed total of 2,023 company names, search reduced to one matching entry and reset restored the full count. Homepage H1 line break confirmed intentional; no change.
+- [Exact revised rule](implementation/phase-84-directory-licensed-developer-reference-2026-12-21.php) · [Phase 84 verification and rollback](evidence/phase-verification-reports/organic-traffic-growth-phase-84-2026-12-21.md).
+
+Underlying renderer reconciliation, independent anonymous/mobile QA, Google recrawl and traffic/lead outcome measurement remain pending. No new backlinks, private metrics or measured traffic gains claimed.
+
+### Phase 83 (21 December 2026): Search Console access restored
 
 - Restored correct-property Search Console access and reviewed 28-day query and landing-page performance, indexing overview and field-data limitations. The homepage and complete developer directory remain the priority click-recovery opportunities; new private metrics are not published.
 - Verified live homepage title, self-canonical, index/follow, one H1 and existing contextual guide links. Identified clicked PDF brochure landing pages for a non-destructive conversion-path audit.
