@@ -7,7 +7,16 @@
 
 **Last verified:** 21 December 2026 (Dubai). This is a live production SEO case study. Evidence is separated into measured observations, published changes, Google verification and outcomes still pending.
 
-### Latest verification — Phase 71 (21 December 2026): Top 20 guide and backlink authority audit
+### Latest implementation — Phase 72 (21 December 2026): Top 20 live rendering recovery
+
+- Diagnosed the editor/public introduction mismatch by matching widget identity; a current-page cache purge did not reconcile the content.
+- Activated a reversible page-specific rendering rule to publish a clearer editorial disclosure. The normal public guide displayed revised text, retained all 20 profiles, title, H1, canonical and index/follow directives. Search reduced to one result and reset restored 20; sampled Top 50 page unaffected.
+- Google live inspection passed, tested HTML contained the exact revised disclosure, recrawl accepted.
+- [Deployed rule](implementation/phase-72-top20-editorial-disclosure-2026-12-21.php) · [Verification and rollback instructions](evidence/phase-verification-reports/organic-traffic-growth-phase-72-2026-12-21.md)
+
+The page-scoped workaround is verified; underlying template/cache delivery architecture is not conclusively resolved. No traffic or enquiry uplift is claimed. Full anonymous/mobile visual testing remains pending.
+
+### Phase 71 (21 December 2026): Top 20 guide and backlink authority audit
 
 - Verified all 20 developer profiles on the public page and confirmed individual Google indexation. Reviewed page-specific search opportunity.
 - Attempted a limited editorial clarification in Elementor, but public template delivery did not reflect it and a fresh query returned a 520 error. Restored the original editor HTML and confirmed saved state; no public content change claimed.
