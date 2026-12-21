@@ -7,7 +7,15 @@
 
 **Last verified:** 21 December 2026 (Dubai). This is a live production SEO case study. Evidence is separated into measured observations, published changes, Google verification and outcomes still pending.
 
-### Latest verification — Phase 80 (21 December 2026): Top 20 template and mobile performance diagnosis
+### Latest implementation — Phase 81 (21 December 2026): Native comparison content and custom renderer diagnosis
+
+- Identified active DPD Directory & Guide Navigation plugin whose public admin description identifies Elementor-derived responsive directory cards; exact renderer source remains unverified. Preserved all active production plugins and settings.
+- Published four native Elementor widget updates on the existing property development partnership versus off-plan comparison article, improving risk, costs, decision rights, payment and exit considerations across desktop and mobile content variants. Verified all four revised lists and 16 list items in normal public DOM, original metadata, H1, self-canonical and index/follow preserved.
+- [Exact implementation and rollback](implementation/phase-81-partnership-offplan-comparison-2026-12-21.md) · [Phase 81 verification](evidence/phase-verification-reports/organic-traffic-growth-phase-81-2026-12-21.md).
+
+No new private metrics, actual ranking or traffic improvement, editorial backlinks, fresh Google recrawl or complete anonymous/mobile visual QA claimed.
+
+### Phase 80 (21 December 2026): Top 20 template and mobile performance diagnosis
 
 - Verified all 20 public developer profiles, existing title, canonical, index/follow and guide differentiation.
 - Tested a scoped logo image-attribute optimization; the custom template did not reflect it. Deactivated the ineffective snippet and verified inactivity; no live optimization or speed improvement claimed.
