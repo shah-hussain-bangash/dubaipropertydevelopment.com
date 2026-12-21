@@ -7,7 +7,16 @@
 
 **Last verified:** 21 December 2026 (Dubai). This is a live production SEO case study. Evidence is separated into measured observations, published changes, Google verification and outcomes still pending.
 
-### Latest implementation — Phase 76 (21 December 2026): Redirect retest and keyword alignment
+### Latest implementation — Phase 77 (21 December 2026): Homepage and investment contextual links
+
+- Reviewed homepage-specific Search Console queries for developer and real estate development intent. Published a descriptive same-tab directory link in the existing homepage off-plan buyer section.
+- Published a contextual homepage link in the high-ROI investment guide's desktop and mobile strategy widgets, retaining risk guidance and existing due diligence link.
+- Verified public DOM for all three widgets, existing homepage ROI link, enquiry form and tracking handler, both titles, canonicals and index/follow. No new page, redirect or investment claim.
+- [Exact implementation and rollback](implementation/phase-77-homepage-investment-contextual-links-2026-12-21.md) · [Phase 77 verification](evidence/phase-verification-reports/organic-traffic-growth-phase-77-2026-12-21.md)
+
+Anonymous cache/mobile visual QA and actual Google recrawl or ranking gains remain pending. No new private metrics or traffic lift published; no indexing request repeated after the previously observed daily quota limit.
+
+### Phase 76 (21 December 2026): Redirect retest and keyword alignment
 
 - Tested all 14 historic redirect-error examples. Ten reached canonical destinations in the browser; four timed out. Google smartphone live inspection passed for the off-plan projects example despite its browser timeout. No blanket validation or redirect edits claimed.
 - Corrected the investment-reasons article's conflicting developer-directory metadata in Rank Math. Live title, description, H1, canonical and index/follow verified; slug and content untouched.
