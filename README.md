@@ -7,7 +7,17 @@
 
 **Last verified:** 21 December 2026 (Dubai). This is a live production SEO case study. Evidence is separated into measured observations, published changes, Google verification and outcomes still pending.
 
-### Latest implementation — Phase 77 (21 December 2026): Homepage and investment contextual links
+### Latest implementation — Phase 78 (21 December 2026): Developer directory research and navigation
+
+- Reviewed directory-specific search-query data; preserved previously optimized metadata, A–Z name index, and existing search controls.
+- Elementor custom editor failed to load; initial widget-only filter did not reach live output. Corrected the reversible page-scoped exact-match rule using established directory render hooks.
+- Live research guidance now links directly to the DLD project status service and contextual homepage route, preserving registration disclaimer and market-analysis link. Corrected Top 50 internal link to same-tab.
+- Live DOM verified 26 A–Z groups, 2,023 name entries, working search and reset, preserved shortcut, title, canonical and index/follow.
+- [Deployed rule and rollback](implementation/phase-78-directory-research-guidance-2026-12-21.php) · [Phase 78 verification](evidence/phase-verification-reports/organic-traffic-growth-phase-78-2026-12-21.md)
+
+No Google recrawl request made after same-day quota exhaustion; anonymous/mobile QA and ranking recovery remain pending. No private new figures or traffic gains claimed.
+
+### Phase 77 (21 December 2026): Homepage and investment contextual links
 
 - Reviewed homepage-specific Search Console queries for developer and real estate development intent. Published a descriptive same-tab directory link in the existing homepage off-plan buyer section.
 - Published a contextual homepage link in the high-ROI investment guide's desktop and mobile strategy widgets, retaining risk guidance and existing due diligence link.
