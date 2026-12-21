@@ -7,7 +7,13 @@
 
 **Last verified:** 21 December 2026 (Dubai). This is a live production SEO case study. Evidence is separated into measured observations, published changes, Google verification and outcomes still pending.
 
-### Latest implementation — Phase 95 advanced follow-up (21 December 2026): Mobile lighting stabilization and tested CSS rollback
+### Latest implementation — Phase 96 (21 December 2026): Off-plan buyer guide opening improvement
+
+- Published practical buyer due diligence in both native Elementor responsive opening widgets: project verification, contract and payment planning, downside risk and the official DLD project status reference. Added a contextual developer-risk link.
+- Verified two revised public opening instances, four link placements, zero matching legacy opening phrases, unchanged title, meta description, H1, self-canonical and indexing directives. No new index inclusion or traffic gain claimed. Private coverage and URL inspection evidence withheld pending authorization; further content cleanup and actual index inclusion remain pending.
+- [Published HTML](implementation/phase-96-off-plan-buyer-opening-2026-12-21.html) · [Rollback HTML](implementation/phase-96-off-plan-buyer-opening-rollback-2026-12-21.html) · [Public implementation verification](evidence/phase-verification-reports/organic-traffic-growth-phase-96-2026-12-21.md).
+
+### Previous implementation — Phase 95 advanced follow-up (21 December 2026): Mobile lighting stabilization and tested CSS rollback
 
 - Verified all three existing homepage Houzez scripts now actually emit defer. Trialed four nonessential CSS files using asynchronous media switching and noscript fallbacks; two mobile runs scored 61 and 63 with no repeatable LCP improvement, so restored the prior CSS configuration. Navigation and calculator passed non-submitting checks; metadata and original hero retained.
 - Official Elementor image optimizer installed with approval; account connection failed and plugin was deactivated (no credits or bulk optimization). No compressed derivative verified, original 753 KiB AVIF remains active.
