@@ -7,7 +7,16 @@
 
 **Last verified:** 21 December 2026 (Dubai). This is a live production SEO case study. Evidence is separated into measured observations, published changes, Google verification and outcomes still pending.
 
-### Latest implementation — Phase 84 (21 December 2026): Licensed developer verification reference
+### Latest implementation — Phase 85 (21 December 2026): Agency directory brokerage verification
+
+- Reviewed agency-specific query and landing-page performance; identified meaningful visibility but weak average ranking and zero-click recovery opportunity. Kept the directory distinct from the separate Top 10 shortlist.
+- Published one native Elementor HTML-widget improvement, adding two official DLD references for brokerage-company and agent verification, selection factors and a clear no-endorsement/licensing disclaimer.
+- Normal public DOM confirmed both links, preserved title/H1/canonical/index/follow, existing comparison link and 19 listings. Search returned the matching agency; manual query clearing restored full results. Reset was disabled while query active and requires diagnosis.
+- [Published source](implementation/phase-85-agency-directory-broker-verification-2026-12-21.html) · [Rollback HTML](implementation/phase-85-agency-directory-rollback-2026-12-21.html) · [Phase 85 verification](evidence/phase-verification-reports/organic-traffic-growth-phase-85-2026-12-21.md).
+
+No new private numerical metrics, Google recrawl, independent backlinks or actual traffic/lead gains claimed.
+
+### Phase 84 (21 December 2026): Licensed developer verification reference
 
 - WordPress access restored. Published a narrowly scoped revision of the existing directory rendering rule, adding the official DLD licensed developer register alongside project-specific status checking. Preserved the disclaimer, title, self-canonical and index/follow directives.
 - Verified the normal public URL: one new official link, two existing project-status links, 26 A–Z groups, displayed total of 2,023 company names, search reduced to one matching entry and reset restored the full count. Homepage H1 line break confirmed intentional; no change.
