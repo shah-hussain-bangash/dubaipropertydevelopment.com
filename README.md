@@ -7,7 +7,15 @@
 
 **Last verified:** 21 December 2026 (Dubai). This is a live production SEO case study. Evidence is separated into measured observations, published changes, Google verification and outcomes still pending.
 
-### Latest implementation — Phase 73 (21 December 2026): Top 50 investor guide quality recovery
+### Latest implementation — Phase 74 (21 December 2026): Successful homepage enquiry measurement
+
+- Activated a reversible, homepage-scoped tracking handler for confirmed Elementor submissions using the existing Google tag. No contact details are passed; clicks and form starts are not counted as leads.
+- Registered the recommended GA4 lead key event without assigning an invented monetary value. WordPress activation, homepage form/handler markup and GA4 key event registration verified. A successful test submission and actual event receipt remain pending.
+- [Deployed tracking rule](implementation/phase-74-homepage-enquiry-tracking-2026-12-21.php) · [Verification and rollback evidence](evidence/phase-verification-reports/organic-traffic-growth-phase-74-2026-12-21.md)
+
+No new private metrics or traffic gains claimed. Anonymous cache/consent and other form types still require verification.
+
+### Phase 73 (21 December 2026): Top 50 investor guide quality recovery
 
 - Protected existing title and exact-query intent. Replaced two remaining repetitive article sections with project-specific location comparison and developer verification guidance in both desktop and mobile Elementor variants.
 - Added contextual yield/risk link and official DLD project verification link. Normal public DOM verified all four widgets, 50 profiles, preserved title/H1/canonical/index directives and removal of sampled old phrases.
