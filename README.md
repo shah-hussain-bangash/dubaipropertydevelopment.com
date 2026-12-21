@@ -5,9 +5,26 @@
 
 > **Business challenge:** A large Dubai real estate website has meaningful search visibility, but low click capture and substantial indexation exclusions. The goal is to grow qualified organic traffic and enquiries by diagnosing ranking, crawl/index coverage, page intent, content quality, authority and conversion measurement — not simply generating more articles or chasing an SEO score.
 
-**Last verified:** 19 December 2026 (Dubai). This is a live production SEO case study. Evidence is separated into measured observations, published changes, Google verification and outcomes still pending.
+**Last verified:** 21 December 2026 (Dubai). This is a live production SEO case study. Evidence is separated into measured observations, published changes, Google verification and outcomes still pending.
 
-### Latest implementation — Phase 63 (21 December 2026)
+### Latest implementation — Phase 64 (21 December 2026): Traffic Recovery Program
+
+**Measured business problem:** matched 28-day Google Search Console data confirms visibility growth but declining click acquisition. The current period (20 November–17 December) recorded 138 clicks and 55,336 impressions versus 194 clicks and 38,125 impressions in the previous period (23 October–19 November). Clicks fell 28.9% despite impressions rising 45.1%; displayed CTR fell from 0.5% to 0.2%, while average position improved from 38.4 to 36.6.
+
+![Matched-period traffic recovery baseline and audience opportunity](evidence/phase-64-traffic-recovery-dashboard.svg)
+
+These are historical pre-implementation comparisons, not recovery outcomes. User authorized publication of the new metrics.
+
+- Audited the 100 highest-impression queries (92 zero-click queries; 22,082 query impressions) and selected 20 prioritized opportunities.
+- Identified the Top 50 and complete developer-directory pages lost 31 clicks combined. Preserved the wider directory; published a scoped correction to the existing Top 50 guide, clarifying developer profile comparison scope and replacing eight legacy text patterns including unsupported project delivery and returns language.
+- Browser verified revised copy, sampled removals, preserved H1/title/canonical/indexing directives and control-page isolation. Google inspection confirmed existing indexing; 09:56 AM Dubai live test passed indexability with one valid breadcrumb and the indexing request was accepted. Google-tested HTML was unavailable.
+- Next: map query clusters to landing pages, recover remaining pages, validate a user-input property returns tool, acquire independent editorial references, and measure qualified enquiries and actual organic clicks.
+
+[Full Phase 64 implementation evidence](evidence/phase-verification-reports/organic-traffic-growth-phase-64-2026-12-21.md) · [100-query matched-period CSV](evidence/phase-verification-reports/phase-64-top100-query-audit-2026-12-21.csv)
+
+No post-change traffic increase, anonymous/mobile validation or backlink gain has been established.
+
+### Phase 63 implementation (21 December 2026)
 
 - Reviewed near-page-one, zero-click query opportunities. The homepage was the leading landing page for the Dubai real estate development query; existing contextual links on two supporting pages were retained without duplication.
 - Added a natural homepage link in About Us's main business-description section; verified normal published URL, correct destination, existing links and self-referencing canonical. Homepage metadata and H1 preserved.
@@ -50,7 +67,7 @@
 
 ![Organic search performance and landing-page opportunities](evidence/organic-traffic-baseline-dashboard-2026-12-18.svg)
 
-**Latest observed Search Console performance:** 17 September–16 December 2026, Web search. These are search clicks and impressions, not unique visitors or GA4 sessions.
+**90-day Search Console baseline:** 17 September–16 December 2026, Web search. These are search clicks and impressions, not unique visitors or GA4 sessions.
 
 | Business KPI | Latest measured baseline | After implementation |
 |---|---:|---|
