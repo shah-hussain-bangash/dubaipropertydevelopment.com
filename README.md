@@ -7,7 +7,13 @@
 
 **Last verified:** 21 December 2026 (Dubai). This is a live production SEO case study. Evidence is separated into measured observations, published changes, Google verification and outcomes still pending.
 
-### Latest implementation — Phase 95 (21 December 2026): Published homepage hero layout-shift repair
+### Latest implementation — Phase 95 follow-up (21 December 2026): Homepage LCP preload and safe script strategy
+
+- Identified the skyline AVIF as LCP (753.1 KiB, estimated 497 KiB compression opportunity) and delayed request discovery. Published a homepage-only high-priority image preload and dependency-aware WordPress script strategy. Verified Houzez Studio deferred; two larger theme bundles remain synchronous. Compressed derivative could not be verified, so retained original. NitroPack free-plan limits exceeded; no subscription or global cache changes.
+- Final independent mobile Lighthouse: **63 performance, LCP 10.7s (previous 11.0s), CLS 0.023, TBT 50ms (previous 80ms), SEO 100**. Speed Index regressed 8.2s → 9.0s; estimated blocking savings 1,450ms and image opportunity 521 KiB remain. Two intermediate tests detected a meta-description regression; corrected literal head-text escape and verified description in document head plus final SEO 100. Navigation/calculator tested without submitting forms. No field data or sustained performance, ranking or traffic growth claimed.
+- [Final Google report](https://pagespeed.web.dev/analysis/https-dubaipropertydevelopment-com/2m6lhnagt4nbcgyzt78vsk?form_factor=mobile) · [Final implementation and rollback](implementation/phase-95-homepage-lcp-preload-2026-12-21.php) · [Diagnostic and all retests](evidence/phase-verification-reports/phase-95-lcp-render-blocking-verification-2026-12-21.md).
+
+### Previous implementation — Phase 95 (21 December 2026): Published homepage hero layout-shift repair
 
 - Diagnosed Lighthouse's 0.778 layout shift as the dynamically reparented skyline image, whose stage was sized only after natural dimensions became available. Published a two-widget Elementor fix: static stage, explicit 1774 × 887 image dimensions, responsive CSS cover geometry and removal of JS-dependent sizing; preserved the skyline design, seven lighting overlays, title, H1, self-canonical, index directives and two CTA destinations.
 - Independent mobile Lighthouse 13.8.0 snapshots: **performance 35 → 63 (+28 points); CLS 0.778 → 0.023 (97% reduction); TBT 220ms → 80ms; LCP 11.3s → 11.0s; SEO 100 → 100**. The original hero image is no longer a shift culprit; residual 0.023 shift is attributed to the decorative lighting layer. LCP remains poor; mobile field data unavailable, and single lab runs do not establish a sustained CWV pass or traffic growth.
