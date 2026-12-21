@@ -7,7 +7,13 @@
 
 **Last verified:** 21 December 2026 (Dubai). This is a live production SEO case study. Evidence is separated into measured observations, published changes, Google verification and outcomes still pending.
 
-### Latest implementation — Phase 89 (21 December 2026): Market, residential and commercial investment guidance
+### Latest implementation — Phase 90 (21 December 2026): Financing, off-plan and investment risk guidance
+
+- Revised five investment guide sections, including overlapping luxury, off-plan and financing content. Added practical due diligence, escrow and title verification, lender cost comparison, affordability and downside scenarios.
+- Verified ten responsive widgets, 20 revised paragraph instances, eight official reference placements, zero matches for four targeted superseded phrases, and unchanged SEO title, description, H1, self-canonical and index directives.
+- [Published HTML](implementation/phase-90-financing-off-plan-risk-2026-12-21.html) · [Rollback HTML](implementation/phase-90-financing-off-plan-risk-rollback-2026-12-21.html) · [Phase 90 verification](evidence/phase-verification-reports/organic-traffic-growth-phase-90-2026-12-21.md). Search recrawl and traffic outcomes remain pending.
+
+### Previous implementation — Phase 89 (21 December 2026): Market, residential and commercial investment guidance
 
 - Replaced generalized forecasts and promotional assertions with registered comparable analysis, gross/net yield evaluation, residential costs, commercial leases and downside scenarios.
 - Updated six responsive widgets; verified all 12 revised paragraph instances, six official DLD reference placements, zero matches for three targeted superseded phrases, and unchanged SEO title, description, H1, self-canonical and index directives.
