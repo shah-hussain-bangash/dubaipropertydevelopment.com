@@ -7,7 +7,17 @@
 
 **Last verified:** 21 December 2026 (Dubai). This is a live production SEO case study. Evidence is separated into measured observations, published changes, Google verification and outcomes still pending.
 
-### Latest implementation — Phase 65 (21 December 2026): Complete developer directory recovery
+### Latest implementation — Phase 67 (21 December 2026): Missing agency guide restored
+
+- Diagnosed an actual content-intent mismatch: the published Top 10 agency guide promised ten firms but displayed none. Its Elementor content area was empty.
+- Restored ten named agencies from the existing public directory, displayed alphabetically as a transparent shortlist, with ten outbound website links, five practical agency-selection criteria and three contextual internal links.
+- Published only the affected page; preserved the original title, H1, description, canonical and index/follow settings. Resolved stale content delivery via page-scoped cache controls and verified the normal URL showed all ten entries and one H1.
+- Google live inspection passed indexability with a valid breadcrumb. Tested HTML contained the actual restored shortlist markup, and recrawl request was accepted. No post-change traffic or enquiry gains are yet established.
+- [Published HTML](implementation/phase-67-agency-shortlist-2026-12-21.html) · [Phase 67 production verification](evidence/phase-verification-reports/organic-traffic-growth-phase-67-2026-12-21.md)
+
+Anonymous browser and full mobile visual testing remain pending. No newly observed private analytics metrics are disclosed.
+
+### Phase 65 (21 December 2026): Complete developer directory recovery
 
 The complete directory recorded 25 clicks from 12,143 impressions in the 20 November–17 December period versus 40 clicks from 8,390 impressions in the preceding 28 days. These historical, previously approved figures are a recovery baseline, not outcomes.
 
