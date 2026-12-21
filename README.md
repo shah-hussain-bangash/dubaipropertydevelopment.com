@@ -7,7 +7,13 @@
 
 **Last verified:** 21 December 2026 (Dubai). This is a live production SEO case study. Evidence is separated into measured observations, published changes, Google verification and outcomes still pending.
 
-### Latest implementation — Phase 88 (21 December 2026): Dubai investment guide benefits and purchase workflow
+### Latest implementation — Phase 89 (21 December 2026): Market, residential and commercial investment guidance
+
+- Replaced generalized forecasts and promotional assertions with registered comparable analysis, gross/net yield evaluation, residential costs, commercial leases and downside scenarios.
+- Updated six responsive widgets; verified all 12 revised paragraph instances, six official DLD reference placements, zero matches for three targeted superseded phrases, and unchanged SEO title, description, H1, self-canonical and index directives.
+- [Published HTML](implementation/phase-89-investment-market-sections-2026-12-21.html) · [Rollback HTML](implementation/phase-89-investment-market-sections-rollback-2026-12-21.html) · [Phase 89 verification](evidence/phase-verification-reports/organic-traffic-growth-phase-89-2026-12-21.md). Search recrawl and growth outcomes remain pending.
+
+### Previous implementation — Phase 88 (21 December 2026): Dubai investment guide benefits and purchase workflow
 
 - Published balanced benefits and a five-step acquisition workflow, replacing targeted unsupported yield, mortgage-rate and down-payment claims across four native responsive widgets.
 - Added three official references (DLD service charge index, UAE Government visa guidance and Central Bank disclosure guidance); verified six reference placements, two revised instances of each section, zero targeted old yield/mortgage phrases, and preserved title, description, H1, self-canonical and index directives.
