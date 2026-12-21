@@ -7,7 +7,16 @@
 
 **Last verified:** 21 December 2026 (Dubai). This is a live production SEO case study. Evidence is separated into measured observations, published changes, Google verification and outcomes still pending.
 
-### Latest implementation — Phase 68 (21 December 2026): Investment guide content recovery
+### Latest implementation — Phase 69 (21 December 2026): Homepage contextual investment link
+
+- Reviewed the existing high ROI investment guide and its search opportunity; focused on ranking and discovery rather than repeating substantive content.
+- Published a descriptive internal link in the homepage investment card using Elementor. The normal homepage and mobile preview confirmed the link; original H1, SEO title and self-canonical preserved.
+- Google's live inspection passed indexability, tested HTML contained the exact link, and the recrawl request was accepted. Individual inspection of a sampled market-analysis URL reported indexed despite its inclusion in the exclusion report.
+- [Published link markup](implementation/phase-69-homepage-investment-link-2026-12-21.html) · [Phase 69 production verification](evidence/phase-verification-reports/organic-traffic-growth-phase-69-2026-12-21.md)
+
+Traffic lift, independent backlinks, full anonymous/mobile visual QA, further exclusion reconciliation and organic enquiry measurement remain open. No new private analytics metrics are disclosed.
+
+### Phase 68 (21 December 2026): Investment guide content recovery
 
 - Selected an existing investment guide after reviewing search performance; diagnosed repetitive sections, duplicate case-study headings and unsupported historical return examples.
 - Published four revised text sections and two H2 headings in each responsive Elementor variant. Added a practical checklist, contextual links, clearly hypothetical gross/net yield calculations and guidance for validating real investment case studies.
