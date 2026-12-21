@@ -21,11 +21,18 @@
 
 ![Verified mobile homepage lab results, Phase 95](evidence/phase-100-mobile-performance-dashboard.svg)
 
-**Latest status:** Phase 100 completed portfolio consolidation; Phase 101 published targeted homepage metadata; Phase 102 improved the market-analysis guide. The traffic-growth campaign continues. Mobile LCP remains poor (10.6s in the final lab run), field Core Web Vitals are unavailable, attribution and lead-event QA remain unresolved, and organic clicks have not been demonstrated to increase. Historical search metrics in this README are dated observations. No new private search/analytics figures are disclosed.
+**Latest status:** Phase 100 completed portfolio consolidation; Phase 101 published targeted homepage metadata; Phases 102–103 improved market-analysis and investment-trends guides. The traffic-growth campaign continues. Mobile LCP remains poor (10.6s in the final lab run), field Core Web Vitals are unavailable, attribution and lead-event QA remain unresolved, and organic clicks have not been demonstrated to increase. Historical search metrics in this README are dated observations. No new private search/analytics figures are disclosed.
 
 [Executive case study and 30/60/90-day operating plan](CASE-STUDY.md) · [Phase 95 before/after public verification](evidence/phase-verification-reports/phase-95-advanced-performance-experiment-2026-12-21.md) · [Phase 99 measurement methodology](evidence/phase-verification-reports/organic-traffic-growth-phase-99-2026-12-21.md)
 
-### Latest implementation — Phase 102 (21 December 2026): Market analysis content and indexing recovery
+### Latest implementation — Phase 103 (21 December 2026): Investment trends demand and location comparison
+
+- Replaced two legacy sections in four responsive native widgets with a practical demand/supply comparison, illustrative activity versus competing listings, and a property-location evaluation checklist.
+- Verified two exact desktop/mobile HTML pairs, eight revised paragraph instances, two secure DLD references, four contextual internal link placements, zero targeted legacy phrases and unchanged metadata, H1, canonical and index directives. First immediate public retrieval showed the former copy; subsequent normal URL verified all new content.
+- Separately inspected three priority commercial/investment URLs and ran a fresh Google live test for the revised article. Private inspection details withheld; no new request, index inclusion, ranking or traffic gains claimed.
+- [Public verification](evidence/phase-verification-reports/organic-traffic-growth-phase-103-2026-12-21.md) · [Published HTML](implementation/phase-103-investment-trends-demand-location-2026-12-21.html) · [Rollback HTML](implementation/phase-103-investment-trends-rollback-2026-12-21.html).
+
+### Previous implementation — Phase 102 (21 December 2026): Market analysis content and indexing recovery
 
 - Published practical comparable-price, supply/demand and all-in cash-flow guidance in six native responsive text widgets, with two hypothetical calculations and existing authoritative DLD references.
 - Verified three exact desktop/mobile HTML pairs, twelve revised paragraph instances, four secure external references, two same-tab internal link placements, no targeted legacy phrases, and unchanged title, description, H1, self-canonical and robots.
