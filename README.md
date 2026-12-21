@@ -7,7 +7,16 @@
 
 **Last verified:** 21 December 2026 (Dubai). This is a live production SEO case study. Evidence is separated into measured observations, published changes, Google verification and outcomes still pending.
 
-### Latest implementation — Phase 74 (21 December 2026): Successful homepage enquiry measurement
+### Latest verification — Phase 75 (21 December 2026): Traffic quality and redirect follow-up
+
+- Reviewed Search Console click and impression trends; the recent Analytics spike was not corroborated by Google web-search clicks. No organic-growth claim made; source attribution and known test activity require investigation.
+- Compared overlapping investment guides and documented priority landing pages; existing contextual link retained.
+- Fresh Google live inspection of a historical redirect-error sample passed with successful fetch, index eligibility, correct trailing-slash canonical and valid breadcrumb. A second sample timed out; no blanket validation initiated.
+- [Phase 75 evidence and remaining actions](evidence/phase-verification-reports/organic-traffic-growth-phase-75-2026-12-21.md)
+
+No WordPress edits or new private metrics published in this diagnostic phase; successful enquiry test remains pending.
+
+### Phase 74 (21 December 2026): Successful homepage enquiry measurement
 
 - Activated a reversible, homepage-scoped tracking handler for confirmed Elementor submissions using the existing Google tag. No contact details are passed; clicks and form starts are not counted as leads.
 - Registered the recommended GA4 lead key event without assigning an invented monetary value. WordPress activation, homepage form/handler markup and GA4 key event registration verified. A successful test submission and actual event receipt remain pending.
