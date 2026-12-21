@@ -7,11 +7,11 @@
 
 **Last verified:** 21 December 2026 (Dubai). This is a live production SEO case study. Evidence is separated into measured observations, published changes, Google verification and outcomes still pending.
 
-### Latest audit — Phase 95 (21 December 2026): Mobile Lighthouse regression and hero layout shift
+### Latest implementation — Phase 95 (21 December 2026): Published homepage hero layout-shift repair
 
-- Fresh homepage mobile Lighthouse 13.8.0 lab run: performance 35, LCP 11.3s, CLS 0.778, TBT 220ms, FCP 2.6s, SEO 100. Earlier single-run mobile score 76; comparison is not a controlled test or sustained field trend. No mobile field data available.
-- PSI identifies homepage skyline hero image as the affected element for the 0.778 layout shift. Other opportunities include image delivery, render-blocking resources, cache lifetimes and unused CSS/JS.
-- [Fresh Google report](https://pagespeed.web.dev/analysis/https-dubaipropertydevelopment-com/lqyeskyyihl7473qmfywf8?form_factor=mobile) · [Phase 95 verification and targeted implementation plan](evidence/phase-verification-reports/organic-traffic-growth-phase-95-2026-12-21.md). Authenticated WordPress access unavailable; repair and controlled retest pending. No deployment or performance improvement claimed.
+- Diagnosed Lighthouse's 0.778 layout shift as the dynamically reparented skyline image, whose stage was sized only after natural dimensions became available. Published a two-widget Elementor fix: static stage, explicit 1774 × 887 image dimensions, responsive CSS cover geometry and removal of JS-dependent sizing; preserved the skyline design, seven lighting overlays, title, H1, self-canonical, index directives and two CTA destinations.
+- Independent mobile Lighthouse 13.8.0 snapshots: **performance 35 → 63 (+28 points); CLS 0.778 → 0.023 (97% reduction); TBT 220ms → 80ms; LCP 11.3s → 11.0s; SEO 100 → 100**. The original hero image is no longer a shift culprit; residual 0.023 shift is attributed to the decorative lighting layer. LCP remains poor; mobile field data unavailable, and single lab runs do not establish a sustained CWV pass or traffic growth.
+- [Before Google report](https://pagespeed.web.dev/analysis/https-dubaipropertydevelopment-com/lqyeskyyihl7473qmfywf8?form_factor=mobile) · [After Google report](https://pagespeed.web.dev/analysis/https-dubaipropertydevelopment-com/v237rk5uq5a0jyskwftwgs?form_factor=mobile) · [Initial audit](evidence/phase-verification-reports/organic-traffic-growth-phase-95-2026-12-21.md) · [Published implementation and rollback](implementation/phase-95-homepage-hero-layout-repair-2026-12-21.md) · [Verification and remaining performance priorities](evidence/phase-verification-reports/phase-95-hero-layout-shift-repair-2026-12-21.md).
 
 ### Previous implementation — Phase 94 (21 December 2026): Independent editorial backlink opportunity verification
 
