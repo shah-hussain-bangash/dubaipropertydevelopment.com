@@ -21,11 +21,18 @@
 
 ![Verified mobile homepage lab results, Phase 95](evidence/phase-100-mobile-performance-dashboard.svg)
 
-**Latest status:** Phase 100 completes the portfolio consolidation, not the traffic-growth campaign. Mobile LCP remains poor (10.6s in the final lab run), field Core Web Vitals are unavailable, attribution and lead-event QA remain unresolved, and organic clicks have not been demonstrated to increase. Historical search metrics in this README are dated observations. No new private search/analytics figures are disclosed.
+**Latest status:** Phase 100 completed portfolio consolidation; Phase 101 published a targeted homepage metadata improvement. The traffic-growth campaign continues. Mobile LCP remains poor (10.6s in the final lab run), field Core Web Vitals are unavailable, attribution and lead-event QA remain unresolved, and organic clicks have not been demonstrated to increase. Historical search metrics in this README are dated observations. No new private search/analytics figures are disclosed.
 
 [Executive case study and 30/60/90-day operating plan](CASE-STUDY.md) · [Phase 95 before/after public verification](evidence/phase-verification-reports/phase-95-advanced-performance-experiment-2026-12-21.md) · [Phase 99 measurement methodology](evidence/phase-verification-reports/organic-traffic-growth-phase-99-2026-12-21.md)
 
-### Latest verification — Phase 100 (21 December 2026): Portfolio case study consolidation
+### Latest implementation — Phase 101 (21 December 2026): Homepage CTR and snippet optimization
+
+- Reviewed matched-period search performance with query/landing-page dimensions and selected a scoped homepage snippet change; retained distinct A–Z and Top 50 developer-directory metadata after live source review.
+- Published Rank Math title **Dubai Property Development | Off-Plan Homes & Investment** and a concise description covering the site's actual off-plan, investment, development services and land joint venture offerings.
+- Fresh delivered HTML and separately tested Google HTML confirmed the new metadata; canonical, index directives, H1, hero stage and existing form retained. Reprocessing was not accepted at this time; actual search snippet, ranking, CTR and traffic outcomes are pending.
+- [Phase 101 before/after verification, rollback and measurement gates](evidence/phase-verification-reports/organic-traffic-growth-phase-101-2026-12-21.md). New private analytics counts are not published.
+
+### Previous verification — Phase 100 (21 December 2026): Portfolio case study consolidation
 
 - Added a concise executive case study, dated before/after mobile dashboard, evidence-linked workstream summary, outcome limitations and 30/60/90-day operating roadmap.
 - Existing detailed implementation history is retained below. No production website, tracking, cache or index settings changed during this documentation phase.
