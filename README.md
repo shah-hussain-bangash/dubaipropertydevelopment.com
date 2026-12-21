@@ -7,7 +7,13 @@
 
 **Last verified:** 21 December 2026 (Dubai). This is a live production SEO case study. Evidence is separated into measured observations, published changes, Google verification and outcomes still pending.
 
-### Latest implementation — Phase 91 (21 December 2026): Answer-first rental guidance and contextual internal links
+### Latest implementation — Phase 92 (21 December 2026): Keyword cleanup and Google live verification
+
+- Removed 25 legacy desktop keyword-only widgets containing 120 standalone phrases; verified zero matching widgets or keyword-index block in live public DOM while retaining 23 article topic headings in each responsive variant, the yield example, concluding answer and related reading.
+- Google URL Inspection confirmed existing indexing, self-canonical selection, successful prior crawl, HTTPS and valid breadcrumbs. Live test passed on 21 December; a recrawl request was attempted but blocked by daily quota. Sitemap discovery reported a temporary processing error.
+- [Rendered HTML backup](implementation/phase-92-legacy-keyword-block-rendered-backup-2026-12-21.html) · [Phase 92 verification](evidence/phase-verification-reports/organic-traffic-growth-phase-92-2026-12-21.md). Retry recrawl after quota reset; post-deployment indexing and traffic outcomes are pending.
+
+### Previous implementation — Phase 91 (21 December 2026): Answer-first rental guidance and contextual internal links
 
 - Added six direct investor Q&A prompts, an explicitly illustrative 7% gross versus 5.24% net operating yield example, holiday-home permit guidance and practical purchase checks across four sections.
 - Verified eight responsive widgets, 16 revised paragraph instances, six same-tab contextual internal link placements across two verified self-canonical destinations, six secure official reference placements, zero matches for three targeted superseded phrases and unchanged SEO metadata.
