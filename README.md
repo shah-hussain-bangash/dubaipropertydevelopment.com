@@ -21,11 +21,17 @@
 
 ![Verified mobile homepage lab results, Phase 95](evidence/phase-100-mobile-performance-dashboard.svg)
 
-**Latest status:** Phase 100 completed portfolio consolidation; Phase 101 published targeted homepage metadata; Phases 102–103 improved market-analysis and investment-trends guides; Phase 104 implemented four exact legacy taxonomy redirects. The traffic-growth campaign continues. Mobile LCP remains poor (10.6s in the final lab run), field Core Web Vitals are unavailable, attribution and lead-event QA remain unresolved, and organic clicks have not been demonstrated to increase. Historical search metrics in this README are dated observations. No new private search/analytics figures are disclosed.
+**Latest status:** Phase 100 completed portfolio consolidation; Phase 101 published targeted homepage metadata; Phases 102–103 improved market-analysis and investment-trends guides; Phase 104 implemented four exact legacy taxonomy redirects; Phase 105 qualified two additional editorial opportunities and verified two unsent drafts. The traffic-growth campaign continues. Mobile LCP remains poor (10.6s in the final lab run), field Core Web Vitals are unavailable, attribution and lead-event QA remain unresolved, and organic clicks have not been demonstrated to increase. Historical search metrics in this README are dated observations. No new private search/analytics figures are disclosed.
 
 [Executive case study and 30/60/90-day operating plan](CASE-STUDY.md) · [Phase 95 before/after public verification](evidence/phase-verification-reports/phase-95-advanced-performance-experiment-2026-12-21.md) · [Phase 99 measurement methodology](evidence/phase-verification-reports/organic-traffic-growth-phase-99-2026-12-21.md)
 
-### Latest implementation — Phase 104 (21 December 2026): Property-feature archive route recovery
+### Latest verification — Phase 105 (21 December 2026): Independent editorial opportunities
+
+- Qualified Business Today Middle East and Property News (propertybnews.com) against public editorial channels, relevant published coverage, distinct ownership and existing outreach history. Prepared two individually tailored drafts, verified as unsent, with commercial affiliation and original illustrative methodology disclosed.
+- Held previously contacted publishers to avoid duplication; no new messages, editorial acceptance, acquired links, authority-score gains or traffic gains claimed.
+- [Phase 105 opportunity qualification and verification gates](evidence/phase-verification-reports/organic-traffic-growth-phase-105-2026-12-21.md). Sending requires separate approval and fresh resource review.
+
+### Previous implementation — Phase 104 (21 December 2026): Property-feature archive route recovery
 
 - Confirmed the WordPress-generated feature archives use the new /feature/ base for Natural Light, Patio, Solar Panels and Furnished Floors. Scoped four active exact 301 rules from their former /property_feature/ paths, preserving the equivalent term and existing noindex directive.
 - Verified the rules and subsequent hits in Rank Math and separately checked the corresponding archive titles in Google-tested HTML. Direct browser navigation timed out, so raw HTTP chain verification remains pending. No blanket redirects; download and testing paths retained without an equivalent replacement.
