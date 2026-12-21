@@ -16,20 +16,20 @@
 | Improve search discoverability and relevance | Scoped metadata, intent differentiation, crawl and indexation diagnostics, contextual linking |
 | Strengthen useful investment content | Answer-first guidance, official references, removal of keyword-only blocks, original buyer scenarios |
 | Improve mobile experience | Homepage Lighthouse performance **35 → 63**, CLS **0.778 → 0.000**, TBT **220ms → 50ms** in dated lab snapshots |
-| Establish independent authority | Two approved editorial pitches sent; earned links not yet verified |
+| Establish independent authority | Four approved editorial pitches sent across Phases 94 and 105; earned links not yet verified |
 | Measure commercial impact responsibly | Matched 28-day search comparison and controlled form QA; actual organic uplift and qualified conversions not proven |
 
 ![Verified mobile homepage lab results, Phase 95](evidence/phase-100-mobile-performance-dashboard.svg)
 
-**Latest status:** Phase 100 completed portfolio consolidation; Phase 101 published targeted homepage metadata; Phases 102–103 improved market-analysis and investment-trends guides; Phase 104 implemented four exact legacy taxonomy redirects; Phase 105 qualified two additional editorial opportunities and verified two unsent drafts. The traffic-growth campaign continues. Mobile LCP remains poor (10.6s in the final lab run), field Core Web Vitals are unavailable, attribution and lead-event QA remain unresolved, and organic clicks have not been demonstrated to increase. Historical search metrics in this README are dated observations. No new private search/analytics figures are disclosed.
+**Latest status:** Phase 100 completed portfolio consolidation; Phase 101 published targeted homepage metadata; Phases 102–103 improved market-analysis and investment-trends guides; Phase 104 implemented four exact legacy taxonomy redirects; Phase 105 qualified two additional editorial opportunities, freshly verified both live resources and verified sending the two approved drafts. The traffic-growth campaign continues. Mobile LCP remains poor (10.6s in the final lab run), field Core Web Vitals are unavailable, attribution and lead-event QA remain unresolved, and organic clicks have not been demonstrated to increase. Historical search metrics in this README are dated observations. No new private search/analytics figures are disclosed.
 
 [Executive case study and 30/60/90-day operating plan](CASE-STUDY.md) · [Phase 95 before/after public verification](evidence/phase-verification-reports/phase-95-advanced-performance-experiment-2026-12-21.md) · [Phase 99 measurement methodology](evidence/phase-verification-reports/organic-traffic-growth-phase-99-2026-12-21.md)
 
 ### Latest verification — Phase 105 (21 December 2026): Independent editorial opportunities
 
-- Qualified Business Today Middle East and Property News (propertybnews.com) against public editorial channels, relevant published coverage, distinct ownership and existing outreach history. Prepared two individually tailored drafts, verified as unsent, with commercial affiliation and original illustrative methodology disclosed.
-- Held previously contacted publishers to avoid duplication; no new messages, editorial acceptance, acquired links, authority-score gains or traffic gains claimed.
-- [Phase 105 opportunity qualification and verification gates](evidence/phase-verification-reports/organic-traffic-growth-phase-105-2026-12-21.md). Sending requires separate approval and fresh resource review.
+- Qualified Business Today Middle East and Property News (propertybnews.com) against public editorial channels, relevant published coverage, distinct ownership and existing outreach history. Prepared two individually tailored drafts with commercial affiliation and original illustrative methodology disclosed. Subsequently freshly verified both public guide pages and sent the two user-approved drafts; Gmail SENT labels and matching Sent-mail records verified.
+- Held previously contacted publishers to avoid duplication; no other messages sent. Editorial acceptance, acquired links, authority-score gains and traffic gains remain unverified.
+- [Phase 105 opportunity qualification and verification gates](evidence/phase-verification-reports/organic-traffic-growth-phase-105-2026-12-21.md). [Approved sending and live-resource verification](evidence/phase-verification-reports/phase-105-outreach-sending-verification-2026-12-21.md).
 
 ### Previous implementation — Phase 104 (21 December 2026): Property-feature archive route recovery
 
