@@ -7,7 +7,16 @@
 
 **Last verified:** 21 December 2026 (Dubai). This is a live production SEO case study. Evidence is separated into measured observations, published changes, Google verification and outcomes still pending.
 
-### Latest verification — Phase 70 (21 December 2026): Query triage and off-plan indexing follow-up
+### Latest verification — Phase 71 (21 December 2026): Top 20 guide and backlink authority audit
+
+- Verified all 20 developer profiles on the public page and confirmed individual Google indexation. Reviewed page-specific search opportunity.
+- Attempted a limited editorial clarification in Elementor, but public template delivery did not reflect it and a fresh query returned a 520 error. Restored the original editor HTML and confirmed saved state; no public content change claimed.
+- Reviewed linking-site distribution and identified independent editorial outreach candidates. No outreach sent or link acquired. No new private metrics disclosed.
+- [Phase 71 verification and follow-up evidence](evidence/phase-verification-reports/organic-traffic-growth-phase-71-2026-12-21.md)
+
+Template/cache investigation, GA4 enquiry verification, further exclusion checks and mobile/CWV testing remain open; no traffic lift claimed.
+
+### Phase 70 (21 December 2026): Query triage and off-plan indexing follow-up
 
 - Reviewed near-page-one keywords and mapped the company and development query clusters to the recently improved agency guide and homepage. Avoided redundant edits before recrawl and outcome measurement.
 - Individually inspected the excluded off-plan property purchase guide: Google reported crawled — currently not indexed. Fresh live eligibility passed, Google-tested HTML contained its title and H1, and the indexing request was accepted.
