@@ -7,7 +7,14 @@
 
 **Last verified:** 21 December 2026 (Dubai). This is a live production SEO case study. Evidence is separated into measured observations, published changes, Google verification and outcomes still pending.
 
-### Latest verification — Phase 75 (21 December 2026): Traffic quality and redirect follow-up
+### Latest implementation — Phase 76 (21 December 2026): Redirect retest and keyword alignment
+
+- Tested all 14 historic redirect-error examples. Ten reached canonical destinations in the browser; four timed out. Google smartphone live inspection passed for the off-plan projects example despite its browser timeout. No blanket validation or redirect edits claimed.
+- Corrected the investment-reasons article's conflicting developer-directory metadata in Rank Math. Live title, description, H1, canonical and index/follow verified; slug and content untouched.
+- Canonical URL was historically crawled but not indexed. Indexing request hit the daily quota; retry later. No outcome lift claimed.
+- [Exact metadata and rollback](implementation/phase-76-investment-reasons-metadata-2026-12-21.md) · [Phase 76 verification](evidence/phase-verification-reports/organic-traffic-growth-phase-76-2026-12-21.md)
+
+### Phase 75 (21 December 2026): Traffic quality and redirect follow-up
 
 - Reviewed Search Console click and impression trends; the recent Analytics spike was not corroborated by Google web-search clicks. No organic-growth claim made; source attribution and known test activity require investigation.
 - Compared overlapping investment guides and documented priority landing pages; existing contextual link retained.
