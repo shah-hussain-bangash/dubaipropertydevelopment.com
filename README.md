@@ -7,7 +7,16 @@
 
 **Last verified:** 21 December 2026 (Dubai). This is a live production SEO case study. Evidence is separated into measured observations, published changes, Google verification and outcomes still pending.
 
-### Latest implementation — Phase 67 (21 December 2026): Missing agency guide restored
+### Latest implementation — Phase 68 (21 December 2026): Investment guide content recovery
+
+- Selected an existing investment guide after reviewing search performance; diagnosed repetitive sections, duplicate case-study headings and unsupported historical return examples.
+- Published four revised text sections and two H2 headings in each responsive Elementor variant. Added a practical checklist, contextual links, clearly hypothetical gross/net yield calculations and guidance for validating real investment case studies.
+- Verified the normal production URL and fresh response, preserved canonical and index/follow settings, and confirmed the new text in Google's live-tested HTML. Live indexability passed, with one valid breadcrumb; recrawl request accepted.
+- [Published sections](implementation/phase-68-investment-guide-sections-2026-12-21.html) · [Phase 68 production verification](evidence/phase-verification-reports/organic-traffic-growth-phase-68-2026-12-21.md)
+
+Other article sections, independent anonymous and full mobile visual QA, indexing exclusions and organic enquiry measurement remain follow-up work. No post-change traffic gain or newly observed private analytics figures are claimed.
+
+### Phase 67 (21 December 2026): Missing agency guide restored
 
 - Diagnosed an actual content-intent mismatch: the published Top 10 agency guide promised ten firms but displayed none. Its Elementor content area was empty.
 - Restored ten named agencies from the existing public directory, displayed alphabetically as a transparent shortlist, with ten outbound website links, five practical agency-selection criteria and three contextual internal links.
