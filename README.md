@@ -7,7 +7,14 @@
 
 **Last verified:** 21 December 2026 (Dubai). This is a live production SEO case study. Evidence is separated into measured observations, published changes, Google verification and outcomes still pending.
 
-### Latest implementation — Phase 92 (21 December 2026): Keyword cleanup and Google live verification
+### Latest implementation — Phase 93 (21 December 2026): Query-led agency shortlist optimization
+
+- Filtered a complete 28-day Search Console report by landing page and query; prioritized an agency comparison page with strong search visibility but weak click capture.
+- Published answer-first international buyer guidance in one page-specific Elementor HTML widget, added an official DLD broker reference and contextual investment-guide link, retained ten company links and SEO metadata.
+- Verified the public page, single H1, four shortlist H2s, self-canonical, index directives, existing Google index status and passing Google live test; one valid breadcrumb. Recrawl request remains deferred until quota reset. Growth remains unmeasured.
+- [Published HTML](implementation/phase-93-agency-shortlist-international-buyer-2026-12-21.html) · [Rollback HTML](implementation/phase-93-agency-shortlist-rollback-2026-12-21.html) · [Phase 93 verification](evidence/phase-verification-reports/organic-traffic-growth-phase-93-2026-12-21.md).
+
+### Previous implementation — Phase 92 (21 December 2026): Keyword cleanup and Google live verification
 
 - Removed 25 legacy desktop keyword-only widgets containing 120 standalone phrases; verified zero matching widgets or keyword-index block in live public DOM while retaining 23 article topic headings in each responsive variant, the yield example, concluding answer and related reading.
 - Google URL Inspection confirmed existing indexing, self-canonical selection, successful prior crawl, HTTPS and valid breadcrumbs. Live test passed on 21 December; a recrawl request was attempted but blocked by daily quota. Sitemap discovery reported a temporary processing error.
