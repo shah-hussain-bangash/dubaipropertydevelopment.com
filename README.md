@@ -7,7 +7,17 @@
 
 **Last verified:** 21 December 2026 (Dubai). This is a live production SEO case study. Evidence is separated into measured observations, published changes, Google verification and outcomes still pending.
 
-### Latest implementation — Phase 72 (21 December 2026): Top 20 live rendering recovery
+### Latest implementation — Phase 73 (21 December 2026): Top 50 investor guide quality recovery
+
+- Protected existing title and exact-query intent. Replaced two remaining repetitive article sections with project-specific location comparison and developer verification guidance in both desktop and mobile Elementor variants.
+- Added contextual yield/risk link and official DLD project verification link. Normal public DOM verified all four widgets, 50 profiles, preserved title/H1/canonical/index directives and removal of sampled old phrases.
+- Google live eligibility passed with valid breadcrumb and recrawl accepted. Tested HTML was unavailable, so exact text confirmation rests on public DOM.
+- Reviewed active Analytics property; successful enquiry tracking still needs end-to-end validation. No settings changed or test lead sent.
+- [Published HTML](implementation/phase-73-top50-investor-sections-2026-12-21.html) · [Phase 73 verification](evidence/phase-verification-reports/organic-traffic-growth-phase-73-2026-12-21.md)
+
+No new private metrics or traffic gains claimed. Other article sections, anonymous/mobile visual QA, genuinely independent links and remaining index exclusions remain open.
+
+### Phase 72 (21 December 2026): Top 20 live rendering recovery
 
 - Diagnosed the editor/public introduction mismatch by matching widget identity; a current-page cache purge did not reconcile the content.
 - Activated a reversible page-specific rendering rule to publish a clearer editorial disclosure. The normal public guide displayed revised text, retained all 20 profiles, title, H1, canonical and index/follow directives. Search reduced to one result and reset restored 20; sampled Top 50 page unaffected.
