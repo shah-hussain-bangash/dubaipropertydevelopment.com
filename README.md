@@ -7,7 +7,15 @@
 
 **Last verified:** 21 December 2026 (Dubai). This is a live production SEO case study. Evidence is separated into measured observations, published changes, Google verification and outcomes still pending.
 
-### Latest implementation — Phase 69 (21 December 2026): Homepage contextual investment link
+### Latest verification — Phase 70 (21 December 2026): Query triage and off-plan indexing follow-up
+
+- Reviewed near-page-one keywords and mapped the company and development query clusters to the recently improved agency guide and homepage. Avoided redundant edits before recrawl and outcome measurement.
+- Individually inspected the excluded off-plan property purchase guide: Google reported crawled — currently not indexed. Fresh live eligibility passed, Google-tested HTML contained its title and H1, and the indexing request was accepted.
+- [Phase 70 verification evidence](evidence/phase-verification-reports/organic-traffic-growth-phase-70-2026-12-21.md)
+
+No new WordPress modification or outcome lift is claimed. Direct agency-page navigation timed out; independent backlink acquisition, additional indexing checks, mobile visual QA and GA4 organic enquiry verification remain outstanding.
+
+### Phase 69 (21 December 2026): Homepage contextual investment link
 
 - Reviewed the existing high ROI investment guide and its search opportunity; focused on ranking and discovery rather than repeating substantive content.
 - Published a descriptive internal link in the homepage investment card using Elementor. The normal homepage and mobile preview confirmed the link; original H1, SEO title and self-canonical preserved.
