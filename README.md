@@ -7,7 +7,16 @@
 
 **Last verified:** 21 December 2026 (Dubai). This is a live production SEO case study. Evidence is separated into measured observations, published changes, Google verification and outcomes still pending.
 
-### Latest implementation — Phase 78 (21 December 2026): Developer directory research and navigation
+### Latest implementation — Phase 79 (21 December 2026): Investment accuracy and editorial opportunities
+
+- Published reversible page-301 rendering corrections: four headings and four paragraphs in each responsive variant; removed targeted absolute tax and return claims and stale tourism figures. Corrected the initial tax-text mismatch and confirmed all eight revised paragraphs live.
+- Added contextual investment and developer-directory links plus official DLD project status reference. Preserved title, H1, canonical, index/follow, 14 article navigation links and sampled CTAs.
+- Researched two further editorial submission channels and prepared tailored drafts. No pitching, paid placement or backlink acquisition claimed.
+- [Deployed PHP](implementation/phase-79-investment-accuracy-2026-12-21.php) · [Phase 79 verification](evidence/phase-verification-reports/organic-traffic-growth-phase-79-2026-12-21.md) · [Editorial outreach drafts](outreach/phase-79-editorial-outreach-drafts-2026-12-21.md)
+
+Underlying template delivery, anonymous/mobile visual QA, Google recrawl and traffic outcome measurement remain pending; no private new analytics figures published.
+
+### Phase 78 (21 December 2026): Developer directory research and navigation
 
 - Reviewed directory-specific search-query data; preserved previously optimized metadata, A–Z name index, and existing search controls.
 - Elementor custom editor failed to load; initial widget-only filter did not reach live output. Corrected the reversible page-scoped exact-match rule using established directory render hooks.
