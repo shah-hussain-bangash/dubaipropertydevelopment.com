@@ -1,0 +1,35 @@
+{
+  "phase": 133,
+  "date": "2026-12-22",
+  "timezone": "Asia/Dubai",
+  "status": "metadata_published_and_verified; Google live eligibility passed; priority indexing request accepted; index inclusion pending",
+  "url": "https://dubaipropertydevelopment.com/investment-partnerships-dubai-south/",
+  "method": "WordPress page-level Rank Math snippet editor; save; reload public page and read DOM metadata",
+  "before": {
+    "title": "Dubai South Investment Partnerships | Project Evaluation",
+    "description": "Evaluate Dubai South development partnerships: project location, partner contributions, funding milestones, risk allocation and exit terms."
+  },
+  "after": {
+    "title": "Dubai South Investment Partnerships | Feasibility & Risk",
+    "description": "Compare residential and commercial Dubai South development partnerships: feasibility, partner contributions, funding milestones, risks and exit terms."
+  },
+  "preserved": {
+    "canonical": "https://dubaipropertydevelopment.com/investment-partnerships-dubai-south/",
+    "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+    "h1": "Investment Partnerships Dubai South: Opportunities & Benefits",
+    "existingIntroAndResidentialCommercialSection": true
+  },
+  "google": {
+    "indexStatusBefore": "Crawled - currently not indexed",
+    "lastCrawl": "2026-10-23",
+    "liveTest": "URL is available to Google; Page can be indexed",
+    "request": "Indexing requested; added to priority crawl queue",
+    "exactNewMetadataInGoogleTestedHtml": "not independently inspected"
+  },
+  "rollback": "Restore exact before values in the page-level Rank Math snippet editor, save, reload the public URL, verify title, description, canonical, robots, H1 and content. Do not change Elementor or global settings.",
+  "limitations": [
+    "Elementor feasibility-page preview did not load; no edit was made there.",
+    "Partnership page text-editor textarea was hidden and visual/code controls did not expose an operable editor; no body or internal-link change made.",
+    "No actual index inclusion, ranking, click or lead uplift verified."
+  ]
+}
