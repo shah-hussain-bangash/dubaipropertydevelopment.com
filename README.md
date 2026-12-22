@@ -5,7 +5,7 @@
 
 > **Business challenge:** A large Dubai real estate website has meaningful search visibility, but low click capture and substantial indexation exclusions. The goal is to grow qualified organic traffic and enquiries by diagnosing ranking, crawl/index coverage, page intent, content quality, authority and conversion measurement — not simply generating more articles or chasing an SEO score.
 
-**Last verified:** 21 December 2026 (Dubai). This is a live production SEO case study. Evidence is separated into measured observations, published changes, Google verification and outcomes still pending.
+**Last verified:** 22 December 2026 (Dubai). This is a live production SEO case study. Evidence is separated into measured observations, published changes, Google verification and outcomes still pending.
 
 ## Recruiter executive summary — Phase 100
 
@@ -21,11 +21,18 @@
 
 ![Verified mobile homepage lab results, Phase 95](evidence/phase-100-mobile-performance-dashboard.svg)
 
-**Latest status:** Phase 100 completed portfolio consolidation; Phase 101 published targeted homepage metadata; Phases 102–103 improved market-analysis and investment-trends guides; Phase 104 implemented four exact legacy taxonomy redirects; Phase 105 qualified two additional editorial opportunities, freshly verified both live resources and verified sending the two approved drafts; Phase 106 published and Google-verified a practical agency comparison section informed by the query-to-page analysis. Phase 107 published a scoped partnership-guide rewrite and verified the revised live content and Google indexability; actual index inclusion is pending. The traffic-growth campaign continues. Mobile LCP remains poor (10.6s in the final lab run), field Core Web Vitals are unavailable, attribution and lead-event QA remain unresolved, and organic clicks have not been demonstrated to increase. Historical search metrics in this README are dated observations. No new private search/analytics figures are disclosed.
+**Latest status:** Phase 100 completed portfolio consolidation; Phase 101 published targeted homepage metadata; Phases 102–103 improved market-analysis and investment-trends guides; Phase 104 implemented four exact legacy taxonomy redirects; Phase 105 qualified two additional editorial opportunities, freshly verified both live resources and verified sending the two approved drafts; Phase 106 published and Google-verified a practical agency comparison section informed by the query-to-page analysis. Phase 107 published a scoped partnership-guide rewrite and verified the revised live content and Google indexability; actual index inclusion is pending. Phase 108 added and verified a homepage-only font-origin preconnect and documented three comparable mobile lab runs; LCP remains unresolved. The traffic-growth campaign continues. Mobile LCP remains poor (10.6s in the final lab run), field Core Web Vitals are unavailable, attribution and lead-event QA remain unresolved, and organic clicks have not been demonstrated to increase. Historical search metrics in this README are dated observations. No new private search/analytics figures are disclosed.
 
 [Executive case study and 30/60/90-day operating plan](CASE-STUDY.md) · [Phase 95 before/after public verification](evidence/phase-verification-reports/phase-95-advanced-performance-experiment-2026-12-21.md) · [Phase 99 measurement methodology](evidence/phase-verification-reports/organic-traffic-growth-phase-99-2026-12-21.md)
 
-### Latest implementation — Phase 107 (21 December 2026): Commercially valuable excluded-page recovery
+### Latest implementation — Phase 108 (22 December 2026): Mobile performance repeatability
+
+- Fresh Lighthouse 13.9.0 mobile baseline confirmed hero LCP at 10.6s, CLS 0 and score 61; the 753.1 KiB hero asset remains the largest compression opportunity.
+- Published a narrowly scoped homepage Google Fonts stylesheet-origin preconnect. Verified emitted head hint before stylesheet links, unchanged hero/preload and SEO directives, three forms, seven overlays, menu and calculator; tested article remained unaffected.
+- Two post-change runs scored 61 and 63, LCP 10.8 and 10.6s, Speed Index 8.3 and 7.9s versus 8.9s baseline, CLS 0 in all three. No demonstrated sustained LCP or field CWV improvement. Single-image derivative preparation experiment deactivated because output could not be verified; original hero preserved.
+- [Performance report and all three independent PSI links](evidence/phase-verification-reports/organic-traffic-growth-phase-108-2026-12-22.md) · [Active snippet and rollback](implementation/phase-108-homepage-font-preconnect-2026-12-22.php) · [Inactive image experiment](implementation/phase-108-hero-preparation-experiment-INACTIVE-2026-12-22.php).
+
+### Previous implementation — Phase 107 (21 December 2026): Commercially valuable excluded-page recovery
 
 - Inspected the property development partnership guide: Google had crawled the URL successfully, but it was not indexed. The canonical and indexability directives were already correct.
 - Published revised partnership definition, contributions and governance, project economics and risks, and residency/project verification guidance, pairing eight desktop/mobile text widgets and four headings. Added a contextual B2B link and official DLD project status reference.
