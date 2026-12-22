@@ -1,0 +1,36 @@
+{
+  "phase": 124,
+  "date": "2026-12-22",
+  "status": "published_live_verified_google_live_test_temporarily_failed",
+  "url": "https://dubaipropertydevelopment.com/top-50-property-developers-in-dubai/",
+  "editor": "WordPress Rank Math snippet editor",
+  "before": {
+    "title": "Top 50 Property Developers in Dubai | Investor Directory",
+    "description": "Browse 50 Dubai property developer profiles by name. Compare projects and communities, find official websites and request available brochures."
+  },
+  "after": {
+    "title": "Top 50 Real Estate Developers in Dubai | Projects & Profiles",
+    "renderedTitle": "Top 50 Real Estate Developers In Dubai | Projects & Profiles",
+    "description": "Compare 50 Dubai real estate developers by project and community. Find official websites, available brochures and practical shortlist criteria."
+  },
+  "preserved": {
+    "canonical": "https://dubaipropertydevelopment.com/top-50-property-developers-in-dubai/",
+    "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+    "profileArticles": 50,
+    "comparisonHeading": "How to compare apartments, villas and mixed-use developments",
+    "directoryLink": "/complete-list-of-developers-in-dubai/"
+  },
+  "google": {
+    "indexed": true,
+    "liveTest": "Something went wrong; try again in a few hours",
+    "newRecrawlRequest": false,
+    "reason": "Phase 110 accepted request earlier today; avoid repeated submissions amid temporary error"
+  },
+  "rollback": "Open existing Top 50 page in WordPress, Rank Math > Edit Snippet, restore the two before fields, save and verify public HTML. Do not change permalink or content.",
+  "notVerified": [
+    "Google-tested revised metadata",
+    "search snippet display",
+    "post-change clicks or ranking",
+    "lead uplift"
+  ]
+}
