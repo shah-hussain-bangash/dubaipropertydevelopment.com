@@ -1,0 +1,40 @@
+{
+  "phase": 115,
+  "date": "2026-12-22",
+  "source": "https://dubaipropertydevelopment.com/how-to-invest-in-dubai-real-estate/",
+  "scope": "Two distinct contextual links in two sections, each in desktop and mobile variants; preserve other content and SEO settings",
+  "mapping": [
+    {
+      "section": "Luxury and Off-Plan Investments",
+      "anchor": "A–Z Dubai property developer directory",
+      "href": "/complete-list-of-developers-in-dubai/",
+      "destination_title": "Dubai Real Estate Developers List | 2,000+ A–Z Entries",
+      "desktop_widget": "25dcac5",
+      "mobile_widget": "819556d",
+      "before": "Early purchase may offer staged payments, but discounts, appreciation and timely delivery are not assured.",
+      "append": " Use the <a href=\"/complete-list-of-developers-in-dubai/\">A–Z Dubai property developer directory</a> to identify companies for further research, then verify the specific project and developer through the official DLD records."
+    },
+    {
+      "section": "Final Thoughts and Actionable Steps",
+      "anchor": "Dubai property investment options",
+      "href": "/investment/",
+      "destination_title": "Dubai Property Investment Opportunities & Development - 2026",
+      "desktop_widget": "df76a62",
+      "mobile_widget": "d1c6a17",
+      "before": "to identify options for further due diligence, not guaranteed returns.",
+      "append": " If you are comparing direct property purchases with other development investment routes, review our <a href=\"/investment/\">Dubai property investment options</a> and request written terms before assessing suitability and risk."
+    }
+  ],
+  "verification": {
+    "wordpress": "Page updated; reload showed both exact amendments twice in saved fallback source",
+    "initial_live": "No new anchors: active Elementor widgets render page rather than WordPress code editor alone",
+    "elementor": "Edited four exact text widgets with Code mode, switched back to Visual mode to synchronize, verified all widget previews, published via Publish control",
+    "live_desktop": "Four exact anchors in published DOM, two visible (desktop), two in hidden responsive mobile variants; same-tab links with no rel=nofollow",
+    "mobile_preview": "Switch Device > Mobile Portrait: mobile widget IDs visible and desktop counterparts hidden, both hrefs exact",
+    "destination_checks": "Both final URLs loaded with expected title and self-canonical, index/follow",
+    "metadata": "Phase 114 rendered title and canonical unchanged; robots index/follow unchanged; meta description was checked before Elementor publication, not claimed reverified after Elementor save",
+    "mobile_limitation": "Independent browser viewport attempt did not apply to target tab (reported width 971); mobile verification is Elementor preview plus exact published mobile widget HTML, not a separate real-device test",
+    "google": "No new live test or indexing request in this phase; Phase 114 priority request accepted earlier the same day; monitor crawl and clicks."
+  },
+  "rollback": "Open target page in Elementor. In both widgets per mapping remove only the exact append text (preserve preceding sentence and following paragraph). Switch Code back to Visual, verify four previews, publish and retest. Remove identical append from both instances in WordPress code-editor fallback if still present; verify source and live page. Keep Phase 114 title, description, canonical and robots."
+}
