@@ -26,3 +26,6 @@ Both have a public editorial channel, clear thematic relevance, and declared edi
 
 ## Status
 2 qualified prospects; 2 saved drafts verified; 0 newly sent; 0 new acquired independent backlinks confirmed; 0 ranking/traffic or lead gains demonstrated. Actual index inclusion of previously recovered pages remains outside this phase.
+
+## Subsequent approved action — 22 December 2026
+Both drafts were subsequently sent after freshly verifying the live resources and receiving explicit approval. Sender-side SENT records were independently matched; acquisition and traffic gains remain unverified. See [sending verification](phase-113-outreach-sending-verification-2026-12-22.md). The earlier zero-sent statement reflects the preparation-stage status only.
