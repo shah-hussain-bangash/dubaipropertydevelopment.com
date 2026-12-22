@@ -13,7 +13,7 @@ The partnership page has existing practical introductory and due-diligence conte
 
 | Field | Before | After |
 |---|---|---|
-| Title | Dubai South Investment Partnerships | Project Evaluation | Dubai South Investment Partnerships | Feasibility & Risk |
+| Title | Dubai South Investment Partnerships \| Project Evaluation | Dubai South Investment Partnerships \| Feasibility & Risk |
 | Description | Evaluate Dubai South development partnerships: project location, partner contributions, funding milestones, risk allocation and exit terms. | Compare residential and commercial Dubai South development partnerships: feasibility, partner contributions, funding milestones, risks and exit terms. |
 
 Fresh public-page DOM verified both exact new fields, unchanged self canonical, index/follow robots, existing H1, prior intro and residential/commercial section. No URL, page-body, contextual-link, layout, global SEO or plugin change claimed. This is a scoped metadata improvement, not a complete content rewrite.
