@@ -1,0 +1,22 @@
+{
+  "phase": 139,
+  "verified_date": "2026-12-22",
+  "url": "https://dubaipropertydevelopment.com/top-20-developers/",
+  "wordpress_page_id": 1781,
+  "scope": "Rank Math title and description only; URL, profile content, links and global settings unchanged by this scoped edit.",
+  "before": {
+    "title": "Top 20 Dubai Property Developers | Projects & Brochures",
+    "description": "Compare 20 Dubai property developer profiles, signature projects and communities. Explore official websites, available brochures and developer enquiries."
+  },
+  "after": {
+    "title": "Top 20 Developers In Dubai | Property Projects & Brochures",
+    "description": "Compare 20 featured property developers in Dubai by project and community. Explore official websites, available brochures and enquiry options."
+  },
+  "editor_title": "Top 20 Developers in Dubai | Property Projects & Brochures",
+  "verification": {
+    "live": "Exact title and description independently confirmed after reloading production. All 20 profiles, H1, editorial disclaimer and shortlist guidance retained; self canonical and follow/index directives unchanged.",
+    "google": "Existing index inclusion confirmed; prior successful Googlebot smartphone crawl 21 December 2026. Google live test 22 December 2026 at 3:14 PM displayed URL available, page can be indexed, one valid breadcrumb, exact title and description and matching canonical in tested HTML.",
+    "recrawl": "Not requested; Phase 138 quota exhausted, page is indexed and was successfully crawled yesterday."
+  },
+  "rollback": "Open WordPress page 1781, Rank Math > Edit Snippet; restore before title and description without altering permalink or document body, save, reload and verify exact public HTML. No rollback performed."
+}
