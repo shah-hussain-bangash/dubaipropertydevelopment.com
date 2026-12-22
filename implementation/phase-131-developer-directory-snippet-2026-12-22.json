@@ -1,0 +1,33 @@
+{
+  "phase": 131,
+  "date": "2026-12-22",
+  "url": "https://dubaipropertydevelopment.com/complete-list-of-developers-in-dubai/",
+  "method": "WordPress Rank Math Edit Snippet only",
+  "before_editor": {
+    "title": "Dubai Real Estate Developers List | A–Z Directory",
+    "description": "Search 2,000+ Dubai real estate developer listings by name or A–Z. Check developer names against DLD project records and explore related developer guides."
+  },
+  "entered": {
+    "title": "List of Dubai Property Developers | 2,000+ A–Z Names",
+    "description": "Find 2,000+ Dubai property developer names by search or A–Z. Check legal company names and project details with Dubai Land Department."
+  },
+  "actual_public": {
+    "title": "Dubai Real Estate Developers List | 2,000+ A–Z Entries",
+    "title_changed": false,
+    "description": "Find 2,000+ Dubai property developer names by search or A–Z. Check legal company names and project details with Dubai Land Department.",
+    "canonical": "https://dubaipropertydevelopment.com/complete-list-of-developers-in-dubai/",
+    "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+    "h1": "Complete list of developers in Dubai",
+    "directory_entries_displayed": 2023
+  },
+  "google": {
+    "indexed": true,
+    "live_eligible": true,
+    "live_tested_html_exact_description": true,
+    "live_tested_title_unchanged": true,
+    "new_recrawl_request": false,
+    "reason": "Prior request indicated; existing index inclusion and successful live test."
+  },
+  "rollback": "Restore before_editor title and description through Rank Math only; verify fresh public title, description, canonical, robots and directory integrity. Do not edit global filters.",
+  "limitation": "Exact title override source unresolved; rendered title already aligned. No measured post-change ranking or traffic outcome."
+}
