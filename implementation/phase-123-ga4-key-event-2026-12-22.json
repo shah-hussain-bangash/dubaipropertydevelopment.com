@@ -1,0 +1,42 @@
+{
+  "phase": 123,
+  "date": "2026-12-22",
+  "scope": "Existing exact-domain GA4 property",
+  "streamUrl": "https://dubaipropertydevelopment.com",
+  "before": {
+    "keyEvents": [
+      "purchase"
+    ],
+    "streamStatus": "No data received in past 48 hours"
+  },
+  "change": {
+    "eventName": "generate_lead",
+    "creationMethod": "Create with code",
+    "markAsKeyEvent": true,
+    "defaultMonetaryValue": null,
+    "countingMethod": "Once per event"
+  },
+  "after": {
+    "keyEvents": [
+      "generate_lead",
+      "purchase"
+    ],
+    "generateLeadKeyEventPressed": true,
+    "streamStatus": "No stream data detected"
+  },
+  "verified": "Saved event list showed newly starred generate_lead; event delivery not verified",
+  "preserved": [
+    "existing web tag",
+    "Site Kit connection",
+    "existing homepage successful submission snippet",
+    "other analytics properties and streams"
+  ],
+  "blocker": "Site Kit configured by another WordPress administrator; current admin requires Google sign-in to inspect destinations",
+  "rollback": "Admin > Events > Key events > generate_lead > Unmark as key event. Do not disconnect tags or erase data.",
+  "noClaims": [
+    "actual event receipt",
+    "domain-only organic traffic",
+    "conversion-rate uplift",
+    "new leads"
+  ]
+}
