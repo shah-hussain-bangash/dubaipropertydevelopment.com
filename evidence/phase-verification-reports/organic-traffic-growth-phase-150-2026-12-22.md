@@ -1,0 +1,23 @@
+# Phase 150 — Matched-period organic search growth and ranking assessment
+**Verified:** 22 December 2026 (Dubai)
+
+## Measurement method
+Used authenticated Google Search Console for the exact website property, Web search only. Removed the existing landing-page filter and selected the built-in last 28 days versus previous 28 days comparison. Confirmed dates explicitly in the comparison dialog: 23 November–20 December 2026 versus 26 October–22 November 2026. Verified all four property metrics and compared queries and pages sorted by click difference and latest-period impressions. Calculated relative changes privately using (current - prior) / prior; CTR derived from exact clicks and impressions rather than rounded dashboard labels; ranking changes interpreted with lower numerical position better. The comparison chart's accessibility date label was malformed, so the date dialog, metric cards and table values were used instead.
+
+## Verified findings (sanitized)
+- Overall impressions increased substantially, but organic clicks and CTR declined. Average position deteriorated slightly. Increased visibility does not establish traffic growth.
+- The existing Top 50 comparison guide and complete developer directory were the largest page-level click losses and together account for over half of the net property click decline. The homepage and Top 20 guide also lost clicks. Page-level and query-level losses must not be added together.
+- The exact Top 50 real estate developer query lost clicks and CTR despite a broadly stable favorable average ranking. This merits snippet and search-intent evaluation, not another automatic rewrite.
+- Broad Dubai developer and property-investment phrases gained impressions without proportionate clicks; some average positions improved while others declined. The brand-like development query improved its average position and click capture.
+- The exact commercial query "top real estate companies in dubai" gained visibility and moved to a first-page-range average position but received no clicks in either period. Applied an explicit exact query filter and independently inspected the Pages tab: the overwhelming majority of current query impressions belong to the existing Top 10 real estate agencies guide, with only marginal exposure for the broader agency guide. This supports intent diagnosis on the existing URL, not publication of a competing page.
+- The investment guide and high-ROI page gained or maintained substantial visibility but continued to have weak click capture. Distinguish agency, developer and investment intents before optimizing.
+
+## Prioritized follow-up
+1. Inspect and optimize the existing [Top 10 real estate agencies guide](https://dubaipropertydevelopment.com/top-10-real-estate-agencies-in-dubai/) for the mapped company-comparison query; determine whether the term means brokers, developers or both. Preserve scope and use an appropriate contextual distinction; avoid fabricated rankings.
+2. Monitor recent improvements to [Top 50 comparison](https://dubaipropertydevelopment.com/top-50-property-developers-in-dubai/), [complete directory](https://dubaipropertydevelopment.com/complete-list-of-developers-in-dubai/), [Top 20 guide](https://dubaipropertydevelopment.com/top-20-developers/) and [homepage](https://dubaipropertydevelopment.com/). Investigate actual search snippets and page-query overlap if loss persists after recrawl.
+3. Evaluate [investment guide](https://dubaipropertydevelopment.com/how-to-invest-in-dubai-real-estate/) and [high-ROI guide](https://dubaipropertydevelopment.com/high-roi-property-investments/) for commercial query relevance, safe factual guidance and contextual links.
+4. Monitor the off-plan guide's actual index inclusion following verified Phase 148–149 changes and request recrawl after quota reset, where appropriate.
+5. Continue technical performance and independent earned-link verification; verify domain-specific GA4 and enquiry attribution separately. Search Console clicks are not sessions, leads or revenue.
+
+## Scope limits and privacy
+No production changes or new indexing requests made in this measurement phase. The selected periods end before the latest production edits and cannot attribute gains or losses to those edits. Search Console hides some queries and average position varies by impression mix; table row sums need not reconcile with property totals. The exact raw figures, calculated private percentages, screenshots and account identifiers were deliberately omitted from this public portfolio report. No causal growth, ranking guarantee, or conversion uplift claimed.
