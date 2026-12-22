@@ -1,0 +1,31 @@
+{
+  "phase": 114,
+  "date": "2026-12-22",
+  "url": "https://dubaipropertydevelopment.com/how-to-invest-in-dubai-real-estate/",
+  "scope": "WordPress Rank Math metadata only; implementation record, not executable deployment code",
+  "before": {
+    "title_input": "How to invest in Dubai real estate: Comprehensive Guide",
+    "description": "Discover How to invest in Dubai real estate with expert insights, step-by-step guidance, high ROI strategies and investment opportunities.",
+    "rendered_title": "How To Invest In Dubai Real Estate: Comprehensive Guide"
+  },
+  "after": {
+    "title_input": "How to Invest in Dubai Real Estate: Costs, Yield & Risks",
+    "description": "Learn how to invest in Dubai real estate: compare ready and off-plan homes, check DLD records, estimate net yield, and assess costs and risks.",
+    "rendered_title": "How To Invest In Dubai Real Estate: Costs, Yield & Risks",
+    "canonical": "https://dubaipropertydevelopment.com/how-to-invest-in-dubai-real-estate/",
+    "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+    "h1": "How To Invest In Dubai Real Estate: Comprehensive Guide For Investors"
+  },
+  "verification": {
+    "wordpress": "Page updated",
+    "live_page": "Title, description, canonical, robots and unchanged H1 checked",
+    "google_index": "URL is on Google",
+    "google_live_test": "URL is available to Google; Page can be indexed",
+    "google_tested_html": "Exact updated title (HTML-escaped ampersand), description, canonical and robots observed; Open Graph title and description also match",
+    "breadcrumb": "1 valid item detected",
+    "recrawl": "Indexing requested; URL added to a priority crawl queue",
+    "retest_time_displayed": "Dec 22, 2026, 10:37 AM"
+  },
+  "rollback": "Edit the same WordPress page, open Rank Math snippet editor, restore both before values, update, and verify live metadata. No URL, canonical or body changes to reverse.",
+  "outcomes": "Post-change clicks, CTR, rankings, conversions and refreshed Google snippets not yet measured."
+}
