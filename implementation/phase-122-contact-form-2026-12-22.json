@@ -1,0 +1,43 @@
+{
+  "phase": 122,
+  "date": "2026-12-22",
+  "status": "published_and_live_DOM_verified",
+  "url": "https://dubaipropertydevelopment.com/top-property-development/",
+  "editor": "Elementor",
+  "form": "DPD Contact",
+  "widget": "d52d350e",
+  "change": {
+    "field": "requirements textarea",
+    "before": {
+      "label": "Your requirements",
+      "placeholder": "Your requirements, preferred location or project brief",
+      "rows": 2,
+      "required": false
+    },
+    "after": {
+      "label": "Your requirements (optional)",
+      "placeholder": "Budget range, preferred area, purchase timeline or partnership brief",
+      "rows": 3,
+      "required": false
+    }
+  },
+  "preserved": [
+    "required name, email and phone fields",
+    "six enquiry interest options",
+    "form identity",
+    "honeypot",
+    "submission settings (not edited)"
+  ],
+  "verification": [
+    "desktop editor preview",
+    "mobile portrait editor preview",
+    "fresh live DOM: exact label and placeholder; optional textarea with rows=3; required name/email/telephone; submit button present"
+  ],
+  "not_verified": [
+    "successful submission",
+    "delivery",
+    "lead-event receipt",
+    "organic conversion uplift"
+  ],
+  "rollback": "Open Contact in Elementor, select existing DPD Contact form > Form Fields > Your requirements (optional); restore label, placeholder and rows from before, keep Required off, publish, verify live DOM. Do not alter Actions After Submit."
+}
