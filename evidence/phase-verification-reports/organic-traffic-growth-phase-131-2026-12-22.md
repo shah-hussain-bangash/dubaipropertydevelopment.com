@@ -12,7 +12,7 @@ The existing directory publicly displayed its searchable 2,023 entries, paginati
 
 | Field | Before | Entered in Rank Math | Verified public result |
 |---|---|---|---|
-| Title | Dubai Real Estate Developers List | A–Z Directory (editor) | List of Dubai Property Developers | 2,000+ A–Z Names | Dubai Real Estate Developers List | 2,000+ A–Z Entries (unchanged) |
+| Title | Dubai Real Estate Developers List \| A–Z Directory (editor) | List of Dubai Property Developers \| 2,000+ A–Z Names | Dubai Real Estate Developers List \| 2,000+ A–Z Entries (unchanged) |
 | Meta description | Search 2,000+ Dubai real estate developer listings by name or A–Z. Check developer names against DLD project records and explore related developer guides. | Find 2,000+ Dubai property developer names by search or A–Z. Check legal company names and project details with Dubai Land Department. | Exact new description verified |
 
 The new description describes lookup rather than a ranked list and uses the existing public directory count without claiming every listing is current or approved. Rank Math preview estimated 134/160 characters and 881/920 px for the new description. The template or other rendering layer appears to override the title; the precise source has not been established. No global code, database, Elementor page-body, directory data, URLs or template edits made. Do not change a shared title filter until its source and scope are verified. The current rendered title is already aligned with list intent.
