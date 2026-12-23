@@ -25,7 +25,14 @@
 
 [Executive case study and 30/60/90-day operating plan](CASE-STUDY.md) · [Phase 95 before/after public verification](evidence/phase-verification-reports/phase-95-advanced-performance-experiment-2026-12-21.md) · [Phase 99 measurement methodology](evidence/phase-verification-reports/organic-traffic-growth-phase-99-2026-12-21.md)
 
-### Latest verification — Phase 174 (23 December 2026): Server response and cache migration readiness (audit only)
+### Latest verification — Phase 175 (23 December 2026): Organic search, AI features and acquisition comparison (measurement only)
+
+- Verified matched rolling Search Console comparisons: Web visibility increased, while clicks, CTR and ranking deteriorated; developer directory and Top 50 comparison are recovery priorities. Exact query-to-page mapping establishes intent overlap, not proven harmful cannibalization.
+- Separate Google AI-feature discovery and click capture improved; matched GA4 source/medium reporting showed external AI assistant referrals but anomalous Google organic and Direct activity. No qualified lead or conversion attribution established.
+- Preserved recently published improvements to avoid repeated changes before measurement; no new production implementation or recrawl in this phase.
+- [Phase 175 sanitized measurement and prioritization evidence](evidence/phase-verification-reports/organic-traffic-growth-phase-175-2026-12-23.md).
+
+### Phase 174 (23 December 2026): Server response and cache migration readiness (audit only)
 
 - Site Health confirmed slow median response (797 ms) despite detected page cache, and NitroPack still reported zero optimized pages. Latest mobile audit estimated 1,290 ms document latency opportunity; opcode and persistent object cache concerns remain.
 - Backup inventory showed no new complete restore-point entry or configured backup schedule. Available hosting disk space and restore readiness not established; conditional backup-first migration to WP Super Cache Simple mode remains gated. No cache, hosting or plugin changes.
