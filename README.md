@@ -25,7 +25,14 @@
 
 [Executive case study and 30/60/90-day operating plan](CASE-STUDY.md) · [Phase 95 before/after public verification](evidence/phase-verification-reports/phase-95-advanced-performance-experiment-2026-12-21.md) · [Phase 99 measurement methodology](evidence/phase-verification-reports/organic-traffic-growth-phase-99-2026-12-21.md)
 
-### Latest verification — Phase 169 (23 December 2026): Mobile performance and cache availability
+### Latest verification — Phase 170 (23 December 2026): Sustainable caching and responsive hero delivery
+
+- Qualified free WP Super Cache Simple mode against the observed hosting environment. Reviewed backup history and obtained conditional migration authorization, but did not start a resource-intensive full backup or change caching without verified storage and fresh recoverability.
+- Verified an existing 1536×768 AVIF derivative; published matching responsive image and preload candidates in the existing homepage Elementor widget and preload snippet. Confirmed exact live markup and desktop original-image selection; preserved hero and enquiry controls.
+- The latest mobile lab score was 57 versus 46 in Phase 169; TBT improved in the individual run, but LCP worsened and the full-size original asset was still reported. No verified byte savings, sustained performance or real-user CWV uplift claimed.
+- [Phase 170 sanitized backup, cache and implementation evidence](evidence/phase-verification-reports/organic-traffic-growth-phase-170-2026-12-23.md).
+
+### Phase 169 (23 December 2026): Mobile performance and cache availability
 
 - Verified two comparable mobile Lighthouse baseline runs, slow Site Health response and insufficient real-user CWV data. NitroPack dashboard showed no optimized pages after resource allowances were exhausted; official documentation confirmed the interruption mechanism.
 - Identified a specific decorative homepage lighting layer as the layout-shift culprit, published reversible CSS scoped to mobile homepage only, and confirmed exact live rule, preserved main hero content and desktop display.
