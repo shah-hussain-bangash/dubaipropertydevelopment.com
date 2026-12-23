@@ -25,7 +25,14 @@
 
 [Executive case study and 30/60/90-day operating plan](CASE-STUDY.md) · [Phase 95 before/after public verification](evidence/phase-verification-reports/phase-95-advanced-performance-experiment-2026-12-21.md) · [Phase 99 measurement methodology](evidence/phase-verification-reports/organic-traffic-growth-phase-99-2026-12-21.md)
 
-### Latest verification — Phase 162 (23 December 2026): GA4 dispatch diagnostics and investment-guide GEO/AEO quality
+### Latest verification — Phase 163 (23 December 2026): Dedicated GA4 receipt and attribution conflict
+
+- Verified native Google tag detection on the homepage and developer directory; expanded commercial tag coverage monitoring. Following an owner-confirmed logged-out visit and monitoring, the dedicated property displayed page views, first visits and session starts, including commercial landing pages.
+- The exact Search Console property is already associated with another established, traffic-receiving Analytics property. Preserved the association; the approved new link was blocked. No unrelated changes, new form test or conversion claim.
+- Dedicated visitor receipt is verified; sustained delivery, the underlying transport cause, lead receipt and organic conversion attribution remain pending.
+- [Phase 163 sanitized analytics receipt and attribution evidence](evidence/phase-verification-reports/organic-traffic-growth-phase-163-2026-12-23.md).
+
+### Phase 162 (23 December 2026): GA4 dispatch diagnostics and investment-guide GEO/AEO quality
 
 - Google Tag Assistant confirmed the dedicated destination configuration and a controlled non-conversion diagnostic command, but no outgoing hit or Analytics DebugView receipt. Explicit destination routing for the successful homepage-enquiry listener was published and verified in served HTML; no additional synthetic enquiry was submitted and the temporary diagnostic hook was removed.
 - Recovered the pending investment-guide description, published answer-first rental-yield and risk guidance in the desktop and mobile content variants, linked official Dubai Land Department resources, and replaced unsupported partnership-return projections in the targeted sections.
