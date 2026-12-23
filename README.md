@@ -25,7 +25,13 @@
 
 [Executive case study and 30/60/90-day operating plan](CASE-STUDY.md) · [Phase 95 before/after public verification](evidence/phase-verification-reports/phase-95-advanced-performance-experiment-2026-12-21.md) · [Phase 99 measurement methodology](evidence/phase-verification-reports/organic-traffic-growth-phase-99-2026-12-21.md)
 
-### Latest verification — Phase 158 (23 December 2026): Generative AI zero-click landing-page recovery
+### Latest verification — Phase 159 (23 December 2026): Commercial developer keyword and intent recovery
+- Reviewed comparative Web search query and page data; exact commercial developer queries showed overlap across the homepage, complete directory, shortlists and journal. Distinguished overlap from proven causation.
+- Updated the active Elementor journal widget with editorial-intent wording and an answer-first research passage citing the official Dubai Land Department project-status service. Preserved canonical, title, articles and internal links; avoided repeated optimization of recently edited pages.
+- Verified both revised passages and the source link on the live page and in Google's tested HTML, indexability, valid breadcrumbs and accepted priority recrawl. Subsequent ranking, CTR, AI visibility and traffic outcomes remain pending.
+- [Phase 159 sanitized implementation and verification evidence](evidence/phase-verification-reports/organic-traffic-growth-phase-159-2026-12-23.md).
+
+### Phase 158 (23 December 2026): Generative AI zero-click landing-page recovery
 - Reviewed comparative Generative AI features page metrics and selected the existing indexed Dubai economic analysis page for a distinct content opportunity rather than repeating recent changes to other zero-click pages.
 - Published two answer-first economic sections in both responsive layouts; separated real and nominal GDP, sector contributions, government budget revenue and project-level property evidence. Added three independently checked official sources.
 - Verified all four responsive editor widgets and link attributes, exact revised answers and all three references in Google's fresh tested HTML, self-canonical, index directives, valid breadcrumbs and accepted priority recrawl. Direct public navigation timed out; post-update AI CTR and citation impact remain unmeasured.
