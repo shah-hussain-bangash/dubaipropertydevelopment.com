@@ -25,7 +25,13 @@
 
 [Executive case study and 30/60/90-day operating plan](CASE-STUDY.md) · [Phase 95 before/after public verification](evidence/phase-verification-reports/phase-95-advanced-performance-experiment-2026-12-21.md) · [Phase 99 measurement methodology](evidence/phase-verification-reports/organic-traffic-growth-phase-99-2026-12-21.md)
 
-### Latest verification — Phase 172 (23 December 2026): Deferred chatbot and initial mobile JavaScript optimization
+### Latest verification — Phase 173 (23 December 2026): Hero and logo compression qualification (audit only)
+
+- Confirmed latest audited hero and logo resource sizes of 549,446 and 24,924 bytes, respectively; combined estimated optimization opportunity 377,423 bytes. Verified both original PNG source links remain available in WordPress.
+- Browser asset export and candidate checks did not produce verified usable smaller image files; retained current production assets and branding. No new implementation or LCP uplift claimed. Independent compressed copies and fresh audit pending exact source-file access.
+- [Phase 173 sanitized image qualification and implementation gates](evidence/phase-verification-reports/organic-traffic-growth-phase-173-2026-12-23.md).
+
+### Phase 172 (23 December 2026): Deferred chatbot and initial mobile JavaScript optimization
 
 - Identified Landbot as the largest initial unused-JS opportunity (521 KiB estimated). Published a reversible homepage interaction-or-eight-second-fallback loader using the existing chatbot configuration, without disabling plugins or changing analytics/cache settings. Verified the chatbot returned on homepage and commercial guide, and homepage form, lead listener and Google tag remained present.
 - Fresh mobile Lighthouse score 65 versus 58; LCP 7.308 s versus 9.491 s; TBT 173 ms versus 267 ms; estimated unused JavaScript 266 KiB versus 787 KiB. Landbot absent from fresh unused-JS audit rows. CLS 0.020; real-user performance and lead delivery not newly verified.
