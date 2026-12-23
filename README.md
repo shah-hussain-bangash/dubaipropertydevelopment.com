@@ -25,7 +25,14 @@
 
 [Executive case study and 30/60/90-day operating plan](CASE-STUDY.md) · [Phase 95 before/after public verification](evidence/phase-verification-reports/phase-95-advanced-performance-experiment-2026-12-21.md) · [Phase 99 measurement methodology](evidence/phase-verification-reports/organic-traffic-growth-phase-99-2026-12-21.md)
 
-### Latest verification — Phase 167 (23 December 2026): Commercial developer ranking and CTR recovery
+### Latest verification — Phase 168 (23 December 2026): Origin reliability and Google crawl accessibility
+
+- Investigated intermittent Cloudflare HTTP 520 and verified subsequent page recovery. WordPress Site Health identified slow cached server response and maintenance/performance opportunities. Active cache configuration reviewed; no second active page-cache plugin identified.
+- Google Crawl Stats reported historical server connectivity problems but acceptable recent connectivity. Fresh post-incident Google live URL inspection passed, including indexability and breadcrumb validity.
+- Hosting access and origin logs unavailable. No speculative configuration changes, duplicate recrawl requests or claims of permanent resolution; root-cause investigation remains pending.
+- [Phase 168 sanitized reliability and crawl evidence](evidence/phase-verification-reports/organic-traffic-growth-phase-168-2026-12-23.md).
+
+### Phase 167 (23 December 2026): Commercial developer ranking and CTR recovery
 
 - Mapped Top 20, residential development and best-property-developer query clusters to existing landing pages. Top 50 dominated the Top 20 query cluster; overlap is not proof of harmful cannibalization. Preserved recently optimized homepage, directory and Top 50 pages.
 - Selected the existing best-dubai-property-developers investment guide based on verified weaker impression capture and zero clicks despite improved ranking. Published a differentiated answer-first developer-selection introduction in both responsive Elementor widgets, with two official DLD links, internal Top 20 comparison link, net-income criteria and explicit no-guarantee qualification.
