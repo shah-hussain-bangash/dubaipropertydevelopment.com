@@ -25,7 +25,14 @@
 
 [Executive case study and 30/60/90-day operating plan](CASE-STUDY.md) · [Phase 95 before/after public verification](evidence/phase-verification-reports/phase-95-advanced-performance-experiment-2026-12-21.md) · [Phase 99 measurement methodology](evidence/phase-verification-reports/organic-traffic-growth-phase-99-2026-12-21.md)
 
-### Latest verification — Phase 170 (23 December 2026): Sustainable caching and responsive hero delivery
+### Latest verification — Phase 171 (23 December 2026): Verified hero resource reduction and mobile LCP recovery
+
+- Replaced ambiguous responsive hero candidates with the verified 1536×768 AVIF in the existing Elementor hero and matching preload. Public DOM confirmed decoded source, matching preload, decorative clone references and preserved primary navigation and enquiry controls. Original asset retained.
+- Fresh mobile Lighthouse verified a hero resource reduction from 771,170 to 549,446 bytes (28.75%); mobile lab score 58, LCP 9.491 s versus 12.025 s in Phase 170, TBT 267 ms and CLS 0.000. LCP remains poor; no sustained field or organic uplift claimed.
+- No cache or hosting changes; unverified alternative WebP was not deployed. Remaining priorities: further image compression, render-blocking resources, unused JavaScript and origin latency.
+- [Phase 171 sanitized production and mobile performance evidence](evidence/phase-verification-reports/organic-traffic-growth-phase-171-2026-12-23.md).
+
+### Phase 170 (23 December 2026): Sustainable caching and responsive hero delivery
 
 - Qualified free WP Super Cache Simple mode against the observed hosting environment. Reviewed backup history and obtained conditional migration authorization, but did not start a resource-intensive full backup or change caching without verified storage and fresh recoverability.
 - Verified an existing 1536×768 AVIF derivative; published matching responsive image and preload candidates in the existing homepage Elementor widget and preload snippet. Confirmed exact live markup and desktop original-image selection; preserved hero and enquiry controls.
