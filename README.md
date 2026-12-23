@@ -25,7 +25,13 @@
 
 [Executive case study and 30/60/90-day operating plan](CASE-STUDY.md) · [Phase 95 before/after public verification](evidence/phase-verification-reports/phase-95-advanced-performance-experiment-2026-12-21.md) · [Phase 99 measurement methodology](evidence/phase-verification-reports/organic-traffic-growth-phase-99-2026-12-21.md)
 
-### Latest verification — Phase 171 (23 December 2026): Verified hero resource reduction and mobile LCP recovery
+### Latest verification — Phase 172 (23 December 2026): Deferred chatbot and initial mobile JavaScript optimization
+
+- Identified Landbot as the largest initial unused-JS opportunity (521 KiB estimated). Published a reversible homepage interaction-or-eight-second-fallback loader using the existing chatbot configuration, without disabling plugins or changing analytics/cache settings. Verified the chatbot returned on homepage and commercial guide, and homepage form, lead listener and Google tag remained present.
+- Fresh mobile Lighthouse score 65 versus 58; LCP 7.308 s versus 9.491 s; TBT 173 ms versus 267 ms; estimated unused JavaScript 266 KiB versus 787 KiB. Landbot absent from fresh unused-JS audit rows. CLS 0.020; real-user performance and lead delivery not newly verified.
+- [Phase 172 sanitized production and performance evidence](evidence/phase-verification-reports/organic-traffic-growth-phase-172-2026-12-23.md). Remaining priorities: further image compression, render-blocking CSS/JS, and origin response.
+
+### Phase 171 (23 December 2026): Verified hero resource reduction and mobile LCP recovery
 
 - Replaced ambiguous responsive hero candidates with the verified 1536×768 AVIF in the existing Elementor hero and matching preload. Public DOM confirmed decoded source, matching preload, decorative clone references and preserved primary navigation and enquiry controls. Original asset retained.
 - Fresh mobile Lighthouse verified a hero resource reduction from 771,170 to 549,446 bytes (28.75%); mobile lab score 58, LCP 9.491 s versus 12.025 s in Phase 170, TBT 267 ms and CLS 0.000. LCP remains poor; no sustained field or organic uplift claimed.
