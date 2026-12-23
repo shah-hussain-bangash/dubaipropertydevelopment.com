@@ -25,7 +25,14 @@
 
 [Executive case study and 30/60/90-day operating plan](CASE-STUDY.md) · [Phase 95 before/after public verification](evidence/phase-verification-reports/phase-95-advanced-performance-experiment-2026-12-21.md) · [Phase 99 measurement methodology](evidence/phase-verification-reports/organic-traffic-growth-phase-99-2026-12-21.md)
 
-### Latest verification — Phase 181 (23 December 2026): Legacy keyword appendix removal and responsive content quality
+### Latest verification — Phase 182 (23 December 2026): Commercial developer keyword overlap and project comparison guidance
+
+- Rechecked matched rolling Web search and an exact developer-query Pages breakdown; homepage, A–Z directory and two comparison guides overlap. Conventional click recovery remains pending and overlap does not prove harmful cannibalization.
+- Published scoped answer-first office, retail and mixed-use comparison guidance in both Top 50 guide variants, replacing repeated keyword prose and unsupported leasing/return assurances. Added two official DLD references and linked the alphabetical developer lookup.
+- Fresh public HTML confirmed both passages and links, verified the exact directory anchor and preserved original metadata/canonical. No ranking or CTR recovery attributed to the change.
+- [Sanitized Phase 182 evidence](evidence/phase-verification-reports/organic-traffic-growth-phase-182-2026-12-23.md).
+
+### Phase 181 (23 December 2026): Legacy keyword appendix removal and responsive content quality
 
 - Removed 12 keyword-only text widgets and 13 associated headings from the existing residential communities guide, retaining its nine profiles and commercial pathways.
 - Replaced repetitive conclusions in both responsive variants with aligned answer-first buyer checklists, removing generalized assurances of investment returns.
