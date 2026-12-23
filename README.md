@@ -25,7 +25,13 @@
 
 [Executive case study and 30/60/90-day operating plan](CASE-STUDY.md) · [Phase 95 before/after public verification](evidence/phase-verification-reports/phase-95-advanced-performance-experiment-2026-12-21.md) · [Phase 99 measurement methodology](evidence/phase-verification-reports/organic-traffic-growth-phase-99-2026-12-21.md)
 
-### Latest verification — Phase 156 (23 December 2026): Organic and generative AI search comparison
+### Latest verification — Phase 157 (23 December 2026): Commercial indexing recovery and authoritative answer content
+- Re-inspected the Phase 152 service page; discovery without recorded crawl persists. Verified both selected commercial URLs in the current public Rank Math page sitemap; no redundant request for the recently submitted service page.
+- Selected the excluded family apartment guide, replacing two repetitive sections in both responsive versions with practical decision guidance and official DLD project status and KHDA school-directory references.
+- Verified all four published widgets and safe external links in fresh public HTML, exact revised answers and references in Google's tested HTML, canonical, index directives, indexability and valid breadcrumbs. Google accepted the indexing request; actual index inclusion remains pending.
+- [Phase 157 sanitized implementation and verification evidence](evidence/phase-verification-reports/organic-traffic-growth-phase-157-2026-12-23.md).
+
+### Phase 156 (23 December 2026): Organic and generative AI search comparison
 - Compared matched consecutive 28-day Google Web search and Generative AI features periods separately. Web visibility increased but click capture declined; AI report clicks, impressions and CTR increased. No additive traffic totals or causal growth claims.
 - Selected the existing contractor directory for differentiated commercial intent; added a concise developer-versus-contractor answer and contextual developer directory link in both responsive Elementor widgets, preserving existing guidance and service navigation.
 - Verified both editor previews and publication state; fresh Google live indexability, metadata, canonical and breadcrumb checks passed. Recrawl request accepted; direct public fetch timed out and fresh Google body text could not be independently confirmed.
