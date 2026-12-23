@@ -25,7 +25,14 @@
 
 [Executive case study and 30/60/90-day operating plan](CASE-STUDY.md) · [Phase 95 before/after public verification](evidence/phase-verification-reports/phase-95-advanced-performance-experiment-2026-12-21.md) · [Phase 99 measurement methodology](evidence/phase-verification-reports/organic-traffic-growth-phase-99-2026-12-21.md)
 
-### Latest verification — Phase 161 (23 December 2026): Exact-domain GA4 attribution and controlled enquiry verification
+### Latest verification — Phase 162 (23 December 2026): GA4 dispatch diagnostics and investment-guide GEO/AEO quality
+
+- Google Tag Assistant confirmed the dedicated destination configuration and a controlled non-conversion diagnostic command, but no outgoing hit or Analytics DebugView receipt. Explicit destination routing for the successful homepage-enquiry listener was published and verified in served HTML; no additional synthetic enquiry was submitted and the temporary diagnostic hook was removed.
+- Recovered the pending investment-guide description, published answer-first rental-yield and risk guidance in the desktop and mobile content variants, linked official Dubai Land Department resources, and replaced unsupported partnership-return projections in the targeted sections.
+- Google live inspection confirmed the revised metadata, content, canonical, sources and indexability; recrawl was accepted. Analytics collection, organic conversions and traffic uplift remain unverified.
+- [Phase 162 sanitized implementation and diagnostic evidence](evidence/phase-verification-reports/organic-traffic-growth-phase-162-2026-12-23.md).
+
+### Phase 161 (23 December 2026): Exact-domain GA4 attribution and controlled enquiry verification
 - Distinguished the vendor subdomain and shared measurement from the exact production-domain property; confirmed inactive collection, an already-registered success-only lead key event and absent acquisition data.
 - Activated a reversible domain-scoped destination configuration using the existing Google tag, preserving original routing and success-only form listener. Verified administrator-only test configuration and the ordinary dedicated destination in Google's fresh anonymous HTML; collection receipt remains unverified.
 - One explicitly approved labelled synthetic enquiry returned a successful form response. Correct-property DebugView did not receive the diagnostic event, so neither event delivery nor organic attribution or CRM receipt is claimed.
