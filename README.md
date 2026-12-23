@@ -25,7 +25,14 @@
 
 [Executive case study and 30/60/90-day operating plan](CASE-STUDY.md) · [Phase 95 before/after public verification](evidence/phase-verification-reports/phase-95-advanced-performance-experiment-2026-12-21.md) · [Phase 99 measurement methodology](evidence/phase-verification-reports/organic-traffic-growth-phase-99-2026-12-21.md)
 
-### Latest verification — Phase 154 (23 December 2026): Independent editorial authority and response review
+### Latest verification — Phase 155 (23 December 2026): Traffic quality, mobile performance and integrated search measurement
+- Isolated the 17 December pageview spike to one highly concentrated direct-traffic visitor; sensitivity analysis reverses apparent pageview growth. No identity, automation or organic uplift inferred; raw records preserved.
+- Published homepage-only eager hero loading and shortened the two audit-flagged decorative animations on mobile/reduced-motion; verified fresh HTML, matched preload, canonical, index directives, image load and calculator switching.
+- Comparable mobile lab results: performance 61 → 62, LCP 10.7s → 10.4s, non-composited animated elements 2 → 1; SEO 100 preserved. FCP and CLS slightly deteriorated within lab variability; no causal recovery or field CWV pass claimed.
+- Verified Google Search Console Generative AI features report at 28 days and 3 months; established separate SEO, GEO and AEO weekly measurement priorities with qualified lead and traffic-quality validation.
+- [Phase 155 sanitized implementation and measurement evidence](evidence/phase-verification-reports/organic-traffic-growth-phase-155-2026-12-23.md).
+
+### Phase 154 (23 December 2026): Independent editorial authority and response review
 - Reviewed prior campaign Sent records, matched threads and separate inbound search; a conditional invitation to submit original non-promotional work explicitly prohibits commercial links. Respect a declined pitch and automated absence notice; no accepted article or new backlink.
 - Qualified RICS Property Journal and Global Construction Review through institutional, editorial and subject-matter evidence; exclude prior contacted candidates and require real data, qualified human authors and editorial discretion before sending.
 - Prepared primary-source research outlines, not submitted articles. No messages sent, no website edits, no acquired link or search uplift claimed.
