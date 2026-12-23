@@ -25,7 +25,14 @@
 
 [Executive case study and 30/60/90-day operating plan](CASE-STUDY.md) · [Phase 95 before/after public verification](evidence/phase-verification-reports/phase-95-advanced-performance-experiment-2026-12-21.md) · [Phase 99 measurement methodology](evidence/phase-verification-reports/organic-traffic-growth-phase-99-2026-12-21.md)
 
-### Latest verification — Phase 177 (23 December 2026): Render-blocking CSS and scoped font loading
+### Latest verification — Phase 178 (23 December 2026): GA4 attribution quality and lead measurement
+
+- Verified traffic acquisition, Search Console web and generative AI performance, and the primary Analytics stream's existing success-only lead-event destination.
+- Created and verified a dated anomaly annotation; preserved the existing internal traffic filter in Testing without deleting or excluding unclassified traffic.
+- Initial lead, qualification and conversion key events are configured; event receipt and CRM-qualified conversion attribution remain unverified. No traffic growth claim.
+- [Phase 178 sanitized audit and reporting safeguard evidence](evidence/phase-verification-reports/organic-traffic-growth-phase-178-2026-12-23.md).
+
+### Phase 177 (23 December 2026): Render-blocking CSS and scoped font loading
 
 - Verified the homepage's DM Sans CSS import and added an early, homepage-only stylesheet preload while retaining the existing fonts and theme/plugin styles.
 - Two public mobile Lighthouse retests recorded LCP 7.244 s / 7.218 s, versus 7.345 s previously; performance scores 52 / 66 versus 62. Variability prevents a causal or field-performance claim.
