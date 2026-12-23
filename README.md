@@ -25,7 +25,14 @@
 
 [Executive case study and 30/60/90-day operating plan](CASE-STUDY.md) · [Phase 95 before/after public verification](evidence/phase-verification-reports/phase-95-advanced-performance-experiment-2026-12-21.md) · [Phase 99 measurement methodology](evidence/phase-verification-reports/organic-traffic-growth-phase-99-2026-12-21.md)
 
-### Latest verification — Phase 163 (23 December 2026): Dedicated GA4 receipt and attribution conflict
+### Latest verification — Phase 164 (23 December 2026): Primary GA4 lead destination and success-only QA
+
+- Verified the established Search Console-linked stream and its existing lead key-event registration; acquisition reporting showed organic and AI Assistant traffic but no recorded key events. The linked homepage data reveals a major click-versus-user discrepancy requiring traffic-quality investigation.
+- With explicit owner approval, corrected the active success-only homepage listener's destination to the established primary stream. Saved, reloaded and independently verified the revised listener in the freshly served homepage; existing association, both properties and history preserved.
+- One approved labelled synthetic enquiry returned a success response, with the separate diagnostic path preserved. Primary DebugView and Realtime did not establish lead diagnostic receipt; no CRM receipt, conversion uplift or qualified organic lead claim. Secondary visitor routing remains intact pending dependency analysis.
+- [Phase 164 sanitized routing and validation evidence](evidence/phase-verification-reports/organic-traffic-growth-phase-164-2026-12-23.md).
+
+### Phase 163 (23 December 2026): Dedicated GA4 receipt and attribution conflict
 
 - Verified native Google tag detection on the homepage and developer directory; expanded commercial tag coverage monitoring. Following an owner-confirmed logged-out visit and monitoring, the dedicated property displayed page views, first visits and session starts, including commercial landing pages.
 - The exact Search Console property is already associated with another established, traffic-receiving Analytics property. Preserved the association; the approved new link was blocked. No unrelated changes, new form test or conversion claim.
