@@ -25,7 +25,13 @@
 
 [Executive case study and 30/60/90-day operating plan](CASE-STUDY.md) · [Phase 95 before/after public verification](evidence/phase-verification-reports/phase-95-advanced-performance-experiment-2026-12-21.md) · [Phase 99 measurement methodology](evidence/phase-verification-reports/organic-traffic-growth-phase-99-2026-12-21.md)
 
-### Latest verification — Phase 176 (23 December 2026): Scoped decorative-rendering optimization and mobile revalidation
+### Latest verification — Phase 177 (23 December 2026): Render-blocking CSS and scoped font loading
+
+- Verified the homepage's DM Sans CSS import and added an early, homepage-only stylesheet preload while retaining the existing fonts and theme/plugin styles.
+- Two public mobile Lighthouse retests recorded LCP 7.244 s / 7.218 s, versus 7.345 s previously; performance scores 52 / 66 versus 62. Variability prevents a causal or field-performance claim.
+- [Phase 177 sanitized dependency audit and implementation evidence](evidence/phase-verification-reports/organic-traffic-growth-phase-177-2026-12-23.md). Server latency, CSS coverage and image compression remain priorities.
+
+### Phase 176 (23 December 2026): Scoped decorative-rendering optimization and mobile revalidation
 
 - Guarded the existing hero's decorative canvas and cloned building lights against mobile-width and reduced-motion visits; preserved desktop effects, hero/preload, form, lead listener, chatbot and tested investment interaction. Published exact edit verified in live DOM; independent mobile viewport override did not apply, so mobile verification is simulated lab only.
 - Fresh mobile baseline versus post-change score 57 → 62, TBT 373 → 239 ms, LCP 7.398 → 7.345 s and CLS 0.000 in both. Earlier Phase 172 score was 65; no sustained lab or field uplift claimed. Search Console field data insufficient for both device types.
