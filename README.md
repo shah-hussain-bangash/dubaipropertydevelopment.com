@@ -25,7 +25,13 @@
 
 [Executive case study and 30/60/90-day operating plan](CASE-STUDY.md) · [Phase 95 before/after public verification](evidence/phase-verification-reports/phase-95-advanced-performance-experiment-2026-12-21.md) · [Phase 99 measurement methodology](evidence/phase-verification-reports/organic-traffic-growth-phase-99-2026-12-21.md)
 
-### Latest verification — Phase 155 (23 December 2026): Traffic quality, mobile performance and integrated search measurement
+### Latest verification — Phase 156 (23 December 2026): Organic and generative AI search comparison
+- Compared matched consecutive 28-day Google Web search and Generative AI features periods separately. Web visibility increased but click capture declined; AI report clicks, impressions and CTR increased. No additive traffic totals or causal growth claims.
+- Selected the existing contractor directory for differentiated commercial intent; added a concise developer-versus-contractor answer and contextual developer directory link in both responsive Elementor widgets, preserving existing guidance and service navigation.
+- Verified both editor previews and publication state; fresh Google live indexability, metadata, canonical and breadcrumb checks passed. Recrawl request accepted; direct public fetch timed out and fresh Google body text could not be independently confirmed.
+- [Phase 156 sanitized implementation and measurement evidence](evidence/phase-verification-reports/organic-traffic-growth-phase-156-2026-12-23.md).
+
+### Phase 155 (23 December 2026): Traffic quality, mobile performance and integrated search measurement
 - Isolated the 17 December pageview spike to one highly concentrated direct-traffic visitor; sensitivity analysis reverses apparent pageview growth. No identity, automation or organic uplift inferred; raw records preserved.
 - Published homepage-only eager hero loading and shortened the two audit-flagged decorative animations on mobile/reduced-motion; verified fresh HTML, matched preload, canonical, index directives, image load and calculator switching.
 - Comparable mobile lab results: performance 61 → 62, LCP 10.7s → 10.4s, non-composited animated elements 2 → 1; SEO 100 preserved. FCP and CLS slightly deteriorated within lab variability; no causal recovery or field CWV pass claimed.
