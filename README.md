@@ -25,7 +25,14 @@
 
 [Executive case study and 30/60/90-day operating plan](CASE-STUDY.md) · [Phase 95 before/after public verification](evidence/phase-verification-reports/phase-95-advanced-performance-experiment-2026-12-21.md) · [Phase 99 measurement methodology](evidence/phase-verification-reports/organic-traffic-growth-phase-99-2026-12-21.md)
 
-### Latest verification — Phase 160 (23 December 2026): Integrated SEO, GEO, AEO and organic traffic recovery audit
+### Latest verification — Phase 161 (23 December 2026): Exact-domain GA4 attribution and controlled enquiry verification
+- Distinguished the vendor subdomain and shared measurement from the exact production-domain property; confirmed inactive collection, an already-registered success-only lead key event and absent acquisition data.
+- Activated a reversible domain-scoped destination configuration using the existing Google tag, preserving original routing and success-only form listener. Verified administrator-only test configuration and the ordinary dedicated destination in Google's fresh anonymous HTML; collection receipt remains unverified.
+- One explicitly approved labelled synthetic enquiry returned a successful form response. Correct-property DebugView did not receive the diagnostic event, so neither event delivery nor organic attribution or CRM receipt is claimed.
+- Identified a high-impression generative-search investment offers page with incomplete metadata. Shorter risk-aware description persisted after native editor retry; Google continued to fetch previous metadata. No sitewide cache purge, additional recrawl request, body rewrite or click-uplift claim.
+- [Phase 161 sanitized analytics and measurement evidence](evidence/phase-verification-reports/organic-traffic-growth-phase-161-2026-12-23.md).
+
+### Phase 160 (23 December 2026): Integrated SEO, GEO, AEO and organic traffic recovery audit
 - Rechecked comparative Web search traffic and page losses; separately reviewed Google's Generative AI features report, submitted versus all-known index coverage, sitemap processing, redirect exceptions, Core Web Vitals field-data availability and link distribution. No post-change performance uplift or independent editorial link acquisition inferred.
 - Selected the legacy developer-slug investment guide for a distinct intent issue. Published answer-first investment guidance and risk-aware conclusions in desktop and mobile widgets, linked the dedicated comparison and directory, cited the official DLD project-status service and preserved the existing title, URL and canonical.
 - Independently verified both introductions and conclusions, exact links and safe attributes in production. Google reported crawled but not indexed; fresh live eligibility and breadcrumb checks passed, revised text and links confirmed in tested HTML, and priority recrawl accepted. Actual index inclusion, rankings, CTR, AI visibility and conversion outcomes remain pending.
