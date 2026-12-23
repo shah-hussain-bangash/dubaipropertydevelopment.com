@@ -25,7 +25,14 @@
 
 [Executive case study and 30/60/90-day operating plan](CASE-STUDY.md) · [Phase 95 before/after public verification](evidence/phase-verification-reports/phase-95-advanced-performance-experiment-2026-12-21.md) · [Phase 99 measurement methodology](evidence/phase-verification-reports/organic-traffic-growth-phase-99-2026-12-21.md)
 
-### Latest verification — Phase 166 (23 December 2026): AI-feature click capture and contractor licensing guidance
+### Latest verification — Phase 167 (23 December 2026): Commercial developer ranking and CTR recovery
+
+- Mapped Top 20, residential development and best-property-developer query clusters to existing landing pages. Top 50 dominated the Top 20 query cluster; overlap is not proof of harmful cannibalization. Preserved recently optimized homepage, directory and Top 50 pages.
+- Selected the existing best-dubai-property-developers investment guide based on verified weaker impression capture and zero clicks despite improved ranking. Published a differentiated answer-first developer-selection introduction in both responsive Elementor widgets, with two official DLD links, internal Top 20 comparison link, net-income criteria and explicit no-guarantee qualification.
+- Saved editor reload and independent normal public DOM verified both answers and links, canonical, index/follow and existing metadata. Google live eligibility and breadcrumbs passed; prior indexing request not repeated. Actual CTR, rankings, AI citations and lead recovery remain unmeasured.
+- [Phase 167 sanitized commercial developer ranking and implementation evidence](evidence/phase-verification-reports/organic-traffic-growth-phase-167-2026-12-23.md).
+
+### Phase 166 (23 December 2026): AI-feature click capture and contractor licensing guidance
 
 - Matched 28-day Google Generative AI features comparison showed increased clicks, impressions and CTR, while separate Web click capture declined. Identified existing zero-click commercial pages; independent AI citations and lead outcomes not established.
 - The existing contractor directory gained AI visibility without clicks. Preserved the Phase 156 developer-versus-contractor content and published a distinct answer-first licence and tender verification section in both responsive Elementor text widgets, referencing two verified Dubai Municipality sources. Saved preview reload confirmed both revisions, link security attributes and tender guidance.
