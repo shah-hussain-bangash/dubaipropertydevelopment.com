@@ -25,7 +25,14 @@
 
 [Executive case study and 30/60/90-day operating plan](CASE-STUDY.md) · [Phase 95 before/after public verification](evidence/phase-verification-reports/phase-95-advanced-performance-experiment-2026-12-21.md) · [Phase 99 measurement methodology](evidence/phase-verification-reports/organic-traffic-growth-phase-99-2026-12-21.md)
 
-### Latest verification — Phase 180 (23 December 2026): Organic search, GEO and AEO performance review and responsive community guide improvement
+### Latest verification — Phase 181 (23 December 2026): Legacy keyword appendix removal and responsive content quality
+
+- Removed 12 keyword-only text widgets and 13 associated headings from the existing residential communities guide, retaining its nine profiles and commercial pathways.
+- Replaced repetitive conclusions in both responsive variants with aligned answer-first buyer checklists, removing generalized assurances of investment returns.
+- Fresh public HTML confirmed all targeted widgets were absent, both sets of nine community headings and the Phase 180 source links remained, and title/canonical were preserved. Full responsive consolidation and measured search outcomes remain pending.
+- [Sanitized Phase 181 evidence](evidence/phase-verification-reports/organic-traffic-growth-phase-181-2026-12-23.md).
+
+### Phase 180 (23 December 2026): Organic search, GEO and AEO performance review and responsive community guide improvement
 
 - Rechecked matched rolling Search Console Web and generative AI comparisons; visibility increased but conventional click recovery remains pending. No post-implementation uplift is claimed.
 - Published answer-first, source-backed introductions in both desktop and mobile versions of the existing residential communities guide; added three official DLD references and a contextual property-listings link.
