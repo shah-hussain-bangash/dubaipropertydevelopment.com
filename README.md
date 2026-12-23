@@ -25,7 +25,14 @@
 
 [Executive case study and 30/60/90-day operating plan](CASE-STUDY.md) · [Phase 95 before/after public verification](evidence/phase-verification-reports/phase-95-advanced-performance-experiment-2026-12-21.md) · [Phase 99 measurement methodology](evidence/phase-verification-reports/organic-traffic-growth-phase-99-2026-12-21.md)
 
-### Latest verification — Phase 164 (23 December 2026): Primary GA4 lead destination and success-only QA
+### Latest verification — Phase 165 (23 December 2026): Commercial developer ranking, CTR and GEO/AEO recovery
+
+- Matched Web search periods confirmed increased impressions but declining click capture and position; homepage, comprehensive developer directory and Top 50 comparison accounted for a substantial share of the click loss. Query-to-page overlap is not proof of harmful cannibalization; existing distinct intent and metadata preserved.
+- Published a reversible, exact-page scoped update to both responsive Top 50 off-plan text variants, including answer-first comparison criteria, official DLD project/escrow guidance, a directory link, and risk qualifications. Verified the revised production content and preserved URL, canonical, metadata and 50 profiles.
+- Fresh Google live inspection confirmed indexability and valid breadcrumbs. Detailed tested HTML was unavailable and the prior request was not repeated. Actual organic CTR/rank recovery and AI citations remain unverified.
+- [Phase 165 sanitized developer search recovery evidence](evidence/phase-verification-reports/organic-traffic-growth-phase-165-2026-12-23.md).
+
+### Phase 164 (23 December 2026): Primary GA4 lead destination and success-only QA
 
 - Verified the established Search Console-linked stream and its existing lead key-event registration; acquisition reporting showed organic and AI Assistant traffic but no recorded key events. The linked homepage data reveals a major click-versus-user discrepancy requiring traffic-quality investigation.
 - With explicit owner approval, corrected the active success-only homepage listener's destination to the established primary stream. Saved, reloaded and independently verified the revised listener in the freshly served homepage; existing association, both properties and history preserved.
