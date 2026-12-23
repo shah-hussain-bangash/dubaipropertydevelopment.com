@@ -25,7 +25,14 @@
 
 [Executive case study and 30/60/90-day operating plan](CASE-STUDY.md) · [Phase 95 before/after public verification](evidence/phase-verification-reports/phase-95-advanced-performance-experiment-2026-12-21.md) · [Phase 99 measurement methodology](evidence/phase-verification-reports/organic-traffic-growth-phase-99-2026-12-21.md)
 
-### Latest verification — Phase 168 (23 December 2026): Origin reliability and Google crawl accessibility
+### Latest verification — Phase 169 (23 December 2026): Mobile performance and cache availability
+
+- Verified two comparable mobile Lighthouse baseline runs, slow Site Health response and insufficient real-user CWV data. NitroPack dashboard showed no optimized pages after resource allowances were exhausted; official documentation confirmed the interruption mechanism.
+- Identified a specific decorative homepage lighting layer as the layout-shift culprit, published reversible CSS scoped to mobile homepage only, and confirmed exact live rule, preserved main hero content and desktop display.
+- Fresh mobile lab CLS was 0.000 after a 0.320 baseline run; the earlier baseline was also zero. Performance score 52 / 40 / 46 across two baseline and one post-change run. LCP remained poor and TBT increased; no durable overall speed or real-user CWV uplift claimed.
+- [Phase 169 sanitized performance and implementation evidence](evidence/phase-verification-reports/organic-traffic-growth-phase-169-2026-12-23.md). Cache strategy and smaller responsive hero asset remain priority follow-ups.
+
+### Phase 168 (23 December 2026): Origin reliability and Google crawl accessibility
 
 - Investigated intermittent Cloudflare HTTP 520 and verified subsequent page recovery. WordPress Site Health identified slow cached server response and maintenance/performance opportunities. Active cache configuration reviewed; no second active page-cache plugin identified.
 - Google Crawl Stats reported historical server connectivity problems but acceptable recent connectivity. Fresh post-incident Google live URL inspection passed, including indexability and breadcrumb validity.
