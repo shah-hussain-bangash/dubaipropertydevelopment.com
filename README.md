@@ -25,7 +25,13 @@
 
 [Executive case study and 30/60/90-day operating plan](CASE-STUDY.md) · [Phase 95 before/after public verification](evidence/phase-verification-reports/phase-95-advanced-performance-experiment-2026-12-21.md) · [Phase 99 measurement methodology](evidence/phase-verification-reports/organic-traffic-growth-phase-99-2026-12-21.md)
 
-### Latest verification — Phase 173 (23 December 2026): Hero and logo compression qualification (audit only)
+### Latest verification — Phase 174 (23 December 2026): Server response and cache migration readiness (audit only)
+
+- Site Health confirmed slow median response (797 ms) despite detected page cache, and NitroPack still reported zero optimized pages. Latest mobile audit estimated 1,290 ms document latency opportunity; opcode and persistent object cache concerns remain.
+- Backup inventory showed no new complete restore-point entry or configured backup schedule. Available hosting disk space and restore readiness not established; conditional backup-first migration to WP Super Cache Simple mode remains gated. No cache, hosting or plugin changes.
+- [Phase 174 sanitized server and caching qualification evidence](evidence/phase-verification-reports/organic-traffic-growth-phase-174-2026-12-23.md).
+
+### Phase 173 (23 December 2026): Hero and logo compression qualification (audit only)
 
 - Confirmed latest audited hero and logo resource sizes of 549,446 and 24,924 bytes, respectively; combined estimated optimization opportunity 377,423 bytes. Verified both original PNG source links remain available in WordPress.
 - Browser asset export and candidate checks did not produce verified usable smaller image files; retained current production assets and branding. No new implementation or LCP uplift claimed. Independent compressed copies and fresh audit pending exact source-file access.
