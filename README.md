@@ -25,7 +25,13 @@
 
 [Executive case study and 30/60/90-day operating plan](CASE-STUDY.md) · [Phase 95 before/after public verification](evidence/phase-verification-reports/phase-95-advanced-performance-experiment-2026-12-21.md) · [Phase 99 measurement methodology](evidence/phase-verification-reports/organic-traffic-growth-phase-99-2026-12-21.md)
 
-### Latest verification — Phase 157 (23 December 2026): Commercial indexing recovery and authoritative answer content
+### Latest verification — Phase 158 (23 December 2026): Generative AI zero-click landing-page recovery
+- Reviewed comparative Generative AI features page metrics and selected the existing indexed Dubai economic analysis page for a distinct content opportunity rather than repeating recent changes to other zero-click pages.
+- Published two answer-first economic sections in both responsive layouts; separated real and nominal GDP, sector contributions, government budget revenue and project-level property evidence. Added three independently checked official sources.
+- Verified all four responsive editor widgets and link attributes, exact revised answers and all three references in Google's fresh tested HTML, self-canonical, index directives, valid breadcrumbs and accepted priority recrawl. Direct public navigation timed out; post-update AI CTR and citation impact remain unmeasured.
+- [Phase 158 sanitized implementation and verification evidence](evidence/phase-verification-reports/organic-traffic-growth-phase-158-2026-12-23.md).
+
+### Phase 157 (23 December 2026): Commercial indexing recovery and authoritative answer content
 - Re-inspected the Phase 152 service page; discovery without recorded crawl persists. Verified both selected commercial URLs in the current public Rank Math page sitemap; no redundant request for the recently submitted service page.
 - Selected the excluded family apartment guide, replacing two repetitive sections in both responsive versions with practical decision guidance and official DLD project status and KHDA school-directory references.
 - Verified all four published widgets and safe external links in fresh public HTML, exact revised answers and references in Google's tested HTML, canonical, index directives, indexability and valid breadcrumbs. Google accepted the indexing request; actual index inclusion remains pending.
