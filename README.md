@@ -25,7 +25,14 @@
 
 [Executive case study and 30/60/90-day operating plan](CASE-STUDY.md) · [Phase 95 before/after public verification](evidence/phase-verification-reports/phase-95-advanced-performance-experiment-2026-12-21.md) · [Phase 99 measurement methodology](evidence/phase-verification-reports/organic-traffic-growth-phase-99-2026-12-21.md)
 
-### Latest verification — Phase 165 (23 December 2026): Commercial developer ranking, CTR and GEO/AEO recovery
+### Latest verification — Phase 166 (23 December 2026): AI-feature click capture and contractor licensing guidance
+
+- Matched 28-day Google Generative AI features comparison showed increased clicks, impressions and CTR, while separate Web click capture declined. Identified existing zero-click commercial pages; independent AI citations and lead outcomes not established.
+- The existing contractor directory gained AI visibility without clicks. Preserved the Phase 156 developer-versus-contractor content and published a distinct answer-first licence and tender verification section in both responsive Elementor text widgets, referencing two verified Dubai Municipality sources. Saved preview reload confirmed both revisions, link security attributes and tender guidance.
+- Google stored index inclusion, fresh live eligibility, valid breadcrumb and existing tested metadata passed. Exact body receipt in Google’s tested HTML and direct fresh public DOM could not be confirmed; prior recrawl request not repeated. Post-change CTR recovery pending.
+- [Phase 166 sanitized AI-feature and contractor verification evidence](evidence/phase-verification-reports/organic-traffic-growth-phase-166-2026-12-23.md).
+
+### Phase 165 (23 December 2026): Commercial developer ranking, CTR and GEO/AEO recovery
 
 - Matched Web search periods confirmed increased impressions but declining click capture and position; homepage, comprehensive developer directory and Top 50 comparison accounted for a substantial share of the click loss. Query-to-page overlap is not proof of harmful cannibalization; existing distinct intent and metadata preserved.
 - Published a reversible, exact-page scoped update to both responsive Top 50 off-plan text variants, including answer-first comparison criteria, official DLD project/escrow guidance, a directory link, and risk qualifications. Verified the revised production content and preserved URL, canonical, metadata and 50 profiles.
