@@ -25,7 +25,13 @@
 
 [Executive case study and 30/60/90-day operating plan](CASE-STUDY.md) · [Phase 95 before/after public verification](evidence/phase-verification-reports/phase-95-advanced-performance-experiment-2026-12-21.md) · [Phase 99 measurement methodology](evidence/phase-verification-reports/organic-traffic-growth-phase-99-2026-12-21.md)
 
-### Latest verification — Phase 185 (23 December 2026): Authorized editorial submission
+### Latest verification — Phase 186 (23 December 2026): Organic and generative AI performance comparison
+
+- Rechecked rolling Web and Google generative AI comparison reports; Web visibility expanded while clicks and CTR declined. AI-feature click capture improved from a small base.
+- Identified developer directory overlap, commercial shortlist ranking losses and zero-click priorities. WordPress navigation timed out; no new production change or traffic uplift claimed.
+- [Sanitized Phase 186 evidence](evidence/phase-verification-reports/organic-traffic-growth-phase-186-2026-12-23.md).
+
+### Previous verification — Phase 185 (23 December 2026): Authorized editorial submission
 
 - Submitted the original source-led educational article following user approval; independently verified the outgoing Sent record, proposed team byline, and editorial thread.
 - Preserved non-promotional requirements and four official sources. Editorial acceptance and any public attribution remain pending; no backlink or traffic benefit claimed.
