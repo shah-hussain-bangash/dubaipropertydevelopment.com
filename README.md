@@ -25,7 +25,14 @@
 
 [Executive case study and 30/60/90-day operating plan](CASE-STUDY.md) · [Phase 95 before/after public verification](evidence/phase-verification-reports/phase-95-advanced-performance-experiment-2026-12-21.md) · [Phase 99 measurement methodology](evidence/phase-verification-reports/organic-traffic-growth-phase-99-2026-12-21.md)
 
-### Latest verification — Phase 194 (24 December 2026): Developer keyword CTR recovery and legacy keyword cleanup
+### Latest verification — Phase 195 (24 December 2026): Generative AI search landing-page recovery
+
+- Rechecked matched rolling Generative AI features performance and selected the existing investment-offers zero-click page; no new traffic growth inferred from unchanged reporting data.
+- Published eight synchronized desktop/mobile text-widget revisions, with answer-first comparison guidance, risk-aware illustrative yield calculation, three official DLD sources and a contextual investment-guide link; preserved URL, metadata, partnership link, article structure and CTA.
+- Verified the revised introductions and partnership guidance in Google's fresh tested HTML; live eligibility, valid breadcrumb and priority recrawl acceptance confirmed. Direct public-browser navigation remained unreliable; further legacy claims need separate review.
+- [Phase 195 sanitized evidence](evidence/phase-verification-reports/organic-traffic-growth-phase-195-2026-12-24.md)
+
+### Verification — Phase 194 (24 December 2026): Developer keyword CTR recovery and legacy keyword cleanup
 
 - Confirmed exact-query dominance of the Top 50 developer page and limited overlapping visibility; retained existing URL and metadata.
 - Removed 12 keyword-only lists and 13 redundant headings; preserved substantive profiles, article guidance and all PDF brochure links.
