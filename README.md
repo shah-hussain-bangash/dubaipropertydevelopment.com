@@ -5,7 +5,7 @@
 
 > **Business challenge:** A large Dubai real estate website has meaningful search visibility, but low click capture and substantial indexation exclusions. The goal is to grow qualified organic traffic and enquiries by diagnosing ranking, crawl/index coverage, page intent, content quality, authority and conversion measurement — not simply generating more articles or chasing an SEO score.
 
-**Last verified:** 23 December 2026 (Dubai). This is a live production SEO case study. Evidence is separated into measured observations, published changes, Google verification and outcomes still pending.
+**Last verified:** 24 December 2026 (Dubai). This is a live production SEO case study. Evidence is separated into measured observations, published changes, Google verification and outcomes still pending.
 
 ## Recruiter executive summary — Phase 100
 
@@ -25,7 +25,14 @@
 
 [Executive case study and 30/60/90-day operating plan](CASE-STUDY.md) · [Phase 95 before/after public verification](evidence/phase-verification-reports/phase-95-advanced-performance-experiment-2026-12-21.md) · [Phase 99 measurement methodology](evidence/phase-verification-reports/organic-traffic-growth-phase-99-2026-12-21.md)
 
-### Latest verification — Phase 195 (24 December 2026): Generative AI search landing-page recovery
+### Latest verification — Phase 196 (24 December 2026): Independent editorial authority and backlink review
+
+- Reverified two existing external source-to-target references through public retrieval and Search Console link drilldowns; no new independent earned coverage or ranking benefit established.
+- Reviewed prior publisher correspondence and delivery history; distinguished conditional authorship, paid placements, declines and pending replies; avoided duplicate contacts.
+- Prepared two targeted, primary-source-backed editorial opportunities with transparent affiliation and no backlink requirement. No additional pitches sent or website changes made in this phase.
+- [Phase 196 sanitized evidence](evidence/phase-verification-reports/organic-traffic-growth-phase-196-2026-12-24.md)
+
+### Verification — Phase 195 (24 December 2026): Generative AI search landing-page recovery
 
 - Rechecked matched rolling Generative AI features performance and selected the existing investment-offers zero-click page; no new traffic growth inferred from unchanged reporting data.
 - Published eight synchronized desktop/mobile text-widget revisions, with answer-first comparison guidance, risk-aware illustrative yield calculation, three official DLD sources and a contextual investment-guide link; preserved URL, metadata, partnership link, article structure and CTA.
