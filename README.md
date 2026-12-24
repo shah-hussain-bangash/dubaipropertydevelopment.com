@@ -25,7 +25,14 @@
 
 [Executive case study and 30/60/90-day operating plan](CASE-STUDY.md) · [Phase 95 before/after public verification](evidence/phase-verification-reports/phase-95-advanced-performance-experiment-2026-12-21.md) · [Phase 99 measurement methodology](evidence/phase-verification-reports/organic-traffic-growth-phase-99-2026-12-21.md)
 
-### Latest verification — Phase 197 (24 December 2026): Page-one commercial CTR and buyer source improvement
+### Latest verification — Phase 198 (24 December 2026): Commercial indexing recovery and off-plan buyer guidance
+
+- Inspected a commercially valuable crawled-not-indexed off-plan buyer guide and confirmed the existing URL, canonical, incoming internal link and indexing eligibility.
+- Published two substantive answer-first buyer guidance sections in four synchronized Elementor desktop/mobile widgets, including official project-status guidance, contractual checks and a clearly hypothetical delay/cash-flow illustration.
+- Verified direct public publication, responsive previews, live sitemap entry and refreshed lastmod, exact Google-tested HTML and valid breadcrumb. Submitted an indexing request; the control offered Request again, but explicit queue confirmation was not captured. Actual index inclusion and traffic uplift remain pending.
+- [Phase 198 sanitized evidence](evidence/phase-verification-reports/organic-traffic-growth-phase-198-2026-12-24.md)
+
+### Verification — Phase 197 (24 December 2026): Page-one commercial CTR and buyer source improvement
 
 - Verified recent first-page-range zero-click commercial queries and page-level overlap. Preserved the existing differentiated Top 20 and Top 50 developer guides without unnecessary redirects.
 - Published a precise project-identification improvement and an official Dubai Land Department Project Status Enquiry link on the dominant agency shortlist; existing responsive layout, metadata and agency profiles preserved.
