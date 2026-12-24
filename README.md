@@ -25,7 +25,14 @@
 
 [Executive case study and 30/60/90-day operating plan](CASE-STUDY.md) · [Phase 95 before/after public verification](evidence/phase-verification-reports/phase-95-advanced-performance-experiment-2026-12-21.md) · [Phase 99 measurement methodology](evidence/phase-verification-reports/organic-traffic-growth-phase-99-2026-12-21.md)
 
-### Latest verification — Phase 190 (24 December 2026): Independent editorial authority and response review
+### Latest verification — Phase 191 (24 December 2026): Organic search, GEO and AEO measurement and crawl verification
+
+- Compared matched Web search periods and rolling generative AI performance; identified developer-directory and investment CTR recovery priorities without claiming post-change uplift.
+- Verified the economic analysis URL's indexed status, fresh live Google crawl, canonical and valid breadcrumbs.
+- Prepared targeted metadata and answer-first content improvements; WordPress publication deferred due to repeated navigation timeouts.
+- [Phase 191 sanitized evidence](evidence/phase-verification-reports/organic-traffic-growth-phase-191-2026-12-24.md)
+
+### Verification — Phase 190 (24 December 2026): Independent editorial authority and response review
 
 - Reverified two existing contextual external citation paths; reviewed exact-domain outreach conversations and distinguished an unresolved editorial revision request, paid-placement offers and a declined pitch from actual earned links.
 - Screened two conditional editorial prospects against related-brand correspondence and prepared distinct source-led outreach angles. No new send, new backlink, purchase or measured SEO/GEO gain claimed.
