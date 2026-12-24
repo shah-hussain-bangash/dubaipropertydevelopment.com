@@ -25,7 +25,14 @@
 
 [Executive case study and 30/60/90-day operating plan](CASE-STUDY.md) · [Phase 95 before/after public verification](evidence/phase-verification-reports/phase-95-advanced-performance-experiment-2026-12-21.md) · [Phase 99 measurement methodology](evidence/phase-verification-reports/organic-traffic-growth-phase-99-2026-12-21.md)
 
-### Latest verification — Phase 192 (24 December 2026): Published commercial SEO, GEO and AEO improvements
+### Latest verification — Phase 193 (24 December 2026): Commercial keyword overlap and legacy keyword cleanup
+
+- Verified exact-query landing page overlap across five investment URLs; selected the highest-impression zero-click page without introducing competing URLs or redirects.
+- Removed twelve keyword-only lists and thirteen redundant headings from the high-ROI investment page; preserved substantive article and CTAs.
+- Published matching desktop/mobile intent clarification and contextual link to the general investment guide; confirmed direct desktop publication and fresh Google HTML; priority recrawl accepted.
+- [Phase 193 sanitized evidence](evidence/phase-verification-reports/organic-traffic-growth-phase-193-2026-12-24.md)
+
+### Verification — Phase 192 (24 December 2026): Published commercial SEO, GEO and AEO improvements
 
 - Restored WordPress editing access and saved targeted title and description on the Dubai economic analysis page.
 - Published matching desktop/mobile answer-first property-demand guidance and contextual investment guide link; preserved authoritative sources and canonical.
