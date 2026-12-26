@@ -25,7 +25,14 @@
 
 [Executive case study and 30/60/90-day operating plan](CASE-STUDY.md) · [Phase 95 before/after public verification](evidence/phase-verification-reports/phase-95-advanced-performance-experiment-2026-12-21.md) · [Phase 99 measurement methodology](evidence/phase-verification-reports/organic-traffic-growth-phase-99-2026-12-21.md)
 
-### Latest verification — Phase 200 (26 December 2026): Commercial keyword CTR recovery and homepage search intent
+### Latest verification — Phase 201 (26 December 2026): Organic search, GEO and AEO performance comparison
+
+- Compared property-wide Web and Google Search generative AI features performance across matched 28-day presets. Web visibility rose but clicks and CTR declined; AI feature impressions also rose while clicks declined. Reviewed commercial developer and investment queries, query-to-page overlap and zero-click AI landing pages; no harmful cannibalization was established.
+- Preserved the already differentiated Top 20 Dubai developer guide. Published practical answer-first property-demand guidance in two responsive economic-analysis widgets with two official DLD verification links and two existing commercial internal pathways, preserving metadata, forms and GDP figures.
+- Verified both edited widgets in Elementor, successful publication, existing Google index status, live indexability, valid breadcrumb and exact revised content in Google's live tested HTML. Direct fresh public browser navigation timed out; recrawl was not repeated after earlier same-day quota exhaustion. Organic/AI click recovery and qualified lead impact remain unverified.
+- [Phase 201 sanitized evidence](evidence/phase-verification-reports/organic-traffic-growth-phase-201-2026-12-26.md)
+
+### Verification — Phase 200 (26 December 2026): Commercial keyword CTR recovery and homepage search intent
 
 - Reviewed impression-sorted commercial queries and exact query-to-page overlap. The homepage dominated the selected property-development query with first-page-range position and weak click capture; no harmful cannibalization was established.
 - Published title and description revisions that cover projects, services, investment and land joint ventures; updated two existing Elementor text widgets with official DLD project verification and an internal development-services pathway.
