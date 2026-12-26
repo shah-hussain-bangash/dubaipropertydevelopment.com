@@ -25,7 +25,14 @@
 
 [Executive case study and 30/60/90-day operating plan](CASE-STUDY.md) · [Phase 95 before/after public verification](evidence/phase-verification-reports/phase-95-advanced-performance-experiment-2026-12-21.md) · [Phase 99 measurement methodology](evidence/phase-verification-reports/organic-traffic-growth-phase-99-2026-12-21.md)
 
-### Latest verification — Phase 207 (26 December 2026): Independent editorial authority and backlink opportunities
+### Latest verification — Phase 208 (26 December 2026): Commercial investment ranking recovery
+
+- Rechecked matched investment-query performance and exact query-to-page distribution; identified deteriorating rankings and overlapping intent without assuming harmful cannibalization.
+- Published paired desktop/mobile practical property comparison and enquiry-preparation guidance, replacing selected unsupported conclusions and adding contextual yield and investment links.
+- Verified all four revised live content widgets, responsive text matching, internal links and retained metadata/canonical. Further keyword-only and promotional claims remain for review; ranking, CTR, GEO/AEO citation and conversion uplift remain unverified.
+- [Phase 208 sanitized evidence](evidence/phase-verification-reports/organic-traffic-growth-phase-208-2026-12-26.md)
+
+### Verification — Phase 207 (26 December 2026): Independent editorial authority and backlink opportunities
 
 - Reverified two existing public contextual references and destination pages; reviewed previous editorial responses and recent unanswered pitches.
 - Qualified PropTech UAE and Built Environment ME for evidence-led editorial inquiries, checked for prior outreach and independently confirmed two unsent private drafts.
