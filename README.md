@@ -5,7 +5,7 @@
 
 > **Business challenge:** A large Dubai real estate website has meaningful search visibility, but low click capture and substantial indexation exclusions. The goal is to grow qualified organic traffic and enquiries by diagnosing ranking, crawl/index coverage, page intent, content quality, authority and conversion measurement — not simply generating more articles or chasing an SEO score.
 
-**Last verified:** 24 December 2026 (Dubai). This is a live production SEO case study. Evidence is separated into measured observations, published changes, Google verification and outcomes still pending.
+**Last verified:** 26 December 2026 (Dubai). This is a live production SEO case study. Evidence is separated into measured observations, published changes, Google verification and outcomes still pending.
 
 ## Recruiter executive summary — Phase 100
 
@@ -25,7 +25,14 @@
 
 [Executive case study and 30/60/90-day operating plan](CASE-STUDY.md) · [Phase 95 before/after public verification](evidence/phase-verification-reports/phase-95-advanced-performance-experiment-2026-12-21.md) · [Phase 99 measurement methodology](evidence/phase-verification-reports/organic-traffic-growth-phase-99-2026-12-21.md)
 
-### Latest verification — Phase 198 (24 December 2026): Commercial indexing recovery and off-plan buyer guidance
+### Latest verification — Phase 199 (26 December 2026): Commercial internal linking and legacy content quality recovery
+
+- Reviewed Search Console Web landing-page performance and selected the existing indexed investment guide with weak click capture and verified legacy keyword-heavy location content.
+- Published two answer-first location comparison sections in four synchronized Elementor desktop/mobile widgets; removed a speculative appreciation forecast and incorporated contextual buyer, developer, community and yield-guide links with official Dubai Land Department references.
+- Verified the public page, existing metadata, exact Google live tested HTML and valid breadcrumb. One recrawl request was attempted; Google returned daily quota exceeded, so acceptance remains pending. Actual organic uplift is not yet established.
+- [Phase 199 sanitized evidence](evidence/phase-verification-reports/organic-traffic-growth-phase-199-2026-12-26.md)
+
+### Verification — Phase 198 (24 December 2026): Commercial indexing recovery and off-plan buyer guidance
 
 - Inspected a commercially valuable crawled-not-indexed off-plan buyer guide and confirmed the existing URL, canonical, incoming internal link and indexing eligibility.
 - Published two substantive answer-first buyer guidance sections in four synchronized Elementor desktop/mobile widgets, including official project-status guidance, contractual checks and a clearly hypothetical delay/cash-flow illustration.
