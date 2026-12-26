@@ -25,7 +25,14 @@
 
 [Executive case study and 30/60/90-day operating plan](CASE-STUDY.md) · [Phase 95 before/after public verification](evidence/phase-verification-reports/phase-95-advanced-performance-experiment-2026-12-21.md) · [Phase 99 measurement methodology](evidence/phase-verification-reports/organic-traffic-growth-phase-99-2026-12-21.md)
 
-### Latest verification — Phase 208 (26 December 2026): Commercial investment ranking recovery
+### Latest verification — Phase 209 (26 December 2026): Commercial indexing recovery
+
+- Reviewed submitted indexing exclusions and inspected the existing unindexed off-plan buying guide; prior smartphone fetch and canonical were valid, but Google reported no detected referring page and a temporary sitemap processing error.
+- Published matching contextual links from the existing investment guide in desktop and mobile widgets; independently verified the public content and preserved the official DLD reference.
+- Google live eligibility and valid breadcrumbs confirmed; the indexing request was attempted but daily quota was exhausted. Actual index inclusion, ranking, AI citation and traffic gains remain pending.
+- [Phase 209 sanitized evidence](evidence/phase-verification-reports/organic-traffic-growth-phase-209-2026-12-26.md)
+
+### Verification — Phase 208 (26 December 2026): Commercial investment ranking recovery
 
 - Rechecked matched investment-query performance and exact query-to-page distribution; identified deteriorating rankings and overlapping intent without assuming harmful cannibalization.
 - Published paired desktop/mobile practical property comparison and enquiry-preparation guidance, replacing selected unsupported conclusions and adding contextual yield and investment links.
