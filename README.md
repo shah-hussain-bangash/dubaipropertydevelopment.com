@@ -25,7 +25,14 @@
 
 [Executive case study and 30/60/90-day operating plan](CASE-STUDY.md) · [Phase 95 before/after public verification](evidence/phase-verification-reports/phase-95-advanced-performance-experiment-2026-12-21.md) · [Phase 99 measurement methodology](evidence/phase-verification-reports/organic-traffic-growth-phase-99-2026-12-21.md)
 
-### Latest verification — Phase 205 (26 December 2026): Top 50 developer shortlist traffic recovery
+### Latest verification — Phase 206 (26 December 2026): Commercial investment strategy search recovery
+
+- Compared investment-related Search Console query and landing-page performance; selected an improving but zero-click strategy guide with verified legacy content weaknesses, without assuming harmful cannibalization.
+- Published synchronized desktop/mobile investor decision guidance, risk and tax-ownership corrections, contextual investment links and enquiry qualification guidance.
+- Reloaded the live page and verified all four revised content blocks, link attributes and retained canonical and metadata. Ranking, CTR, AI citation and qualified conversion gains remain unmeasured.
+- [Phase 206 sanitized evidence](evidence/phase-verification-reports/organic-traffic-growth-phase-206-2026-12-26.md)
+
+### Verification — Phase 205 (26 December 2026): Top 50 developer shortlist traffic recovery
 
 - Verified page-specific organic visibility, CTR and commercial-query losses using an exact Search Console landing-page filter.
 - Replaced duplicated keyword-heavy sustainability claims with matching desktop/mobile project evaluation guidance and authoritative source navigation.
