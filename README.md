@@ -25,7 +25,14 @@
 
 [Executive case study and 30/60/90-day operating plan](CASE-STUDY.md) · [Phase 95 before/after public verification](evidence/phase-verification-reports/phase-95-advanced-performance-experiment-2026-12-21.md) · [Phase 99 measurement methodology](evidence/phase-verification-reports/organic-traffic-growth-phase-99-2026-12-21.md)
 
-### Latest verification — Phase 199 (26 December 2026): Commercial internal linking and legacy content quality recovery
+### Latest verification — Phase 200 (26 December 2026): Commercial keyword CTR recovery and homepage search intent
+
+- Reviewed impression-sorted commercial queries and exact query-to-page overlap. The homepage dominated the selected property-development query with first-page-range position and weak click capture; no harmful cannibalization was established.
+- Published title and description revisions that cover projects, services, investment and land joint ventures; updated two existing Elementor text widgets with official DLD project verification and an internal development-services pathway.
+- Verified direct public metadata/content, both revised text widgets, responsive preview, enquiry form presence, the service destination and exact Google-tested HTML. Existing homepage remained indexed; Google fresh live test passed. Recrawl deferred due to earlier same-day quota exhaustion; post-change CTR and leads remain unverified.
+- [Phase 200 sanitized evidence](evidence/phase-verification-reports/organic-traffic-growth-phase-200-2026-12-26.md)
+
+### Verification — Phase 199 (26 December 2026): Commercial internal linking and legacy content quality recovery
 
 - Reviewed Search Console Web landing-page performance and selected the existing indexed investment guide with weak click capture and verified legacy keyword-heavy location content.
 - Published two answer-first location comparison sections in four synchronized Elementor desktop/mobile widgets; removed a speculative appreciation forecast and incorporated contextual buyer, developer, community and yield-guide links with official Dubai Land Department references.
