@@ -25,7 +25,14 @@
 
 [Executive case study and 30/60/90-day operating plan](CASE-STUDY.md) · [Phase 95 before/after public verification](evidence/phase-verification-reports/phase-95-advanced-performance-experiment-2026-12-21.md) · [Phase 99 measurement methodology](evidence/phase-verification-reports/organic-traffic-growth-phase-99-2026-12-21.md)
 
-### Latest verification — Phase 209 (26 December 2026): Commercial indexing recovery
+### Latest verification — Phase 210 (26 December 2026): Legacy keyword-only content cleanup
+
+- Audited the existing off-plan buyer guide and removed 12 keyword-only text widgets (120 phrases) and 13 associated redundant headings.
+- Published and reloaded the live article; confirmed all 25 obsolete widgets absent, all 18 substantive desktop/mobile text widgets and link destinations unchanged, and the page title, canonical and index/follow directives retained.
+- Separate promotional ROI figures remain unsubstantiated and unedited pending a scoped source review. Actual index inclusion, rankings, organic traffic, AI citations and qualified conversions remain unverified.
+- [Phase 210 sanitized evidence](evidence/phase-verification-reports/organic-traffic-growth-phase-210-2026-12-26.md)
+
+### Verification — Phase 209 (26 December 2026): Commercial indexing recovery
 
 - Reviewed submitted indexing exclusions and inspected the existing unindexed off-plan buying guide; prior smartphone fetch and canonical were valid, but Google reported no detected referring page and a temporary sitemap processing error.
 - Published matching contextual links from the existing investment guide in desktop and mobile widgets; independently verified the public content and preserved the official DLD reference.
