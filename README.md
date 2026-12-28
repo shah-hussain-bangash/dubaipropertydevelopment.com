@@ -25,7 +25,14 @@
 
 [Executive case study and 30/60/90-day operating plan](CASE-STUDY.md) · [Phase 95 before/after public verification](evidence/phase-verification-reports/phase-95-advanced-performance-experiment-2026-12-21.md) · [Phase 99 measurement methodology](evidence/phase-verification-reports/organic-traffic-growth-phase-99-2026-12-21.md)
 
-### Latest verification — Phase 229 (28 December 2026): Commercial Google crawl recovery and indexing queue
+### Latest verification — Phase 230 (28 December 2026): Commercial excluded page quality and crawl verification
+
+- Submitted coverage remains 188/285 indexed (25 December report; no post-request inclusion claim). Selected the project-collaboration page from the 69 crawled-not-indexed submitted examples.
+- Confirmed exact page remains excluded despite self-canonical and successful stored crawl; fresh 1:14 PM live test passed with valid breadcrumb and sitemap membership verified.
+- Rendered article showed repetitive commercial phrasing and insufficiently substantiated promotional statements; prepared neutral partner-role and feasibility copy. WordPress login screen blocked editor access; no production edit or indexing request made.
+- [Phase 230 sanitized evidence and editorial proposal](evidence/phase-verification-reports/organic-traffic-growth-phase-230-2026-12-28.md)
+
+### Verification — Phase 229 (28 December 2026): Commercial Google crawl recovery and indexing queue
 
 - Submitted sitemap index and three children remain successful (285 discovered URLs); directly verified off-plan, services and high-ROI entries in page-sitemap1.xml.
 - Retested homepage, off-plan and services URLs after morning 5xx failures; all three fresh Google live tests passed at 12:56 PM. Both excluded commercial pages received accepted priority crawl requests; homepage already indexed and not resubmitted.
