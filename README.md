@@ -30,6 +30,7 @@
 - Correct exact-domain Search Console property accessed; three fresh smartphone live inspections reproduced 5xx errors: homepage 10:33:38 AM, off-plan buying guide 10:34:31 AM, development services guide 10:35:15 AM (Dubai). All permitted crawling; none fetched successfully.
 - The homepage remains indexed historically; both commercial URLs remain excluded. No successful crawl or indexing request, production correction or traffic uplift verified.
 - Cloudflare returned a sign-in screen and hosting diagnostic logs were unavailable. No speculative configuration changes were made; authenticated origin diagnostics and evidence-backed recovery remain the P0 priority.
+- Additional same-day retest: homepage 10:34:02 AM, off-plan buying guide 10:35:07 AM, and development services guide 10:35:45 AM (Dubai), all 5xx with crawl allowed. Cloudflare login and hosting diagnostics remain blocked; direct public navigation timed out. No recovery or indexing request claimed.
 - [Phase 215 sanitized evidence](evidence/phase-verification-reports/organic-traffic-growth-phase-215-2026-12-28.md)
 
 ### Verification — Phase 214 (28 December 2026): Google crawl failures and origin reliability
