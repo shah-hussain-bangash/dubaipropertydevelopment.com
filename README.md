@@ -25,7 +25,14 @@
 
 [Executive case study and 30/60/90-day operating plan](CASE-STUDY.md) · [Phase 95 before/after public verification](evidence/phase-verification-reports/phase-95-advanced-performance-experiment-2026-12-21.md) · [Phase 99 measurement methodology](evidence/phase-verification-reports/organic-traffic-growth-phase-99-2026-12-21.md)
 
-### Latest verification — Phase 224 (28 December 2026): Source-backed first-home buyer GEO/AEO recovery
+### Latest verification — Phase 225 (28 December 2026): Commercial enquiry and qualified lead recovery
+
+- Reused Phase 217 search demand baseline, separating page metrics from exact query metrics. Retrieved development-investment guide shows an incomplete CTA heading and generic return-focused copy; prior practical checklist and existing advisor link should be preserved.
+- Traced the advisor link to the existing contact destination, which returned a verification challenge on direct retrieval. Prepared a scoped CTA replacement, intent-specific routing plan and qualified-lead measurement/QA contract, preserving Phase 122 form and Phase 74 tracking safeguards.
+- No live edit, form test, GA4 receipt, CRM delivery, conversion gain or fresh Google crawl verified.
+- [Phase 225 sanitized evidence and CTA proposal](evidence/phase-verification-reports/organic-traffic-growth-phase-225-2026-12-28.md)
+
+### Verification — Phase 224 (28 December 2026): Source-backed first-home buyer GEO/AEO recovery
 
 - Audited the retrieved first-time buyer guide and identified an extensive keyword-only section, inconsistent introductory representations and a missing substantive answer to the official DLD first-home programme eligibility question.
 - Verified DLD's four eligibility conditions, conditional benefits and application route; prepared a replacement section, practical due-diligence checklist, qualified enquiry CTA and repeatable AI citation evaluation plan.
