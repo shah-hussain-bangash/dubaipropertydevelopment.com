@@ -25,7 +25,14 @@
 
 [Executive case study and 30/60/90-day operating plan](CASE-STUDY.md) · [Phase 95 before/after public verification](evidence/phase-verification-reports/phase-95-advanced-performance-experiment-2026-12-21.md) · [Phase 99 measurement methodology](evidence/phase-verification-reports/organic-traffic-growth-phase-99-2026-12-21.md)
 
-### Latest verification — Phase 212 (28 December 2026): Editorial authority opportunities
+### Latest verification — Phase 213 (28 December 2026): Commercial indexing and host availability
+
+- Restored exact-domain Search Console access, verified improved aggregate submitted-page coverage and successful parent/child sitemap processing; URL-specific discovery warnings persist.
+- Inspected two previously optimized commercial URLs. Both remain crawled but unindexed and failed fresh Google smartphone live tests with server errors. Historical host report identifies past connectivity problems; root cause not established.
+- No speculative sitemap, cache, DNS or WordPress edits; indexing controls disabled. Restore reliable origin response and revalidate links, URL eligibility and crawl requests before claiming recovery.
+- [Phase 213 sanitized evidence](evidence/phase-verification-reports/organic-traffic-growth-phase-213-2026-12-28.md)
+
+### Verification — Phase 212 (28 December 2026): Editorial authority opportunities
 
 - Rechecked two existing contextual citation sources, recent outreach threads and pending drafts; one destination retrieval remains unresolved. Avoided duplicate approaches and paid ranking links.
 - Screened Prop Finder UAE contributor guidance and topical coverage; prepared and independently matched a single unsent evidence-led editorial inquiry with transparent affiliation. A real consenting author and fact-checking are required before manuscript submission.
