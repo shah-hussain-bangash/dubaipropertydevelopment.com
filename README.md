@@ -25,7 +25,14 @@
 
 [Executive case study and 30/60/90-day operating plan](CASE-STUDY.md) · [Phase 95 before/after public verification](evidence/phase-verification-reports/phase-95-advanced-performance-experiment-2026-12-21.md) · [Phase 99 measurement methodology](evidence/phase-verification-reports/organic-traffic-growth-phase-99-2026-12-21.md)
 
-### Latest verification — Phase 232 (28 December 2026): Investment partnership ranking recovery
+### Latest verification — Phase 233 (28 December 2026): Commercial keyword and homepage CTR recovery
+
+- Screened 100 highest-impression GSC queries; six relevant zero-click opportunities total 1,554 impressions (29 Nov–26 Dec). Three development queries total 714 impressions.
+- Exact query property development Dubai: 278 impressions, zero clicks; homepage accounts for 254, position 2.8. Homepage previous period: 193 impressions, one click, position 3.8. UAE 233 impressions, zero clicks, position 2.8.
+- Public homepage and differentiated off-plan/development comparison page rendered with relevant metadata and self-canonicals. No speculative rewrite or redirect. WordPress signed out; controlled snippet proposal documented, not published.
+- [Phase 233 sanitized evidence and CTR recovery proposal](evidence/phase-verification-reports/organic-traffic-growth-phase-233-2026-12-28.md)
+
+### Verification — Phase 232 (28 December 2026): Investment partnership ranking recovery
 
 - Exact query investment partnership: 32 impressions, 0 clicks, 0% CTR, position 31.2 (29 November–26 December). Main page 28 impressions; Dubai South page 4.
 - Main URL indexed, self-canonical, stored smartphone fetch successful. Fresh live test result unavailable after browser reset.
