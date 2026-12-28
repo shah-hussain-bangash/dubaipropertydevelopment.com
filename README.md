@@ -25,7 +25,14 @@
 
 [Executive case study and 30/60/90-day operating plan](CASE-STUDY.md) · [Phase 95 before/after public verification](evidence/phase-verification-reports/phase-95-advanced-performance-experiment-2026-12-21.md) · [Phase 99 measurement methodology](evidence/phase-verification-reports/organic-traffic-growth-phase-99-2026-12-21.md)
 
-### Latest verification — Phase 227 (28 December 2026): Fresh commercial search demand and rental-property content gap
+### Latest verification — Phase 228 (28 December 2026): High-ROI query mapping and Google crawl eligibility
+
+- Exact query “high roi property dubai” declined from 42 to 28 impressions and position 39.7 to 69.3 (9–15 vs 16–22 December); main high-ROI guide received all 28 latest reported page impressions. No active harmful overlap established for this exact query.
+- Google index inspection confirmed indexed status, successful Dec 24 crawl and matching selected canonical; discovery reports temporary sitemap warning. Fresh Dec 28 12:52 PM live test passed with one valid breadcrumb, verified existing title, description and canonical.
+- Fresh public content contains substantive net-yield and risk guidance; preserve existing metadata and avoid speculative consolidation. Optional downside comparison prepared, not deployed. No new indexing request, ranking uplift or sitewide hosting recovery claimed.
+- [Phase 228 sanitized evidence](evidence/phase-verification-reports/organic-traffic-growth-phase-228-2026-12-28.md)
+
+### Verification — Phase 227 (28 December 2026): Fresh commercial search demand and rental-property content gap
 
 - Restored exact-property Search Console access: how-to guide impressions 1,108 → 2,380 (Dec 11–17 vs Dec 18–24); high-ROI guide 1,350 → 422 (Dec 9–15 vs Dec 16–22). Both zero clicks and worsening average positions; windows differ and cannot establish causation.
 - How-to page query “buying rental property in dubai” grew from 12 to 42 impressions. Compared competing tenanted-property guides and official DLD services, preserving the already published lease, yield and contextual link guidance.
