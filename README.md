@@ -25,7 +25,14 @@
 
 [Executive case study and 30/60/90-day operating plan](CASE-STUDY.md) · [Phase 95 before/after public verification](evidence/phase-verification-reports/phase-95-advanced-performance-experiment-2026-12-21.md) · [Phase 99 measurement methodology](evidence/phase-verification-reports/organic-traffic-growth-phase-99-2026-12-21.md)
 
-### Latest verification — Phase 234 (28 December 2026): Page-one agency directory CTR recovery
+### Latest verification — Phase 235 (28 December 2026): Commercial development keyword and B2B crawl recovery
+
+- Exact query Dubai real estate development: 115 → 240 impressions, zero clicks both periods, position 17.0 → 14.7. Homepage 80 → 216 impressions; dedicated B2B services 23 → 0 impressions for exact query only.
+- B2B page indexed, self-canonical; fresh Google smartphone fetch successful at 2:22 PM; public content, existing enquiry form and contact destination verified. Existing relevant metadata retained.
+- Linked comprehensive services page remains crawled, not indexed after Phase 229 request; stored Dec 27 crawl successful, public navigation timed out. No new indexing request or speculative production update.
+- [Phase 235 sanitized evidence and follow-up](evidence/phase-verification-reports/organic-traffic-growth-phase-235-2026-12-28.md)
+
+### Verification — Phase 234 (28 December 2026): Page-one agency directory CTR recovery
 
 - Exact query top real estate companies in Dubai: impressions 296 → 558, average position 17.7 → 9.2, zero clicks in both 28-day periods. Main agency directory 552 latest impressions, position 8.5.
 - Main directory indexed, self-canonical, fresh Google smartphone live test successful at 2:15 PM Dubai. Browser navigation timed out twice; full editorial content not verified.
