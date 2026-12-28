@@ -25,7 +25,14 @@
 
 [Executive case study and 30/60/90-day operating plan](CASE-STUDY.md) · [Phase 95 before/after public verification](evidence/phase-verification-reports/phase-95-advanced-performance-experiment-2026-12-21.md) · [Phase 99 measurement methodology](evidence/phase-verification-reports/organic-traffic-growth-phase-99-2026-12-21.md)
 
-### Latest verification — Phase 213 (28 December 2026): Commercial indexing and host availability
+### Latest verification — Phase 214 (28 December 2026): Google crawl failures and origin reliability
+
+- Fresh Google live tests reproduced 5xx errors on two commercial pages and an indexed homepage control; crawl permission remained enabled. This identifies a broader availability risk, not a confirmed server root cause or homepage deindexing.
+- WordPress admin retry timed out; Cloudflare authentication and hosting resource/error logs were unavailable. No speculative cache, DNS, firewall or plugin changes; no indexing request accepted.
+- Documented a scoped origin-log correlation and recovery runbook. Successful Google fetches, publication and organic recovery remain pending.
+- [Phase 214 sanitized evidence](evidence/phase-verification-reports/organic-traffic-growth-phase-214-2026-12-28.md)
+
+### Verification — Phase 213 (28 December 2026): Commercial indexing and host availability
 
 - Restored exact-domain Search Console access, verified improved aggregate submitted-page coverage and successful parent/child sitemap processing; URL-specific discovery warnings persist.
 - Inspected two previously optimized commercial URLs. Both remain crawled but unindexed and failed fresh Google smartphone live tests with server errors. Historical host report identifies past connectivity problems; root cause not established.
