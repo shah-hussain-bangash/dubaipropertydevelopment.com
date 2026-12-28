@@ -25,7 +25,14 @@
 
 [Executive case study and 30/60/90-day operating plan](CASE-STUDY.md) · [Phase 95 before/after public verification](evidence/phase-verification-reports/phase-95-advanced-performance-experiment-2026-12-21.md) · [Phase 99 measurement methodology](evidence/phase-verification-reports/organic-traffic-growth-phase-99-2026-12-21.md)
 
-### Latest verification — Phase 220 (28 December 2026): Commercial discovery and retrieval obstruction
+### Latest verification — Phase 222 (28 December 2026): Agency CTR and competing-intent diagnostic
+
+- Retained Phase 217 exact query baseline (558 impressions, zero clicks, average position 9.2); primary Top 10 page already received substantive, Google-tested improvements in Phases 141 and 151.
+- Benchmarked public comparison resources and official broker directory; found a developer/agency mismatch and stale-count review opportunity in a search-retrieved secondary agency-directory snapshot. Prepared conditional copy and natural link candidate; no strong evidence of cannibalization.
+- Phase 221 skipped at owner's direction; origin/access issue unresolved. No fresh query metrics, production edit, ranking gain or traffic gain claimed.
+- [Phase 222 competitor and secondary-page evidence](evidence/phase-verification-reports/organic-traffic-growth-phase-222-2026-12-28.md)
+
+### Verification — Phase 220 (28 December 2026): Commercial discovery and retrieval obstruction
 
 - Fresh public retrieval returned verification interstitials on the developer directory, Top 50 guide and off-plan guide; services page retrieval also failed. No HTTP status subtype, security-rule cause or relationship to Google 5xx established.
 - Reviewed historically published contextual links in Phases 129, 148, 149 and directory safeguards in Phase 143; prepared four conditional contextual-link candidates with duplicate checks and verification/rollback gates.
