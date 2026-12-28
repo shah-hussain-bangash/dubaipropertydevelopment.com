@@ -25,7 +25,14 @@
 
 [Executive case study and 30/60/90-day operating plan](CASE-STUDY.md) · [Phase 95 before/after public verification](evidence/phase-verification-reports/phase-95-advanced-performance-experiment-2026-12-21.md) · [Phase 99 measurement methodology](evidence/phase-verification-reports/organic-traffic-growth-phase-99-2026-12-21.md)
 
-### Latest verification — Phase 231 (28 December 2026): Partnership and collaboration search intent
+### Latest verification — Phase 232 (28 December 2026): Investment partnership ranking recovery
+
+- Exact query investment partnership: 32 impressions, 0 clicks, 0% CTR, position 31.2 (29 November–26 December). Main page 28 impressions; Dubai South page 4.
+- Main URL indexed, self-canonical, stored smartphone fetch successful. Fresh live test result unavailable after browser reset.
+- Live page shows keyword repetition, tax framing and projected ROI promotion. Scoped title, description, opening, intent differentiation and qualified CTA prepared; WordPress edit navigation timed out. No publication or ranking improvement claimed.
+- [Phase 232 sanitized evidence and correction proposal](evidence/phase-verification-reports/organic-traffic-growth-phase-232-2026-12-28.md)
+
+### Verification — Phase 231 (28 December 2026): Partnership and collaboration search intent
 
 - Fresh 28-day Web query-contains reports (Nov 29–Dec 26): partnership 36 impressions, zero clicks, avg position 30.4; collaboration one impression, zero clicks, avg position 19.
 - Investment partnership guide received 29 of 36 partnership-group page impressions; preserve citywide investor intent distinct from B2B project coordination, Dubai South feasibility and broker onboarding. No harmful exact-query cannibalization established.
