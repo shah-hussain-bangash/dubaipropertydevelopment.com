@@ -25,7 +25,14 @@
 
 [Executive case study and 30/60/90-day operating plan](CASE-STUDY.md) · [Phase 95 before/after public verification](evidence/phase-verification-reports/phase-95-advanced-performance-experiment-2026-12-21.md) · [Phase 99 measurement methodology](evidence/phase-verification-reports/organic-traffic-growth-phase-99-2026-12-21.md)
 
-### Latest verification — Phase 226 (28 December 2026): B2B commercial long-tail expansion
+### Latest verification — Phase 227 (28 December 2026): Fresh commercial search demand and rental-property content gap
+
+- Restored exact-property Search Console access: how-to guide impressions 1,108 → 2,380 (Dec 11–17 vs Dec 18–24); high-ROI guide 1,350 → 422 (Dec 9–15 vs Dec 16–22). Both zero clicks and worsening average positions; windows differ and cannot establish causation.
+- How-to page query “buying rental property in dubai” grew from 12 to 42 impressions. Compared competing tenanted-property guides and official DLD services, preserving the already published lease, yield and contextual link guidance.
+- Prepared a differentiated occupied-versus-vacant property comparison and transfer-document checklist. No live edit, new crawl recovery, ranking or lead gain verified.
+- [Phase 227 sanitized evidence and content proposal](evidence/phase-verification-reports/organic-traffic-growth-phase-227-2026-12-28.md)
+
+### Verification — Phase 226 (28 December 2026): B2B commercial long-tail expansion
 
 - Compared two public JV listing resources with the existing Dubai South partnership guide and identified a plot-level planning and feasibility content gap. Existing citywide JV and location-specific intent assignments preserved.
 - Added six non-duplicate editorial keyword candidates to the existing [keyword map](keywords/keyword-mapping.csv) across three existing pages; no unverified keyword volume, ranking, available inventory or commercial terms claimed.
