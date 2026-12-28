@@ -36,3 +36,15 @@ The browser's separate attempt to navigate to the public homepage timed out befo
 ## Evidence integrity
 
 No private account identifiers, origin IPs, secrets or private logs are published. The prior phase provides the baseline; present observations were independently obtained through the Search Console live UI. The unresolved status is intentional, not a claim of server remediation.
+
+## Additional independent retest — same day
+
+A subsequent session again restored the exact Search Console property and repeated all three Google smartphone live inspections:
+
+| URL path | Google crawl time (Dubai) | Result |
+|---|---|---|
+| / | 10:34:02 AM | Failed: Server error (5xx) |
+| /buy-off-plan-property-dubai/ | 10:35:07 AM | Failed: Server error (5xx) |
+| /comprehensive-property-development-services/ | 10:35:45 AM | Failed: Server error (5xx) |
+
+Crawling permitted on all three; indexing permission N/A, tested-page view and indexing requests unavailable. Homepage historical index entry retained. Fresh Cloudflare navigation again redirected to sign-in, no authenticated hosting panel visible, and a bounded public homepage navigation timed out. This remains an access blocker, not a confirmed origin diagnosis. No production settings changed and no indexing request was submitted. No successful Google fetch or recovery claimed.
