@@ -25,7 +25,14 @@
 
 [Executive case study and 30/60/90-day operating plan](CASE-STUDY.md) · [Phase 95 before/after public verification](evidence/phase-verification-reports/phase-95-advanced-performance-experiment-2026-12-21.md) · [Phase 99 measurement methodology](evidence/phase-verification-reports/organic-traffic-growth-phase-99-2026-12-21.md)
 
-### Latest verification — Phase 233 (28 December 2026): Commercial keyword and homepage CTR recovery
+### Latest verification — Phase 234 (28 December 2026): Page-one agency directory CTR recovery
+
+- Exact query top real estate companies in Dubai: impressions 296 → 558, average position 17.7 → 9.2, zero clicks in both 28-day periods. Main agency directory 552 latest impressions, position 8.5.
+- Main directory indexed, self-canonical, fresh Google smartphone live test successful at 2:15 PM Dubai. Browser navigation timed out twice; full editorial content not verified.
+- Tested metadata relevant; preserve until a specific snippet weakness is evidenced. No production changes or new indexing requests; no sustained server recovery or organic click gain claimed.
+- [Phase 234 sanitized evidence and follow-up](evidence/phase-verification-reports/organic-traffic-growth-phase-234-2026-12-28.md)
+
+### Verification — Phase 233 (28 December 2026): Commercial keyword and homepage CTR recovery
 
 - Screened 100 highest-impression GSC queries; six relevant zero-click opportunities total 1,554 impressions (29 Nov–26 Dec). Three development queries total 714 impressions.
 - Exact query property development Dubai: 278 impressions, zero clicks; homepage accounts for 254, position 2.8. Homepage previous period: 193 impressions, one click, position 3.8. UAE 233 impressions, zero clicks, position 2.8.
