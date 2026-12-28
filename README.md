@@ -25,7 +25,14 @@
 
 [Executive case study and 30/60/90-day operating plan](CASE-STUDY.md) · [Phase 95 before/after public verification](evidence/phase-verification-reports/phase-95-advanced-performance-experiment-2026-12-21.md) · [Phase 99 measurement methodology](evidence/phase-verification-reports/organic-traffic-growth-phase-99-2026-12-21.md)
 
-### Latest verification — Phase 230 (28 December 2026): Commercial excluded page quality and crawl verification
+### Latest verification — Phase 231 (28 December 2026): Partnership and collaboration search intent
+
+- Fresh 28-day Web query-contains reports (Nov 29–Dec 26): partnership 36 impressions, zero clicks, avg position 30.4; collaboration one impression, zero clicks, avg position 19.
+- Investment partnership guide received 29 of 36 partnership-group page impressions; preserve citywide investor intent distinct from B2B project coordination, Dubai South feasibility and broker onboarding. No harmful exact-query cannibalization established.
+- WordPress remains signed out. Retained Phase 230 scoped editorial proposal and prepared conditional contextual-link sequence. No production edit, new indexing request or traffic gain claimed.
+- [Phase 231 sanitized evidence and intent map](evidence/phase-verification-reports/organic-traffic-growth-phase-231-2026-12-28.md)
+
+### Verification — Phase 230 (28 December 2026): Commercial excluded page quality and crawl verification
 
 - Submitted coverage remains 188/285 indexed (25 December report; no post-request inclusion claim). Selected the project-collaboration page from the 69 crawled-not-indexed submitted examples.
 - Confirmed exact page remains excluded despite self-canonical and successful stored crawl; fresh 1:14 PM live test passed with valid breadcrumb and sitemap membership verified.
