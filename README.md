@@ -25,7 +25,14 @@
 
 [Executive case study and 30/60/90-day operating plan](CASE-STUDY.md) · [Phase 95 before/after public verification](evidence/phase-verification-reports/phase-95-advanced-performance-experiment-2026-12-21.md) · [Phase 99 measurement methodology](evidence/phase-verification-reports/organic-traffic-growth-phase-99-2026-12-21.md)
 
-### Latest verification — Phase 228 (28 December 2026): High-ROI query mapping and Google crawl eligibility
+### Latest verification — Phase 229 (28 December 2026): Commercial Google crawl recovery and indexing queue
+
+- Submitted sitemap index and three children remain successful (285 discovered URLs); directly verified off-plan, services and high-ROI entries in page-sitemap1.xml.
+- Retested homepage, off-plan and services URLs after morning 5xx failures; all three fresh Google live tests passed at 12:56 PM. Both excluded commercial pages received accepted priority crawl requests; homepage already indexed and not resubmitted.
+- No hosting or WordPress configuration changes; point-in-time crawl recovery verified, sustained reliability and underlying cause not established. Actual new index inclusion, ranking and lead results pending.
+- [Phase 229 sanitized evidence](evidence/phase-verification-reports/organic-traffic-growth-phase-229-2026-12-28.md)
+
+### Verification — Phase 228 (28 December 2026): High-ROI query mapping and Google crawl eligibility
 
 - Exact query “high roi property dubai” declined from 42 to 28 impressions and position 39.7 to 69.3 (9–15 vs 16–22 December); main high-ROI guide received all 28 latest reported page impressions. No active harmful overlap established for this exact query.
 - Google index inspection confirmed indexed status, successful Dec 24 crawl and matching selected canonical; discovery reports temporary sitemap warning. Fresh Dec 28 12:52 PM live test passed with one valid breadcrumb, verified existing title, description and canonical.
