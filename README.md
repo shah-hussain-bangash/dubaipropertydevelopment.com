@@ -25,7 +25,14 @@
 
 [Executive case study and 30/60/90-day operating plan](CASE-STUDY.md) · [Phase 95 before/after public verification](evidence/phase-verification-reports/phase-95-advanced-performance-experiment-2026-12-21.md) · [Phase 99 measurement methodology](evidence/phase-verification-reports/organic-traffic-growth-phase-99-2026-12-21.md)
 
-### Latest verification — Phase 215 (28 December 2026): Critical hosting recovery gate
+### Latest verification — Phase 217 (28 December 2026): Commercial organic recovery diagnostic
+
+- Matched last-28-day versus prior-28-day Search Console comparison: clicks 197 → 99, rounded impressions 42.3K → 62K, rounded CTR 0.5% → 0.2%, average position 37.2 → 41.5. Calendar dates were not independently confirmed because the chart date label was invalid.
+- Developer shortlist and complete directory lost 53 clicks combined. Exact first-page-average commercial companies query mapped to the existing Top 10 agency guide: 552 impressions, average position 8.5, zero clicks; no strong cannibalization proof.
+- Production remediation remains blocked by Phase 215–216 server availability. No SEO content or infrastructure change, new indexing, traffic uplift or conversion improvement claimed.
+- [Phase 217 sanitized evidence](evidence/phase-verification-reports/organic-traffic-growth-phase-217-2026-12-28.md)
+
+### Verification — Phase 215 (28 December 2026): Critical hosting recovery gate
 
 - Correct exact-domain Search Console property accessed; three fresh smartphone live inspections reproduced 5xx errors: homepage 10:33:38 AM, off-plan buying guide 10:34:31 AM, development services guide 10:35:15 AM (Dubai). All permitted crawling; none fetched successfully.
 - The homepage remains indexed historically; both commercial URLs remain excluded. No successful crawl or indexing request, production correction or traffic uplift verified.
