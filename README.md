@@ -25,7 +25,14 @@
 
 [Executive case study and 30/60/90-day operating plan](CASE-STUDY.md) · [Phase 95 before/after public verification](evidence/phase-verification-reports/phase-95-advanced-performance-experiment-2026-12-21.md) · [Phase 99 measurement methodology](evidence/phase-verification-reports/organic-traffic-growth-phase-99-2026-12-21.md)
 
-### Latest verification — Phase 217 (28 December 2026): Commercial organic recovery diagnostic
+### Latest verification — Phase 218 (28 December 2026): Commercial investment search-intent diagnostic
+
+- Carried forward the Phase 217 investment query baseline: 1,394 combined impressions and one click; two declining ranking variants require recovery. No fresh Search Console data was available.
+- Identified public search-retrieved investment, risk, ROI, analysis, partnership and market pages; documented scope differentiation, repeated-keyphrase issues and claims needing source verification. Publicly retrieved snapshots are not live publication or canonical verification.
+- Exact query-to-page/canonical validation and controlled production changes remain gated by browser/hosting access and reliable Google fetches. No speculative consolidation, redirects, indexing gains or traffic improvements claimed.
+- [Phase 218 sanitized evidence](evidence/phase-verification-reports/organic-traffic-growth-phase-218-2026-12-28.md)
+
+### Verification — Phase 217 (28 December 2026): Commercial organic recovery diagnostic
 
 - Matched last-28-day versus prior-28-day Search Console comparison: clicks 197 → 99, rounded impressions 42.3K → 62K, rounded CTR 0.5% → 0.2%, average position 37.2 → 41.5. Calendar dates were not independently confirmed because the chart date label was invalid.
 - Developer shortlist and complete directory lost 53 clicks combined. Exact first-page-average commercial companies query mapped to the existing Top 10 agency guide: 552 impressions, average position 8.5, zero clicks; no strong cannibalization proof.
