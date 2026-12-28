@@ -25,7 +25,14 @@
 
 [Executive case study and 30/60/90-day operating plan](CASE-STUDY.md) · [Phase 95 before/after public verification](evidence/phase-verification-reports/phase-95-advanced-performance-experiment-2026-12-21.md) · [Phase 99 measurement methodology](evidence/phase-verification-reports/organic-traffic-growth-phase-99-2026-12-21.md)
 
-### Latest verification — Phase 218 (28 December 2026): Commercial investment search-intent diagnostic
+### Latest verification — Phase 219 (28 December 2026): Investment credibility editorial patch
+
+- Audited historical public snapshots of the high-ROI investment guide and investment analysis page; identified repetitive copy, insufficiently documented numerical claims, and overconfident promotional language. Current production text requires re-verification.
+- Prepared scoped replacement copy covering gross versus net yield with clearly hypothetical arithmetic, source-linked market analysis, due diligence, development partnership risk, and a qualified enquiry CTA; verified DLD data and Google search quality references.
+- WordPress and origin access remain unavailable. The patch is not deployed; no fresh Google eligibility, indexing, organic recovery or conversion gains claimed.
+- [Phase 219 content patch and evidence](evidence/phase-verification-reports/organic-traffic-growth-phase-219-2026-12-28.md)
+
+### Verification — Phase 218 (28 December 2026): Commercial investment search-intent diagnostic
 
 - Carried forward the Phase 217 investment query baseline: 1,394 combined impressions and one click; two declining ranking variants require recovery. No fresh Search Console data was available.
 - Identified public search-retrieved investment, risk, ROI, analysis, partnership and market pages; documented scope differentiation, repeated-keyphrase issues and claims needing source verification. Publicly retrieved snapshots are not live publication or canonical verification.
