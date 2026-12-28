@@ -25,7 +25,14 @@
 
 [Executive case study and 30/60/90-day operating plan](CASE-STUDY.md) · [Phase 95 before/after public verification](evidence/phase-verification-reports/phase-95-advanced-performance-experiment-2026-12-21.md) · [Phase 99 measurement methodology](evidence/phase-verification-reports/organic-traffic-growth-phase-99-2026-12-21.md)
 
-### Latest verification — Phase 225 (28 December 2026): Commercial enquiry and qualified lead recovery
+### Latest verification — Phase 226 (28 December 2026): B2B commercial long-tail expansion
+
+- Compared two public JV listing resources with the existing Dubai South partnership guide and identified a plot-level planning and feasibility content gap. Existing citywide JV and location-specific intent assignments preserved.
+- Added six non-duplicate editorial keyword candidates to the existing [keyword map](keywords/keyword-mapping.csv) across three existing pages; no unverified keyword volume, ranking, available inventory or commercial terms claimed.
+- Prepared a source-backed plot feasibility section with a clearly illustrative GFA comparison, and validation/measurement gates. No production deployment, fresh Google crawl, search uplift or qualified lead outcomes verified.
+- [Phase 226 sanitized evidence and editorial proposal](evidence/phase-verification-reports/organic-traffic-growth-phase-226-2026-12-28.md)
+
+### Verification — Phase 225 (28 December 2026): Commercial enquiry and qualified lead recovery
 
 - Reused Phase 217 search demand baseline, separating page metrics from exact query metrics. Retrieved development-investment guide shows an incomplete CTA heading and generic return-focused copy; prior practical checklist and existing advisor link should be preserved.
 - Traced the advisor link to the existing contact destination, which returned a verification challenge on direct retrieval. Prepared a scoped CTA replacement, intent-specific routing plan and qualified-lead measurement/QA contract, preserving Phase 122 form and Phase 74 tracking safeguards.
