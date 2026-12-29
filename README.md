@@ -6,7 +6,7 @@
 
 > **Business challenge:** Improve qualified organic discovery and enquiries on an established Dubai real-estate website with weak click capture, indexing exclusions, overlapping search intent and mobile performance constraints.
 
-**Evidence through 29 December 2026 · Phase 258 · Dubai, UAE**
+**Evidence through 29 December 2026 · Phase 259 · Dubai, UAE**
 
 ## Executive results at a glance
 
@@ -14,7 +14,15 @@
 
 [Engineering results](#before-vs-after--verified-production-improvements) · [Search proof](#current-organic-traffic--how-we-are-improving-it) · [Implementation timeline](#implementation-timeline) · [Tools and ownership](#tools-and-contribution) · [Evidence](#evidence-and-deliverables)
 
-## Latest SEO work — Phase 258
+## Latest SEO work — Phase 259
+
+**Local contractor search and construction B2B:** Eight selected zero-click queries generated 876 impressions; “contractor near me” generated 272 impressions, average position 7.8 (all UAE, desktop, attributed to contractor directory). Published two exact content-only updates to guarded Phase 254 rendering snippet: local project-location answer and differentiated project/B2B enquiry preparation. Retained 43 listings and enquiry links; desktop directory filter verified, direct B2B form verified, inline click-through inconclusive; mobile not retested. Google live inspection 4:12 PM Dubai passed, revised answer and B2B href seen in Google-tested HTML, priority crawl accepted. No measured post-change traffic or lead uplift.
+
+![Phase 259 contractor search baseline and verified implementation](evidence/portfolio/phase-259-local-contractor.svg)
+
+[Phase 259 verification](evidence/phase-verification-reports/organic-traffic-growth-phase-259-2026-12-29.md) · [Deployed scoped PHP evidence and rollback reference](evidence/implementation/phase-259-contractor-guide.php)
+
+### Previous implementation — Phase 258
 
 **International investor and agency discovery:** Exact 28-day investor-agency query: 74 impressions, position 4.9, zero clicks; 73 impressions attributed to the Top 10 agency guide. Published two scoped HTML fragments: answer-first overseas buyer comparison guidance and differentiated investor/agency enquiry pathways. Ten agency links retained; mobile preview and fresh production confirmed; new agency CTA reached the International-capable registration form. Google live test 3:59 PM Dubai passed, both revised fragments and CTA hrefs verified in tested HTML, priority crawl accepted. No measured post-change ranking, traffic, AI citation or lead uplift.
 
