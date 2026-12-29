@@ -6,7 +6,7 @@
 
 > **Business challenge:** Improve qualified organic discovery and enquiries on an established Dubai real-estate website with weak click capture, indexing exclusions, overlapping search intent and mobile performance constraints.
 
-**Evidence through 29 December 2026 · Phase 259 · Dubai, UAE**
+**Evidence through 29 December 2026 · Phase 260 · Dubai, UAE**
 
 ## Executive results at a glance
 
@@ -14,7 +14,15 @@
 
 [Engineering results](#before-vs-after--verified-production-improvements) · [Search proof](#current-organic-traffic--how-we-are-improving-it) · [Implementation timeline](#implementation-timeline) · [Tools and ownership](#tools-and-contribution) · [Evidence](#evidence-and-deliverables)
 
-## Latest SEO work — Phase 259
+## Latest SEO work — Phase 260
+
+**UAE developer search and B2B opportunity:** Seven selected zero-click queries produced 3,474 impressions; exact “property developers in UAE” 479 impressions, average position 39.6, with 342 page impressions on the complete Dubai developer directory. Published one scoped HTML widget replacement clarifying UAE versus Dubai coverage and adding project/B2B enquiry preparation and links. All 2,023 entries preserved; desktop/mobile previews, fresh production search/reset and direct form destinations verified. Google live inspection 4:24 PM Dubai passed; both answer headings and both CTA hrefs confirmed in tested HTML, priority crawl accepted. No measured post-change traffic or lead uplift.
+
+![Phase 260 UAE developer keyword baseline and verified implementation](evidence/portfolio/phase-260-uae-developer-keywords.svg)
+
+[Phase 260 verification](evidence/phase-verification-reports/organic-traffic-growth-phase-260-2026-12-29.md) · [Exact scoped Elementor input and rollback](evidence/implementation/phase-260-developer-directory-elementor-content.json)
+
+### Previous implementation — Phase 259
 
 **Local contractor search and construction B2B:** Eight selected zero-click queries generated 876 impressions; “contractor near me” generated 272 impressions, average position 7.8 (all UAE, desktop, attributed to contractor directory). Published two exact content-only updates to guarded Phase 254 rendering snippet: local project-location answer and differentiated project/B2B enquiry preparation. Retained 43 listings and enquiry links; desktop directory filter verified, direct B2B form verified, inline click-through inconclusive; mobile not retested. Google live inspection 4:12 PM Dubai passed, revised answer and B2B href seen in Google-tested HTML, priority crawl accepted. No measured post-change traffic or lead uplift.
 
