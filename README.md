@@ -25,7 +25,15 @@
 
 [Executive case study and 30/60/90-day operating plan](CASE-STUDY.md) · [Phase 95 before/after public verification](evidence/phase-verification-reports/phase-95-advanced-performance-experiment-2026-12-21.md) · [Phase 99 measurement methodology](evidence/phase-verification-reports/organic-traffic-growth-phase-99-2026-12-21.md)
 
-### Latest verification — Phase 240 (29 December 2026): Developer directory intent differentiation
+### Latest verification — Phase 241 (29 December 2026): Contractor directory commercial recovery
+
+- Contractor directory: 15 → 11 clicks, 2,033 → 2,892 impressions, average position 28.2 → 31.1. High-impression contracting/construction searches produce zero clicks.
+- Live review confirmed 43 companies, weak H1, unsupported blanket regulatory claims and no visible official registration link. Official Dubai Municipality resource identified and scoped correction prepared.
+- Stored Google indexing and canonical confirmed; fresh live Google smartphone fetch passed at 10:43 AM.
+- WordPress sign-in required; production publication blocked. No changes, indexing request or traffic uplift claimed.
+- [Phase 241 sanitized verification report and prepared correction](evidence/phase-verification-reports/organic-traffic-growth-phase-241-2026-12-29.md)
+
+### Verification — Phase 240 (29 December 2026): Developer directory intent differentiation
 
 - Live legacy Next Top 20 URL resolves to the existing Top 20 directory; all 20 shortlist profiles also appear in Top 50. Both active pages retain distinct buyer guidance and cross-links.
 - Both active pages in current page sitemap; legacy URL absent from both current page sitemaps. No legacy link detected on the two active directories.
