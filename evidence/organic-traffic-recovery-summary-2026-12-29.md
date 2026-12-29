@@ -1,6 +1,6 @@
 # Organic search improvement and recovery — executive evidence
 **Website:** DubaiPropertyDevelopment.com  
-**Verified through:** 29 December 2026 (Dubai), Phase 245.  
+**Verified through:** 29 December 2026 (Dubai), Phase 246.  
 **Purpose:** Portfolio-ready distinction between verified SEO implementation, search visibility, traffic and conversion outcomes.
 
 ## Search performance (matched 28-day Web search windows)
@@ -64,9 +64,13 @@ No single defensible percentage measures complete SEO. Phase numbers are work pa
 
 The exact query “top real estate companies in Dubai” rose from 344 to 526 impressions (+52.9%) and average position 16.0 → 10.5, with zero clicks in both matched periods. Existing Top 10 agency guide accounted for 520/526 impressions (98.9%); material cannibalization was not established for this query. Broad agency/company intent should be preserved rather than narrowing the title to overseas buyers only. WordPress login blocked production edits; no click or conversion uplift claimed. [Report](phase-verification-reports/organic-traffic-growth-phase-245-2026-12-29.md) · [Actual comparison screenshot](screenshots/gsc-phase-245-commercial-query-2026-12-29.jpg).
 
+## Phase 246 verified production implementation — 29 December 2026
+
+WordPress access was restored and the agency guide's Rank Math title changed from “Top Real Estate Companies in Dubai | 10 Agencies” to “Top Real Estate Companies in Dubai: 10 Agencies to Compare”. Description, URL, article and canonical preserved. Page save confirmed; fresh Google smartphone test passed at 12:24:48 PM; Google-tested HTML confirmed new title, unchanged description, robots directive and canonical; one indexing request accepted. Direct public browser navigation timed out, not evidence of origin error. Actual post-change clicks, rankings, search snippet, AI citations and qualified enquiries remain unverified. [Phase 246 report](phase-verification-reports/organic-traffic-growth-phase-246-2026-12-29.md) · [Google-tested title](screenshots/gsc-phase-246-tested-title-2026-12-29.jpg) · [Google indexing request](screenshots/gsc-phase-246-indexing-request-2026-12-29.jpg).
+
 ## Latest export evidence and recovery priorities
 Weekly clicks 41 → 27 → 14 → 13 across the latest 28 days. 39 zero-click queries averaging positions 1–10, 64 at 11–20, 132/160 exported page rows with zero clicks. These exported sample counts do not represent every query.
-1. Restore authenticated WordPress access and deploy verified pending commercial corrections.
+1. Continue scoped commercial corrections with authenticated WordPress access restored in Phase 246; verify each published change and its outcomes.
 2. Recover Top 50 and A–Z directory losses; map relevant near-page-one query intent, preserve validated canonicals and content.
 3. Improve broad investment and agency pages, relevant UAE and desktop search coverage.
 4. Follow index inclusion, genuine organic click/CTR/rank change, validated enquiries and independent authority. No rankings, lead counts, or guaranteed gains claimed.

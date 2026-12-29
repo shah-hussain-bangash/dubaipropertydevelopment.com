@@ -6,7 +6,7 @@
 
 > **Business challenge:** Improve qualified organic discovery and enquiries on an established Dubai real-estate website with weak click capture, indexing exclusions, overlapping search intent and mobile performance constraints.
 
-**Evidence through 29 December 2026 · Phase 245 · Dubai, UAE**
+**Evidence through 29 December 2026 · Phase 246 · Dubai, UAE**
 
 ## Executive results at a glance
 
@@ -14,7 +14,13 @@
 
 [Engineering results](#before-vs-after--verified-production-improvements) · [Search proof](#current-organic-traffic--how-we-are-improving-it) · [Implementation timeline](#implementation-timeline) · [Tools and ownership](#tools-and-contribution) · [Evidence](#evidence-and-deliverables)
 
-## Latest SEO work — Phase 245
+## Latest SEO work — Phase 246
+
+**Production implementation:** WordPress access restored; one title-only SEO test published on the Top 10 agency guide. Before: “Top Real Estate Companies in Dubai | 10 Agencies”. After: “Top Real Estate Companies in Dubai: 10 Agencies to Compare”. Existing description, URL and article preserved. Fresh Google smartphone live test passed at 12:24 PM, and Google-tested HTML confirmed the updated title, unchanged description, index/follow and self-canonical. Google accepted a priority crawl request; actual search snippet, CTR and conversion uplift remain unverified.
+
+[Phase 246 actual publication and verification](evidence/phase-verification-reports/organic-traffic-growth-phase-246-2026-12-29.md) · [Genuine Google-tested title proof](evidence/screenshots/gsc-phase-246-tested-title-2026-12-29.jpg) · [Accepted indexing request](evidence/screenshots/gsc-phase-246-indexing-request-2026-12-29.jpg)
+
+### Previous keyword diagnosis — Phase 245
 
 **Commercial keyword recovery:** “top real estate companies in Dubai” grew from 344 to 526 impressions (+52.9%) and average position improved from 16.0 to 10.5; clicks remained zero. The existing Top 10 agency guide captured 520/526 impressions (98.9%), so preserve its broad intent and do not create a competing URL. A narrower overseas-buyer title test was ruled out by the broader query evidence. WordPress sign-in remains required to publish a controlled change.
 
@@ -95,7 +101,7 @@ Sitemap counts compare the 14 December Google report and owner-supplied 25 Decem
 | P1 | Improve mobile LCP and valuable unindexed commercial pages | Repeated lab/field tests; Google-selected canonicals and stored indexing status |
 | P1 | Establish genuine conversion and authority outcomes | Reconciled GA4 events, qualified lead receipt and independently verified editorial links |
 
-**Status:** Pending WordPress content changes require authenticated editing access. Do not treat proposals, accepted indexing requests or a passing lab test as completed business outcomes.
+**Status:** Authenticated WordPress access was restored for Phase 246 and the scoped title test was published and Google-verified. Further content and conversion changes require case-specific verification. Do not treat proposals, accepted indexing requests or a passing lab test as completed business outcomes.
 
 ## Tools and contribution
 
