@@ -26,6 +26,40 @@ Phase 1 reported 530 clicks, 129,133 impressions, approximately 0.41% calculated
 | Directory intent and CTR | Verified current Top 20 redirect consolidation; agency question ranked near position 4.9 and relevant answer confirmed in tested HTML | No organic click uplift proven; some updates remain proposals |
 | Content and internal links | Published metadata, practical answer-first buyer guidance and contextual links documented in earlier verified implementation history | Not every proposed later edit was published; genuine conversion uplift unverified |
 
+## Before SEO work versus verified progress — problem resolution register
+
+The original audit on 17 December recorded generic homepage messaging, overlapping search intent, weak click capture, crawl/index exclusions and unresolved performance and tracking questions. Its historical 90-day Google baseline (16 September–15 December) was 538 clicks, 130,005 impressions, approximately 0.414% calculated CTR and position 35.7. The next day's Phase 1 snapshot used a shifted 90-day window (530 clicks, 129,133 impressions). Neither is a matched 28-day traffic comparison. Most of the later work was performed after the latest search comparison window had already begun; no causal uplift is demonstrated.
+
+| Measurable SEO/technical outcome | Before | Verified after | Change and scope |
+|---|---:|---:|---|
+| Homepage mobile Lighthouse score (Phase 95 lab) | 35 | 63 | +28 points (+80% relative); not an overall SEO score |
+| Homepage CLS (same dated lab comparison) | 0.778 | 0.000 | 100% reduction in measured layout shift |
+| Homepage TBT (Phase 95 lab) | 220 ms | 50 ms | 77.3% lower |
+| Hero audited resource (Phases 170–171) | 771,170 bytes | 549,446 bytes | 28.75% smaller |
+| Estimated initial unused JS (Phases 171–172) | 787 KiB | 266 KiB | 66.2% lower |
+| Mobile LCP (Phases 171–172 lab) | 9.491 s | 7.308 s | 23.0% lower; still poor |
+| Fresh Google crawl tests for same three URLs (Phases 214/229) | 0/3 passed | 3/3 passed | Point-in-time recovery; no proven host correction |
+| Submitted sitemap pages indexed (Phase 18 versus Phase 213 figures supplied by site owner) | 184/289 (63.67%) | 188/285 (65.96%) | +4 indexed, +2.29 percentage points; denominator changed |
+| Submitted sitemap pages excluded (same snapshots) | 105 | 97 | 8 fewer; counts include legitimate exclusions |
+
+Index coverage snapshots are the Google report dated 14 December (Phase 18, verified 18 December) and the owner-supplied 25 December report (Phase 213, verified 28 December). Phase 213 also recorded 188 indexed versus 182 at Phase 209, an improvement of 6. Aggregate count changes do not identify which pages entered or left Google's index, or prove implementation caused them. Do not compare sitemap-filtered counts with all-known-URL counts from the original audit.
+
+### Problems addressed, actual fixes and outstanding verification
+
+| Problem before | Verified implementation or recovery | Remaining work |
+|---|---|---|
+| Generic or outdated titles and weak search snippets | Homepage, developer directories, contractor/agency and investment guides: targeted title/description and intent improvements. Phase 100 recorded 27 unique landing-page metadata URLs verified in delivered HTML and Google tests. | Measure actual CTR and protect broad versus specific query intent. |
+| Keyword-only text, repetitive headings and low-value FAQs | Phase 16 replaced 120 keyword-only paragraphs with 12 genuine responsive FAQs; Phase 92 removed another documented block of 120 standalone phrases; Phase 210 removed 12 keyword-only widgets containing 120 phrases and 13 associated headings from an off-plan guide. | Continue factual/claim review and recheck actual indexing; counts are scoped to each phase. |
+| Weak internal discovery and competing page intent | Published contextual links, differentiated A–Z developer lookup from curated shortlists and investment guides; confirmed legacy Top 20 route resolves to current guide (Phase 240). | Verify Google's stored canonical has consolidated and inspect page-level intent overlap. |
+| Utility URLs in submitted XML and legacy taxonomy paths | Targeted sitemap exclusions in Phases 19–20; four exact legacy feature archive 301 rules in Phase 104; rules and hits verified. | Raw HTTP chain verification for Phase 104 and remaining redirect/canonical exclusions. |
+| Google crawl failures | Phase 229 verified fresh successful tests for homepage, off-plan and comprehensive services after Phase 214's 3/3 failures; accepted two new priority crawl requests. | Establish origin root cause and stable access; verify index inclusion. |
+| Slow mobile rendering and layout movement | Phase 95 mobile decorative-light stabilization; Phase 171 smaller hero and matching preload; Phase 172 deferred chatbot loader; Phases 176–177 scoped decorative-rendering and font-loading changes. | Improve LCP and server response; repeat lab tests and obtain real-user field data. |
+| Weak AEO/GEO content and trust signals | Published direct answers, original investment illustrations, buyer checklists and references to official sources; responsive rendering conflict corrected and Google-tested in Phase 188. | Measure AI feature visibility/citations and factual completeness; no AI traffic uplift claimed. |
+| Analytics and enquiry event routing | Phase 164 corrected active success-only listener to approved primary GA4 destination and verified live code and labelled synthetic success. | Confirm actual GA4 receipt, lead mailbox/CRM delivery and organic attribution. |
+| Limited independent authority | Approved editorial pitches sent and verified (13 documented through Phase 146). | Establish actual earned links, publisher responses and referral traffic; no earned link gain claimed. |
+
+No single defensible percentage measures complete SEO. Phase numbers are work packages, not a count of issues fixed or a percentage complete. Search visibility increased, but matched-period traffic still declined; improving CTR, rankings, indexing and validated enquiries is the next measurable objective. Pending WordPress edits are not counted as resolved issues.
+
 ## Latest export evidence and recovery priorities
 Weekly clicks 41 → 27 → 14 → 13 across the latest 28 days. 39 zero-click queries averaging positions 1–10, 64 at 11–20, 132/160 exported page rows with zero clicks. These exported sample counts do not represent every query.
 1. Restore authenticated WordPress access and deploy verified pending commercial corrections.
