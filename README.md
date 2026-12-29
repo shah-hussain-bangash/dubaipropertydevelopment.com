@@ -8,6 +8,12 @@
 
 **Evidence through 29 December 2026 · Phase 244 · Dubai, UAE**
 
+## Executive results at a glance
+
+![Executive evidence snapshot: Phase 95 Lighthouse 35 to 63; impressions +46.9%; Google live fetches 0/3 to 3/3; organic clicks −49.7%.](evidence/portfolio/executive-evidence-snapshot.svg)
+
+[Engineering results](#before-vs-after--verified-production-improvements) · [Search proof](#current-organic-traffic--how-we-are-improving-it) · [Implementation timeline](#implementation-timeline) · [Tools and ownership](#tools-and-contribution) · [Evidence](#evidence-and-deliverables)
+
 ## Before vs after — verified production improvements
 
 ![Technical SEO before and after: mobile Lighthouse score 35 to 63, layout shift 0.778 to 0.000, total blocking time 220 to 50 ms; hero 28.75% smaller, estimated unused initial JavaScript 66.2% lower and mobile LCP 23% lower in separate dated tests.](evidence/portfolio/technical-seo-results.svg)
@@ -20,11 +26,23 @@
 
 ![Matched Google Search Console 28-day dashboard: impressions 42,825 to 62,900, clicks 189 to 95, CTR 0.441% to 0.151%, average position 37.0 to 41.9. Weekly clicks 41, 27, 14, 13.](evidence/portfolio/organic-search-dashboard.svg)
 
+**Original Google Search Console evidence — captured 29 December 2026**
+
+![Actual cropped Google Search Console comparison cards: 95 vs 189 clicks, 62.9K vs 42.8K impressions, rounded 0.2% vs 0.4% CTR, 41.9 vs 37 average position.](evidence/screenshots/gsc-28-day-comparison-2026-12-29.jpg)
+
+This is the genuine comparison interface, cropped to aggregate metrics only. Google rounds the displayed CTR; the dashboard above calculates it from exact totals. The screenshot compares the two 28-day periods shown in the evidence report; it is not an original capture from the earlier period.
+
 **Search outcome:** +46.9% impressions but −49.7% organic Google clicks. The growth in visibility has not yet converted into organic click growth. These equal 28-day windows are observations, not an isolated test of SEO impact. Google clicks are not GA4 sessions, unique visitors, sales or enquiries.
 
 The original audit (17 December) recorded 538 clicks, 130,005 impressions, approximately 0.414% CTR and average position 35.7 over 16 September–15 December 2026 (90 days). That longer overlapping window is historical context, not a comparable traffic-growth baseline.
 
 [Original audit and baseline](audits/initial-seo-audit.md) · [Matched search comparison — Phase 237](evidence/phase-verification-reports/organic-traffic-growth-phase-237-2026-12-29.md) · [Latest export analysis — Phase 243](evidence/phase-verification-reports/organic-traffic-growth-phase-243-2026-12-29.md)
+
+## SEO / GEO / AEO strategy architecture
+
+![Operating architecture showing diagnosis, technical SEO, on-page SEO and AEO, GEO and authority, verification and measurement, and business objectives.](evidence/portfolio/seo-geo-aeo-architecture.svg)
+
+Search-first technical and editorial decisions use Google data and public content checks. GEO/AEO work improves factual answer quality and discoverability foundations; it does not establish AI citation gains.
 
 ## Problem → implementation → verified result
 
@@ -39,6 +57,24 @@ The original audit (17 December) recorded 538 clicks, 130,005 impressions, appro
 | **Independent authority** | Approved editorial pitches sent and documented; earned backlinks, AI citations and referral gains unverified. [Outreach evidence and history](IMPLEMENTATION-HISTORY.md) |
 
 [Full initial-versus-current problem-resolution register](evidence/organic-traffic-recovery-summary-2026-12-29.md#before-seo-work-versus-verified-progress--problem-resolution-register)
+
+## Implementation timeline
+
+![Selected milestones from 17 to 29 December 2026: baseline audit, Phase 95/104 technical work, Phase 164/171/172 analytics and performance, Phase 188/210 content, Phase 214/229 crawl recovery, Phase 243/244 analysis.](evidence/portfolio/seo-implementation-timeline.svg)
+
+[Full phase-by-phase implementation history and evidence](IMPLEMENTATION-HISTORY.md). Phase labels track work packages, including investigation, implementation, rollback and blocked work; they are not a count of completed fixes.
+
+## Business impact and measurement
+
+| KPI / verification gate | Observed evidence | Outcome status |
+|---|---|---|
+| Google visibility | 42,825 → 62,900 impressions | Increased visibility; causal attribution unverified |
+| Genuine organic traffic | 189 → 95 Google clicks in matched periods | Declined; recovery required |
+| Commercial crawl access | 3/3 live fetches passed after prior failures | Verified at test time; index inclusion not proven |
+| Lead-event success routing | Published listener verified on homepage; approved labelled test returned success | GA4 receipt and qualified enquiry still unverified |
+| AI citation and earned authority | Answer-first pages, official sources, editorial pitches | No measured citation or acquired backlink gain |
+
+[GA4 routing and synthetic test evidence — Phase 164](evidence/phase-verification-reports/organic-traffic-growth-phase-164-2026-12-23.md) · [Full measurement and recovery evidence](evidence/organic-traffic-recovery-summary-2026-12-29.md)
 
 ## Next implementation priorities
 
@@ -55,6 +91,17 @@ Sitemap counts compare the 14 December Google report and owner-supplied 25 Decem
 
 **Status:** Pending WordPress content changes require authenticated editing access. Do not treat proposals, accepted indexing requests or a passing lab test as completed business outcomes.
 
+## Tools and contribution
+
+| Discipline | Tools and technologies evidenced |
+|---|---|
+| Search and indexing | Google Search Console · URL Inspection · XML sitemap analysis · Rank Math |
+| Production content and technical SEO | WordPress · Elementor · HTML · CSS · JavaScript · scoped PHP changes |
+| Performance and diagnostics | PageSpeed Insights · Lighthouse · browser developer inspection; Cloudflare investigated, not confirmed remediated |
+| Measurement and reporting | GA4 · DebugView / Realtime QA · Google Search Console CSV analysis · GitHub |
+
+**Contribution and workflow:** Site-owner-directed priorities, permissions and approval of scoped changes; AI-assisted research, analysis, implementation, verification and portfolio documentation. The dated evidence identifies published changes and tests, and distinguishes owner-supplied data, recommendations and access-blocked work. Individual authorship or solo execution is not inferred from repository ownership.
+
 ## Evidence and deliverables
 
 | Recruiter review | Link |
@@ -64,7 +111,20 @@ Sitemap counts compare the 14 December Google report and owner-supplied 25 Decem
 | All work packages, technical detail, historical visuals and verification links | [Full implementation history — Phases 1–244](IMPLEMENTATION-HISTORY.md) |
 | Historical audit and change control | [Initial audit](audits/initial-seo-audit.md) · [Technical audit](audits/technical-seo-audit.md) · [Changelog](CHANGELOG.md) |
 | Independent baseline | [Google Search Console baseline](evidence/google-search-console/baseline.md) |
+| Original Google Search Console comparison screenshot | [Captured 29 December](evidence/screenshots/gsc-28-day-comparison-2026-12-29.jpg) · [Capture context](evidence/screenshots/README.md) |
 | Original performance screenshots | [Mobile](evidence/screenshots/pagespeed-mobile-2026-12-17.jpg) · [Desktop](evidence/screenshots/pagespeed-desktop-2026-12-17.jpg) |
+| Reusable visual portfolio standard | [Portfolio style guide](PORTFOLIO-STYLE-GUIDE.md) |
+
+<details>
+<summary>Original historical PageSpeed Insights screenshots — 17 December 2026</summary>
+
+These are genuine initial audit snapshots (mobile 76, desktop 82), not the matched Phase 95 lab runs. Different Lighthouse runs and conditions must not be presented as a single controlled before/after comparison.
+
+![Historical mobile PageSpeed Insights screenshot dated 17 December 2026 showing performance 76 and no real-user data.](evidence/screenshots/pagespeed-mobile-2026-12-17.jpg)
+
+![Historical desktop PageSpeed Insights screenshot dated 17 December 2026 showing performance 82 and no real-user data.](evidence/screenshots/pagespeed-desktop-2026-12-17.jpg)
+
+</details>
 
 **Capabilities demonstrated:** Technical SEO · Search Console analysis · WordPress/Elementor · HTML/CSS/PHP change control · Lighthouse diagnostics · AEO/GEO content governance · SEO measurement and GA4 QA · Editorial outreach.
 

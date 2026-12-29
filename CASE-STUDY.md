@@ -8,7 +8,7 @@
 
 ## Latest search visibility and traffic checkpoint — 29 December 2026
 
-[Verified executive results and recovery summary](evidence/organic-traffic-recovery-summary-2026-12-29.md)
+[Verified executive results and recovery summary](evidence/organic-traffic-recovery-summary-2026-12-29.md) · [Genuine matched-period Google Search Console screenshot](evidence/screenshots/gsc-28-day-comparison-2026-12-29.jpg)
 
 | Google Web Search KPI | 2–29 Nov | 30 Nov–27 Dec | Change |
 |---|---:|---:|---:|
@@ -29,6 +29,8 @@ See the [complete problem-resolution register and evidence links](evidence/organ
 - **Site maintenance and measurement:** Targeted utility sitemap cleanup, four exact feature archive redirect rules, primary GA4 lead-listener routing correction and approved editorial outreach. End-to-end lead delivery, earned links and real conversion growth remain unverified.
 
 The original audit's 90-day search baseline below predates the later work and cannot be compared as a percentage change with the latest 28-day window. No overall SEO score is claimed. The portfolio records specific resolved implementation problems separately from remaining outcome verification.
+
+[Visual operating architecture](evidence/portfolio/seo-geo-aeo-architecture.svg) · [Selected dated implementation timeline](evidence/portfolio/seo-implementation-timeline.svg) · [Tools and contribution disclosure](README.md#tools-and-contribution)
 
 ## 1. Business problem and baseline
 
