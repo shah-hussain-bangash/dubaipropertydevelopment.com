@@ -1,6 +1,6 @@
 # Organic search improvement and recovery — executive evidence
 **Website:** DubaiPropertyDevelopment.com  
-**Verified through:** 29 December 2026 (Dubai), Phase 244.  
+**Verified through:** 29 December 2026 (Dubai), Phase 245.  
 **Purpose:** Portfolio-ready distinction between verified SEO implementation, search visibility, traffic and conversion outcomes.
 
 ## Search performance (matched 28-day Web search windows)
@@ -59,6 +59,10 @@ Index coverage snapshots are the Google report dated 14 December (Phase 18, veri
 | Limited independent authority | Approved editorial pitches sent and verified (13 documented through Phase 146). | Establish actual earned links, publisher responses and referral traffic; no earned link gain claimed. |
 
 No single defensible percentage measures complete SEO. Phase numbers are work packages, not a count of issues fixed or a percentage complete. Search visibility increased, but matched-period traffic still declined; improving CTR, rankings, indexing and validated enquiries is the next measurable objective. Pending WordPress edits are not counted as resolved issues.
+
+## Phase 245 commercial query checkpoint — 29 December 2026
+
+The exact query “top real estate companies in Dubai” rose from 344 to 526 impressions (+52.9%) and average position 16.0 → 10.5, with zero clicks in both matched periods. Existing Top 10 agency guide accounted for 520/526 impressions (98.9%); material cannibalization was not established for this query. Broad agency/company intent should be preserved rather than narrowing the title to overseas buyers only. WordPress login blocked production edits; no click or conversion uplift claimed. [Report](phase-verification-reports/organic-traffic-growth-phase-245-2026-12-29.md) · [Actual comparison screenshot](screenshots/gsc-phase-245-commercial-query-2026-12-29.jpg).
 
 ## Latest export evidence and recovery priorities
 Weekly clicks 41 → 27 → 14 → 13 across the latest 28 days. 39 zero-click queries averaging positions 1–10, 64 at 11–20, 132/160 exported page rows with zero clicks. These exported sample counts do not represent every query.

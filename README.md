@@ -6,13 +6,19 @@
 
 > **Business challenge:** Improve qualified organic discovery and enquiries on an established Dubai real-estate website with weak click capture, indexing exclusions, overlapping search intent and mobile performance constraints.
 
-**Evidence through 29 December 2026 · Phase 244 · Dubai, UAE**
+**Evidence through 29 December 2026 · Phase 245 · Dubai, UAE**
 
 ## Executive results at a glance
 
 ![Executive evidence snapshot: Phase 95 Lighthouse 35 to 63; impressions +46.9%; Google live fetches 0/3 to 3/3; organic clicks −49.7%.](evidence/portfolio/executive-evidence-snapshot.svg)
 
 [Engineering results](#before-vs-after--verified-production-improvements) · [Search proof](#current-organic-traffic--how-we-are-improving-it) · [Implementation timeline](#implementation-timeline) · [Tools and ownership](#tools-and-contribution) · [Evidence](#evidence-and-deliverables)
+
+## Latest SEO work — Phase 245
+
+**Commercial keyword recovery:** “top real estate companies in Dubai” grew from 344 to 526 impressions (+52.9%) and average position improved from 16.0 to 10.5; clicks remained zero. The existing Top 10 agency guide captured 520/526 impressions (98.9%), so preserve its broad intent and do not create a competing URL. A narrower overseas-buyer title test was ruled out by the broader query evidence. WordPress sign-in remains required to publish a controlled change.
+
+[Phase 245 verified query and landing-page report](evidence/phase-verification-reports/organic-traffic-growth-phase-245-2026-12-29.md) · [Genuine Google keyword evidence](evidence/screenshots/gsc-phase-245-commercial-query-2026-12-29.jpg)
 
 ## Before vs after — verified production improvements
 
