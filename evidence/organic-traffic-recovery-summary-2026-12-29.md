@@ -1,6 +1,6 @@
 # Organic search improvement and recovery — executive evidence
 **Website:** DubaiPropertyDevelopment.com  
-**Verified through:** 29 December 2026 (Dubai), Phase 260.  
+**Verified through:** 29 December 2026 (Dubai), Phase 261.  
 **Purpose:** Portfolio-ready distinction between verified SEO implementation, search visibility, traffic and conversion outcomes.
 
 ## Search performance (matched 28-day Web search windows)
@@ -15,6 +15,12 @@ Impressions grew substantially; clicks and average rankings declined. This is ob
 
 ## Historical baseline
 Phase 1 reported 530 clicks, 129,133 impressions, approximately 0.41% calculated CTR and average position 35.8 for 17 September–16 December 2026 (90 days). This longer, overlapping historical period is preserved; it is not compared directly against the latest 28-day period or represented as an implementation uplift.
+
+## Phase 261 — Near-page-one real estate company search
+- Exact query 526 impressions, 0 clicks, position 10.5; Top 10 agencies 520 page impressions at 9.8; two alternatives three each. No harmful cannibalization established.
+- Three scoped HTML fragment replacements: early brokerage/developer routing, local and overseas buyer and agency qualification; ten profiles retained in responsive editor previews, direct agency destination verified UAE/International choices.
+- Post-change Google live test 4:35 PM Dubai passed; all new fragments and both enquiry hrefs confirmed using Google tested HTML search. Priority crawl accepted; independent public-browser URL timed out. No measured traffic or lead uplift.
+- [Verification](phase-verification-reports/organic-traffic-growth-phase-261-2026-12-29.md) · [Editor inputs](implementation/phase-261-agency-company-intent-elementor-content.json) · [Visual evidence](portfolio/phase-261-company-keyword-attribution.svg)
 
 ## Phase 260 — UAE real estate company and developer search
 - Seven selected queries: 3,474 impressions, zero clicks. Exact “property developers in UAE” 479 impressions, position 39.6; directory 342 page impressions.

@@ -6,7 +6,7 @@
 
 > **Business challenge:** Improve qualified organic discovery and enquiries on an established Dubai real-estate website with weak click capture, indexing exclusions, overlapping search intent and mobile performance constraints.
 
-**Evidence through 29 December 2026 · Phase 260 · Dubai, UAE**
+**Evidence through 29 December 2026 · Phase 261 · Dubai, UAE**
 
 ## Executive results at a glance
 
@@ -14,7 +14,15 @@
 
 [Engineering results](#before-vs-after--verified-production-improvements) · [Search proof](#current-organic-traffic--how-we-are-improving-it) · [Implementation timeline](#implementation-timeline) · [Tools and ownership](#tools-and-contribution) · [Evidence](#evidence-and-deliverables)
 
-## Latest SEO work — Phase 260
+## Latest SEO work — Phase 261
+
+**Near-page-one real estate company search:** Exact query 526 impressions, zero clicks, position 10.5; Top 10 agency guide 520 impressions at 9.8 (98.86% of page rows), two other pages three each. No substantial harmful cannibalization established. Published three scoped HTML fragments: early brokerage/developer routing, local and overseas property qualification, and UAE/international agency partnership qualification. Ten profiles preserved in desktop/mobile previews; direct agency form options verified. Post-publication Google live test 4:35 PM Dubai passed, actual tested HTML contains all revised fragments and both lead hrefs; priority crawl accepted. Independent public browser navigation timed out; no fresh inline traversal or measured traffic/lead uplift.
+
+![Phase 261 real estate company query attribution and verified Google crawl](evidence/portfolio/phase-261-company-keyword-attribution.svg)
+
+[Phase 261 verification](evidence/phase-verification-reports/organic-traffic-growth-phase-261-2026-12-29.md) · [Exact Elementor inputs and rollback](evidence/implementation/phase-261-agency-company-intent-elementor-content.json)
+
+### Previous implementation — Phase 260
 
 **UAE developer search and B2B opportunity:** Seven selected zero-click queries produced 3,474 impressions; exact “property developers in UAE” 479 impressions, average position 39.6, with 342 page impressions on the complete Dubai developer directory. Published one scoped HTML widget replacement clarifying UAE versus Dubai coverage and adding project/B2B enquiry preparation and links. All 2,023 entries preserved; desktop/mobile previews, fresh production search/reset and direct form destinations verified. Google live inspection 4:24 PM Dubai passed; both answer headings and both CTA hrefs confirmed in tested HTML, priority crawl accepted. No measured post-change traffic or lead uplift.
 
