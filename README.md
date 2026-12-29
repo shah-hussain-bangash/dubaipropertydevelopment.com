@@ -6,7 +6,7 @@
 
 > **Business challenge:** Improve qualified organic discovery and enquiries on an established Dubai real-estate website with weak click capture, indexing exclusions, overlapping search intent and mobile performance constraints.
 
-**Evidence through 29 December 2026 · Phase 257 · Dubai, UAE**
+**Evidence through 29 December 2026 · Phase 258 · Dubai, UAE**
 
 ## Executive results at a glance
 
@@ -14,7 +14,15 @@
 
 [Engineering results](#before-vs-after--verified-production-improvements) · [Search proof](#current-organic-traffic--how-we-are-improving-it) · [Implementation timeline](#implementation-timeline) · [Tools and ownership](#tools-and-contribution) · [Evidence](#evidence-and-deliverables)
 
-## Latest SEO work — Phase 257
+## Latest SEO work — Phase 258
+
+**International investor and agency discovery:** Exact 28-day investor-agency query: 74 impressions, position 4.9, zero clicks; 73 impressions attributed to the Top 10 agency guide. Published two scoped HTML fragments: answer-first overseas buyer comparison guidance and differentiated investor/agency enquiry pathways. Ten agency links retained; mobile preview and fresh production confirmed; new agency CTA reached the International-capable registration form. Google live test 3:59 PM Dubai passed, both revised fragments and CTA hrefs verified in tested HTML, priority crawl accepted. No measured post-change ranking, traffic, AI citation or lead uplift.
+
+![Phase 258 international agency search baseline and verified dual enquiry paths](evidence/portfolio/phase-258-international-investor-agency.svg)
+
+[Phase 258 verification](evidence/phase-verification-reports/organic-traffic-growth-phase-258-2026-12-29.md) · [Actual scoped editor inputs and rollback](evidence/implementation/phase-258-international-agency-elementor-content.json)
+
+### Previous implementation — Phase 257
 
 **Page-one commercial CTR recovery:** Five selected queries showed 589 impressions with zero clicks. Dubai Top 20 query: 102 impressions, position 8.1, zero clicks; Top 50 guide 70 page impressions, Top 20 guide 12. Published one scoped Elementor HTML replacement clarifying directory intent and adding qualified enquiry guidance. All 20 profiles and enquiry controls retained; responsive preview, public content and direct form destination verified. Google live test 3:50 PM Dubai passed, priority crawl accepted; exact Google HTML and inline CTA click/filtered search behavior not verified. No measured post-change traffic/lead uplift.
 

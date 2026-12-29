@@ -1,6 +1,6 @@
 # Organic search improvement and recovery — executive evidence
 **Website:** DubaiPropertyDevelopment.com  
-**Verified through:** 29 December 2026 (Dubai), Phase 257.  
+**Verified through:** 29 December 2026 (Dubai), Phase 258.  
 **Purpose:** Portfolio-ready distinction between verified SEO implementation, search visibility, traffic and conversion outcomes.
 
 ## Search performance (matched 28-day Web search windows)
@@ -15,6 +15,12 @@ Impressions grew substantially; clicks and average rankings declined. This is ob
 
 ## Historical baseline
 Phase 1 reported 530 clicks, 129,133 impressions, approximately 0.41% calculated CTR and average position 35.8 for 17 September–16 December 2026 (90 days). This longer, overlapping historical period is preserved; it is not compared directly against the latest 28-day period or represented as an implementation uplift.
+
+## Phase 258 — International investor and agency search recovery
+- Exact 28-day query: 74 impressions, average position 4.9, zero clicks; 73 impressions mapped to Top 10 agency guide (one to broader directory).
+- Two targeted HTML fragment replacements: overseas buyer comparison guidance and differentiated investor/agency enquiry links. Ten shortlist links retained; responsive preview, public rendering and new partnership click-through to existing International-capable form confirmed.
+- Stored indexed; Google live test 3:59 PM Dubai passed; exact revised answer and both CTA hrefs confirmed in tested HTML; priority recrawl accepted. No measured traffic or lead uplift.
+- [Verification](phase-verification-reports/organic-traffic-growth-phase-258-2026-12-29.md) · [Editor inputs](implementation/phase-258-international-agency-elementor-content.json) · [Visual evidence](portfolio/phase-258-international-investor-agency.svg)
 
 ## Phase 257 — Page-one zero-click opportunity
 - Five selected 28-day queries (average position ≤10) showed 589 impressions, zero clicks. Exact “top 20 developers in dubai” query: 102 impressions, position 8.1; Top 50 page 70, Top 20 page 12 impressions (page rows can overlap).

@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-29",
+  "page": "https://dubaipropertydevelopment.com/top-10-real-estate-agencies-in-dubai/",
+  "editor": "Elementor HTML",
+  "widget_id": "33a5428",
+  "status": "Published and exact replacement fragments verified in Google tested HTML at 15:59 Dubai",
+  "replacements": [
+    {
+      "before": "<p>There is no single best real estate broker for every international buyer. Start with the ten-company shortlist above and ask each firm about recent comparable transactions in your chosen community, remote viewings, language support, ownership and registration checks, and a written breakdown of fees and payment steps. Verify the individual broker’s current credentials through Dubai Land Department before making a decision.</p>",
+      "after": "<p>International real estate investors in Dubai can start with the ten agencies listed above, then shortlist two or three that can demonstrate experience with the specific community and property type. No agency is automatically the best choice for every buyer; confirm current remote-viewing arrangements, language support, comparable transactions, brokerage fees and the named broker’s credentials before choosing.</p><p><strong>Buying from overseas?</strong> Ask for a dated property shortlist, a live or recorded viewing, a named contact for follow-up, a written cost breakdown and an explanation of the next steps. Check ownership and registration information through official sources, verify the individual broker through Dubai Land Department, and do not rely on promises of returns.</p>",
+      "expected_occurrences": 1
+    },
+    {
+      "before": "<div style=\"margin:24px 0 0;padding:20px;border:1px solid #e2e6e9;border-radius:12px;background:#f5f8fa\"><p style=\"margin:0 0 12px\"><strong>Planning a purchase or investment in Dubai?</strong> Share your preferred area, budget range and timeline with our team.</p><a href=\"/top-property-development/#enquiry\" style=\"display:inline-block;padding:12px 18px;border-radius:6px;background:#245771;color:#fff;font-weight:600;text-decoration:none;line-height:1.4\">Send a property enquiry</a></div>",
+      "after": "<div style=\"margin:24px 0 0;padding:20px;border:1px solid #e2e6e9;border-radius:12px;background:#f5f8fa\"><p style=\"margin:0 0 12px\"><strong>Planning a property purchase from overseas?</strong> Share your preferred area, property type, budget range, purchase timeframe and whether you need remote viewings or local appointments.</p><a href=\"/top-property-development/#enquiry\" style=\"display:inline-block;padding:12px 18px;border-radius:6px;background:#245771;color:#fff;font-weight:600;text-decoration:none;line-height:1.4\">Send a property enquiry</a><h3 style=\"color:#102331;margin:22px 0 10px;font-size:20px\">Representing an international real estate agency?</h3><p style=\"margin:0 0 12px\">If you have clients exploring Dubai property, share your agency location, client market, project interests and business requirements through our separate agency partnership form. Confirm the applicable partnership terms before proceeding.</p><a href=\"/real-estate-agency/#agency-registration\" style=\"display:inline-block;padding:12px 18px;border-radius:6px;background:#245771;color:#fff;font-weight:600;text-decoration:none;line-height:1.4\">Submit an agency partnership enquiry</a></div>",
+      "expected_occurrences": 1
+    }
+  ],
+  "rollback": "Replace each exact after fragment with its before fragment only if matched uniquely in the specified widget. Preserve all unrelated HTML. Preview desktop/mobile, publish and verify production and Google live fetch."
+}
