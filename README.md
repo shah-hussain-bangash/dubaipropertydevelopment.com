@@ -6,7 +6,7 @@
 
 > **Business challenge:** Improve qualified organic discovery and enquiries on an established Dubai real-estate website with weak click capture, indexing exclusions, overlapping search intent and mobile performance constraints.
 
-**Evidence through 29 December 2026 · Phase 263 · Dubai, UAE**
+**Evidence through 29 December 2026 · Phase 264 · Dubai, UAE**
 
 ## Executive results at a glance
 
@@ -14,7 +14,15 @@
 
 [Engineering results](#before-vs-after--verified-production-improvements) · [Search proof](#current-organic-traffic--how-we-are-improving-it) · [Implementation timeline](#implementation-timeline) · [Tools and ownership](#tools-and-contribution) · [Evidence](#evidence-and-deliverables)
 
-## Latest SEO work — Phase 263
+## Latest SEO work — Phase 264
+
+**Construction consultancy and management:** Filtered construction/contractor cluster 2,250 impressions, 2 clicks, 0.089% calculated CTR, position 33.1, 231 query rows. Exact contractor management services Dubai: 11 impressions, zero clicks, position 27.7; all attributed to contractor directory. Published two content-only paragraphs in existing guarded Phase 254 renderer, retaining Phase 259 guidance and match guards. Persisted source and direct B2B form destination verified. Google live 5:13 PM Dubai passed, both new paragraphs and links verified in tested HTML, priority crawl accepted. Ordinary public navigation timed out before and after; current directory count/interaction not independently reverified. No traffic or lead uplift measured.
+
+![Phase 264 contractor management keyword and Google crawl verification](evidence/portfolio/phase-264-contractor-management.svg)
+
+[Phase 264 verification](evidence/phase-verification-reports/organic-traffic-growth-phase-264-2026-12-29.md) · [Persisted page-specific PHP and rollback reference](evidence/implementation/phase-264-contractor-management-guide.php)
+
+### Previous implementation — Phase 263
 
 **Development consultancy and feasibility:** Broad filtered cluster 214 impressions, zero clicks, average position 54.1 across 34 queries. Exact lifecycle consultancy query 9 impressions, position 18.7; dedicated services article 4 impressions at position 14.0. Two existing responsive step-by-step text widgets published with consultancy scope, feasibility, project management, delivery and qualified B2B brief. Five paragraphs in each production copy, canonical and Phase 262 opening retained; B2B form anchor verified. Google live test 4:57 PM Dubai passed; full new section and exact CTA in tested HTML. Prior Phase 262 crawl request retained (no duplicate). No measured traffic or lead uplift.
 
