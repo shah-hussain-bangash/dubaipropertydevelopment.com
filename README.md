@@ -6,7 +6,7 @@
 
 > **Business challenge:** Improve qualified organic discovery and enquiries on an established Dubai real-estate website with weak click capture, indexing exclusions, overlapping search intent and mobile performance constraints.
 
-**Evidence through 29 December 2026 · Phase 254 · Dubai, UAE**
+**Evidence through 29 December 2026 · Phase 255 · Dubai, UAE**
 
 ## Executive results at a glance
 
@@ -14,7 +14,15 @@
 
 [Engineering results](#before-vs-after--verified-production-improvements) · [Search proof](#current-organic-traffic--how-we-are-improving-it) · [Implementation timeline](#implementation-timeline) · [Tools and ownership](#tools-and-contribution) · [Evidence](#evidence-and-deliverables)
 
-## Latest SEO work — Phase 254
+## Latest SEO work — Phase 255
+
+**Commercial developer keyword recovery:** Top 50 guide matched-week impressions 532 → 194 (−63.5%); clicks 5 → 0; exact target query position 3.8 → 9.4. Replaced the conflicting legacy list and two keyword-heavy sections in six responsive Elementor widgets. All 50 interactive profiles and enquiry links retained; search/reset and new project enquiry destination verified. Google live test at 3:33 PM Dubai passed, priority crawl request accepted; exact Google-tested body unavailable. No traffic/lead uplift claimed.
+
+![Phase 255 commercial keyword baseline and verified production implementation](evidence/portfolio/phase-255-top-50-recovery.svg)
+
+[Phase 255 verification](evidence/phase-verification-reports/organic-traffic-growth-phase-255-2026-12-29.md) · [Actual Elementor content inputs](evidence/implementation/phase-255-top-50-elementor-content.json)
+
+### Previous implementation — Phase 254
 
 **Verified production correction and lead pathway:** Restored contractor directory's saved practical guidance in its actual rendered output through a page-scoped, unique-match PHP correction. All 43 listing enquiry links preserved; search/reset confirmed. Five contextual links published, including two official references and a direct project enquiry CTA, verified to reach the existing form. Google live test at 3:18 PM Dubai passed; actual revised content and CTA verified in Google's tested HTML; priority crawl request accepted. No measured traffic or conversion uplift claimed.
 
