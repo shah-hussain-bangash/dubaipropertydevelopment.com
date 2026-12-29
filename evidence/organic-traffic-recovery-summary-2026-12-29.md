@@ -1,6 +1,6 @@
 # Organic search improvement and recovery — executive evidence
 **Website:** DubaiPropertyDevelopment.com  
-**Verified through:** 29 December 2026 (Dubai), Phase 249.  
+**Verified through:** 29 December 2026 (Dubai), Phase 250.  
 **Purpose:** Portfolio-ready distinction between verified SEO implementation, search visibility, traffic and conversion outcomes.
 
 ## Search performance (matched 28-day Web search windows)
@@ -15,6 +15,11 @@ Impressions grew substantially; clicks and average rankings declined. This is ob
 
 ## Historical baseline
 Phase 1 reported 530 clicks, 129,133 impressions, approximately 0.41% calculated CTR and average position 35.8 for 17 September–16 December 2026 (90 days). This longer, overlapping historical period is preserved; it is not compared directly against the latest 28-day period or represented as an implementation uplift.
+
+## Phase 250 — High-ROI query recovery diagnosis
+- Matched-week exact page impressions 1,350 → 422 (−68.7%), position 50.6 → 75.9; zero clicks both weeks. Broad-query page distribution shifted; core high-ROI query ranking also weakened.
+- Stored index status and Google live test passed; self-canonical, reciprocal links and answer-first ROI content verified. No speculative production change.
+- [Detailed evidence](phase-verification-reports/organic-traffic-growth-phase-250-2026-12-29.md)
 
 ## Phase 249 — Lead-generation recovery
 - The original Elementor HTML widget was corrected with a single verified source replacement and published.
