@@ -1,6 +1,6 @@
 # Organic search improvement and recovery — executive evidence
 **Website:** DubaiPropertyDevelopment.com  
-**Verified through:** 29 December 2026 (Dubai), Phase 253.  
+**Verified through:** 29 December 2026 (Dubai), Phase 254.  
 **Purpose:** Portfolio-ready distinction between verified SEO implementation, search visibility, traffic and conversion outcomes.
 
 ## Search performance (matched 28-day Web search windows)
@@ -15,6 +15,11 @@ Impressions grew substantially; clicks and average rankings declined. This is ob
 
 ## Historical baseline
 Phase 1 reported 530 clicks, 129,133 impressions, approximately 0.41% calculated CTR and average position 35.8 for 17 September–16 December 2026 (90 days). This longer, overlapping historical period is preserved; it is not compared directly against the latest 28-day period or represented as an implementation uplift.
+
+## Phase 254 — Contractor directory production correction
+- Page-specific guarded rendering override restored the actual guide; 43 listing enquiry links preserved, ASGC search filtered to one and reset restored 43. Five contextual links published; new enquiry CTA reached the existing form without submission.
+- 3:18 PM Dubai Google live inspection passed; exact revised guidance and CTA verified in tested HTML; priority crawl request accepted. No measured traffic, ranking or conversion uplift. Underlying custom plugin source remains unmodified.
+- [Implementation verification](phase-verification-reports/organic-traffic-growth-phase-254-2026-12-29.md) · [Actual PHP](implementation/phase-254-contractor-guide.php) · [Visual evidence summary](portfolio/phase-254-contractor-guide.svg)
 
 ## Phase 253 — Contractor directory ranking recovery
 - Exact landing page matched weeks: 969 → 443 impressions (−54.3%), 4 → 1 clicks, position 25.6 → 40.2. Exact contracting-companies query position 31.2 → 45.0, zero clicks.

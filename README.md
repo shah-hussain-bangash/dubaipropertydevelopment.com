@@ -6,7 +6,7 @@
 
 > **Business challenge:** Improve qualified organic discovery and enquiries on an established Dubai real-estate website with weak click capture, indexing exclusions, overlapping search intent and mobile performance constraints.
 
-**Evidence through 29 December 2026 · Phase 253 · Dubai, UAE**
+**Evidence through 29 December 2026 · Phase 254 · Dubai, UAE**
 
 ## Executive results at a glance
 
@@ -14,7 +14,15 @@
 
 [Engineering results](#before-vs-after--verified-production-improvements) · [Search proof](#current-organic-traffic--how-we-are-improving-it) · [Implementation timeline](#implementation-timeline) · [Tools and ownership](#tools-and-contribution) · [Evidence](#evidence-and-deliverables)
 
-## Latest SEO work — Phase 253
+## Latest SEO work — Phase 254
+
+**Verified production correction and lead pathway:** Restored contractor directory's saved practical guidance in its actual rendered output through a page-scoped, unique-match PHP correction. All 43 listing enquiry links preserved; search/reset confirmed. Five contextual links published, including two official references and a direct project enquiry CTA, verified to reach the existing form. Google live test at 3:18 PM Dubai passed; actual revised content and CTA verified in Google's tested HTML; priority crawl request accepted. No measured traffic or conversion uplift claimed.
+
+![Phase 254 verified contractor content delivery and Google crawl recovery](evidence/portfolio/phase-254-contractor-guide.svg)
+
+[Phase 254 production verification](evidence/phase-verification-reports/organic-traffic-growth-phase-254-2026-12-29.md) · [Actual implementation and rollback evidence](evidence/implementation/phase-254-contractor-guide.php)
+
+### Previous diagnosis — Phase 253
 
 **Contractor directory ranking recovery:** Matched-week impressions fell 969 → 443 (−54.3%), clicks 4 → 1, average position 25.6 → 40.2. Fresh Google live inspection passed at 3:01 PM Dubai. Saved Elementor guidance differs from the older public directory copy; the active plugin renderer requires source-backed investigation. No production edit or traffic uplift claimed.
 
