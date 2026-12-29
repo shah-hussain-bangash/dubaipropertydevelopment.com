@@ -25,7 +25,15 @@
 
 [Executive case study and 30/60/90-day operating plan](CASE-STUDY.md) · [Phase 95 before/after public verification](evidence/phase-verification-reports/phase-95-advanced-performance-experiment-2026-12-21.md) · [Phase 99 measurement methodology](evidence/phase-verification-reports/organic-traffic-growth-phase-99-2026-12-21.md)
 
-### Latest verification — Phase 239 (29 December 2026): Top 20 developer directory recovery
+### Latest verification — Phase 240 (29 December 2026): Developer directory intent differentiation
+
+- Live legacy Next Top 20 URL resolves to the existing Top 20 directory; all 20 shortlist profiles also appear in Top 50. Both active pages retain distinct buyer guidance and cross-links.
+- Both active pages in current page sitemap; legacy URL absent from both current page sitemaps. No legacy link detected on the two active directories.
+- Google's stored legacy index record still selects the old URL (13 December crawl); fresh 29 December live test at 10:18 AM passes and identifies the Top 20 declared canonical. Index consolidation pending.
+- Preserved existing redirect and content; exact redirect status code not verified. No speculative production changes or unsupported traffic uplift claims.
+- [Phase 240 sanitized verification report](evidence/phase-verification-reports/organic-traffic-growth-phase-240-2026-12-29.md)
+
+### Verification — Phase 239 (29 December 2026): Top 20 developer directory recovery
 
 - Dedicated Top 20 page: 9 → 1 clicks; 2,793 → 2,700 impressions; average ranking 36.2 → 41.9 in matched 28-day windows.
 - Exact Top 20 Dubai and UAE queries predominantly surfaced the broader Top 50 directory. Search-intent overlap verified; causal cannibalization not established.
