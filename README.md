@@ -6,7 +6,7 @@
 
 > **Business challenge:** Improve qualified organic discovery and enquiries on an established Dubai real-estate website with weak click capture, indexing exclusions, overlapping search intent and mobile performance constraints.
 
-**Evidence through 29 December 2026 · Phase 247 · Dubai, UAE**
+**Evidence through 29 December 2026 · Phase 248 · Dubai, UAE**
 
 ## Executive results at a glance
 
@@ -14,7 +14,13 @@
 
 [Engineering results](#before-vs-after--verified-production-improvements) · [Search proof](#current-organic-traffic--how-we-are-improving-it) · [Implementation timeline](#implementation-timeline) · [Tools and ownership](#tools-and-contribution) · [Evidence](#evidence-and-deliverables)
 
-## Latest SEO work — Phase 247
+## Latest SEO work — Phase 248
+
+**Rendering diagnosis:** Fresh public inspection confirmed the original contact link is inside an Elementor HTML widget (`html.default`), not merely a generic text paragraph. The Phase 247 standard editor change is not reflected publicly. The SEO title and self-canonical remain correct. WordPress admin now requires authentication; widget editing, publication and a fresh Google live test remain pending. No new traffic or leads claimed.
+
+[Phase 248 public rendering diagnosis](evidence/phase-verification-reports/organic-traffic-growth-phase-248-2026-12-29.md)
+
+### Previous implementation — Phase 247
 
 **Conversion optimization and verification:** A scoped direct enquiry CTA was saved in the WordPress agency guide, replacing the final inline contact link with a question-led invitation and a “Send a property enquiry” button linking to the existing `#enquiry` form. Editor persistence, the public destination form, responsive form geometry and a fresh successful Google live test (12:36 PM Dubai) were verified. Both the public source and Google-tested HTML still served the older link; public CTA publication is therefore **unverified**. One page-specific cache purge was attempted without confirmed resolution. No new enquiry was submitted; conversion lift is not established.
 
