@@ -6,7 +6,7 @@
 
 > **Business challenge:** Improve qualified organic discovery and enquiries on an established Dubai real-estate website with weak click capture, indexing exclusions, overlapping search intent and mobile performance constraints.
 
-**Evidence through 29 December 2026 · Phase 262 · Dubai, UAE**
+**Evidence through 29 December 2026 · Phase 263 · Dubai, UAE**
 
 ## Executive results at a glance
 
@@ -14,7 +14,15 @@
 
 [Engineering results](#before-vs-after--verified-production-improvements) · [Search proof](#current-organic-traffic--how-we-are-improving-it) · [Implementation timeline](#implementation-timeline) · [Tools and ownership](#tools-and-contribution) · [Evidence](#evidence-and-deliverables)
 
-## Latest SEO work — Phase 262
+## Latest SEO work — Phase 263
+
+**Development consultancy and feasibility:** Broad filtered cluster 214 impressions, zero clicks, average position 54.1 across 34 queries. Exact lifecycle consultancy query 9 impressions, position 18.7; dedicated services article 4 impressions at position 14.0. Two existing responsive step-by-step text widgets published with consultancy scope, feasibility, project management, delivery and qualified B2B brief. Five paragraphs in each production copy, canonical and Phase 262 opening retained; B2B form anchor verified. Google live test 4:57 PM Dubai passed; full new section and exact CTA in tested HTML. Prior Phase 262 crawl request retained (no duplicate). No measured traffic or lead uplift.
+
+![Phase 263 consultancy keyword attribution, implementation and crawl evidence](evidence/portfolio/phase-263-consultancy-feasibility.svg)
+
+[Phase 263 verification](evidence/phase-verification-reports/organic-traffic-growth-phase-263-2026-12-29.md) · [Exact Elementor inputs and rollback](evidence/implementation/phase-263-consultancy-feasibility-elementor-content.json)
+
+### Previous implementation — Phase 262
 
 **Development services search and reliability:** Broad property-development query cluster 2,380 impressions, 3 clicks, 0.126% calculated CTR, position 26.7. Exact management services query 16 impressions, zero clicks; dedicated editorial page 5 impressions at position 17.8 versus B2B page 7 at 59.7. Two responsive introductory Elementor widgets published: answer-first scope, feasibility and qualified project/B2B enquiry link. Fresh production and B2B form anchor verified; Google live test 4:48 PM Dubai passed, revised answer in tested HTML and priority crawl accepted. Agency URL retry timed out; intermittent reliability root cause unresolved. No measured traffic or lead uplift.
 
