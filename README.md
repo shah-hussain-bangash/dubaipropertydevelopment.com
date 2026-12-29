@@ -25,7 +25,15 @@
 
 [Executive case study and 30/60/90-day operating plan](CASE-STUDY.md) · [Phase 95 before/after public verification](evidence/phase-verification-reports/phase-95-advanced-performance-experiment-2026-12-21.md) · [Phase 99 measurement methodology](evidence/phase-verification-reports/organic-traffic-growth-phase-99-2026-12-21.md)
 
-### Latest verification — Phase 243 (29 December 2026): Search Console export-driven growth execution priorities
+### Latest verification — Phase 244 (29 December 2026): Page-one commercial CTR recovery
+
+- International-investor real estate agency exact query: 5 → 74 impressions, position 5.8 → 4.9, zero clicks both periods. Top 10 agency guide receives 73/74 page-level impressions.
+- Current Google-tested HTML already includes direct international investor guidance and relevant metadata. Prepared scoped metadata test, not a proven correction; preserve useful answer and broad-query intent.
+- Stored indexing and self-canonical confirmed; current page sitemap membership verified despite stored no referring sitemap; fresh Google smartphone test passed at 11:30 AM. Connected browser navigation timed out; no origin error established.
+- WordPress login required; no production edits, redundant indexing requests or traffic uplift claims.
+- [Phase 244 sanitized CTR verification evidence](evidence/phase-verification-reports/organic-traffic-growth-phase-244-2026-12-29.md)
+
+### Verification — Phase 243 (29 December 2026): Search Console export-driven growth execution priorities
 
 - Analyzed all seven user-supplied CSVs: property 95 clicks/62,900 impressions, exact CTR .151%; weekly clicks 41 → 27 → 14 → 13 as final-week impressions rose and position worsened.
 - 39 page-one-average and 64 position-11–20 zero-click queries identified; 132/160 landing-page rows zero clicks. UAE 53,839 impressions against 31 clicks; desktop CTR .11%.
