@@ -1,10 +1,23 @@
 # SEO-003 | Dubai Property Development
 ## Technical SEO, organic search recovery & conversion measurement
-**Portfolio case study · Production WordPress website · Dubai, UAE · Evidence through 21 December 2026**
+**Portfolio case study · Production WordPress website · Dubai, UAE · Evidence through 29 December 2026**
 
 [Live website](https://dubaipropertydevelopment.com/) · [Full implementation history and evidence](README.md) · [Technical audit](audits/technical-seo-audit.md) · [Change history](CHANGELOG.md)
 
 > **Executive outcome:** A structured technical and editorial recovery program was executed on a live real-estate website. Evidence supports published metadata and content changes, targeted mobile layout-shift repair and controlled search/analytics verification. Sustained organic traffic growth, field Core Web Vitals compliance, new editorial backlinks and qualified-lead uplift have not yet been demonstrated.
+
+## Latest search visibility and traffic checkpoint — 29 December 2026
+
+[Verified executive results and recovery summary](evidence/organic-traffic-recovery-summary-2026-12-29.md)
+
+| Google Web Search KPI | 2–29 Nov | 30 Nov–27 Dec | Change |
+|---|---:|---:|---:|
+| Search impressions | 42,825 | 62,900 | **+46.9%** |
+| Organic search clicks | 189 | 95 | -49.7% |
+| Calculated CTR | 0.441% | 0.151% | -0.290 percentage points |
+| Average position | 37.0 | 41.9 | 4.9 positions worse |
+
+The program has verified specific technical and editorial implementations and an observed increase in search visibility, but has not demonstrated sustained organic click or qualified enquiry growth. Phase 229 freshly verified three formerly failing live Google tests passed and two indexing requests were accepted; origin root cause, sustained reliability and actual index inclusion were not established. Phase 243 identified weekly click decline and commercial CTR priorities; Phase 244 verified an existing relevant agency answer and live eligibility. Latest pending changes require WordPress login. Earlier 90-day baseline is historical and not directly comparable to these 28-day windows.
 
 ## 1. Business problem and baseline
 
