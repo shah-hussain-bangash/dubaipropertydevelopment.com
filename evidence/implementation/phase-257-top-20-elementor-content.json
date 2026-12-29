@@ -1,0 +1,13 @@
+{
+  "page": "https://dubaipropertydevelopment.com/top-20-developers/",
+  "date": "2026-12-29",
+  "editor": "Elementor HTML",
+  "widget_id": "6a81688c",
+  "status": "Published and verified on frontend; Google live crawl passed, exact tested HTML unavailable",
+  "replacement": {
+    "before": "<p>Need a wider comparison? Use the Top 50 guide for more profiles, the A–Z directory for name-based research, or the property listings to explore individual homes.</p>",
+    "after": "<h3>Which Dubai developer directory should you use?</h3><p>Use this Top 20 shortlist when you want a focused comparison of featured Dubai developers, selected projects and available brochures. For more companies, use the Top 50 guide; for a particular company name, search the A–Z directory. None of these lists ranks developers by sales, delivery or investment returns.</p><h3>Request project-specific information</h3><p>Choose a developer profile and select Enquire for that company, or <a href=\"/top-property-development/#enquiry\">send a property enquiry</a> with your preferred area, property type, budget range and intended purchase timeframe. Ask for current availability and written project details rather than relying on brochure information alone.</p>",
+    "expected_occurrences": 1
+  },
+  "rollback": "In matching HTML widget, replace the exact after fragment with before only if it occurs once; retain all other widget source and existing renderer additions, preview, publish and verify."
+}

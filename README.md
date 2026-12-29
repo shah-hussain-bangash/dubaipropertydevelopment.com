@@ -6,7 +6,7 @@
 
 > **Business challenge:** Improve qualified organic discovery and enquiries on an established Dubai real-estate website with weak click capture, indexing exclusions, overlapping search intent and mobile performance constraints.
 
-**Evidence through 29 December 2026 · Phase 256 · Dubai, UAE**
+**Evidence through 29 December 2026 · Phase 257 · Dubai, UAE**
 
 ## Executive results at a glance
 
@@ -14,7 +14,15 @@
 
 [Engineering results](#before-vs-after--verified-production-improvements) · [Search proof](#current-organic-traffic--how-we-are-improving-it) · [Implementation timeline](#implementation-timeline) · [Tools and ownership](#tools-and-contribution) · [Evidence](#evidence-and-deliverables)
 
-## Latest SEO work — Phase 256
+## Latest SEO work — Phase 257
+
+**Page-one commercial CTR recovery:** Five selected queries showed 589 impressions with zero clicks. Dubai Top 20 query: 102 impressions, position 8.1, zero clicks; Top 50 guide 70 page impressions, Top 20 guide 12. Published one scoped Elementor HTML replacement clarifying directory intent and adding qualified enquiry guidance. All 20 profiles and enquiry controls retained; responsive preview, public content and direct form destination verified. Google live test 3:50 PM Dubai passed, priority crawl accepted; exact Google HTML and inline CTA click/filtered search behavior not verified. No measured post-change traffic/lead uplift.
+
+![Phase 257 page-one opportunities and landing-page attribution](evidence/portfolio/phase-257-page-one-recovery.svg)
+
+[Phase 257 verification](evidence/phase-verification-reports/organic-traffic-growth-phase-257-2026-12-29.md) · [Actual scoped editor input and rollback](evidence/implementation/phase-257-top-20-elementor-content.json)
+
+### Previous implementation — Phase 256
 
 **Homepage organic discovery and qualified enquiries:** Matched-week impressions 2,155 → 1,458 (−32.34%); clicks 1 → 1; average position improved 27.3 → 23.9 but key commercial queries lost positions. Published two targeted Elementor text edits: answer-first real estate development guidance and differentiated enquiry preparation. Desktop/mobile preview and fresh production output confirmed. Google live test at 3:42 PM Dubai passed; both exact changed paragraphs found in tested HTML; priority crawl request accepted. Existing form anchor resolved directly; no synthetic enquiry or measured traffic/lead uplift claimed.
 
