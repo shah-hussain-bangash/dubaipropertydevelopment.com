@@ -6,7 +6,7 @@
 
 > **Business challenge:** Improve qualified organic discovery and enquiries on an established Dubai real-estate website with weak click capture, indexing exclusions, overlapping search intent and mobile performance constraints.
 
-**Evidence through 29 December 2026 · Phase 255 · Dubai, UAE**
+**Evidence through 29 December 2026 · Phase 256 · Dubai, UAE**
 
 ## Executive results at a glance
 
@@ -14,7 +14,15 @@
 
 [Engineering results](#before-vs-after--verified-production-improvements) · [Search proof](#current-organic-traffic--how-we-are-improving-it) · [Implementation timeline](#implementation-timeline) · [Tools and ownership](#tools-and-contribution) · [Evidence](#evidence-and-deliverables)
 
-## Latest SEO work — Phase 255
+## Latest SEO work — Phase 256
+
+**Homepage organic discovery and qualified enquiries:** Matched-week impressions 2,155 → 1,458 (−32.34%); clicks 1 → 1; average position improved 27.3 → 23.9 but key commercial queries lost positions. Published two targeted Elementor text edits: answer-first real estate development guidance and differentiated enquiry preparation. Desktop/mobile preview and fresh production output confirmed. Google live test at 3:42 PM Dubai passed; both exact changed paragraphs found in tested HTML; priority crawl request accepted. Existing form anchor resolved directly; no synthetic enquiry or measured traffic/lead uplift claimed.
+
+![Phase 256 homepage baseline and verified publication](evidence/portfolio/phase-256-homepage-recovery.svg)
+
+[Phase 256 verification](evidence/phase-verification-reports/organic-traffic-growth-phase-256-2026-12-29.md) · [Actual Elementor content inputs](evidence/implementation/phase-256-homepage-elementor-content.json)
+
+### Previous implementation — Phase 255
 
 **Commercial developer keyword recovery:** Top 50 guide matched-week impressions 532 → 194 (−63.5%); clicks 5 → 0; exact target query position 3.8 → 9.4. Replaced the conflicting legacy list and two keyword-heavy sections in six responsive Elementor widgets. All 50 interactive profiles and enquiry links retained; search/reset and new project enquiry destination verified. Google live test at 3:33 PM Dubai passed, priority crawl request accepted; exact Google-tested body unavailable. No traffic/lead uplift claimed.
 

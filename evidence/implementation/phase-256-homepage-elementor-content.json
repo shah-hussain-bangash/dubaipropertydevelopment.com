@@ -1,0 +1,19 @@
+{
+  "page": "https://dubaipropertydevelopment.com/",
+  "date": "2026-12-29",
+  "editor": "Elementor text-editor.default",
+  "status": "Published; both exact changed paragraphs observed in Google tested HTML at 15:42 Asia/Dubai",
+  "rollback": "Restore the exact before input in each matching widget in Code mode, switch to Visual, verify preview, publish, and recheck public and Google fetch. Do not replace unrelated widgets.",
+  "widgets": [
+    {
+      "id": "933faa1e",
+      "before": "Own a plot in Dubai? Check land feasibility, permitted use and project costs. Explore <a href=\"/property-development-services-2/\">development services and joint venture options</a> before proposing a partnership.",
+      "after": "Real estate development in Dubai starts with land feasibility, design, approvals, construction and delivery planning. Own a plot? Explore <a href=\"/property-development-services-2/\">property development services and joint venture options</a> and <a href=\"#enquire\">discuss your plot</a> with its location, size and intended use."
+    },
+    {
+      "id": "717a232a",
+      "before": "Tell us what you’re looking for—your next home, a property investment or a development partnership.",
+      "after": "Tell us what you’re looking for: a home, property investment or development partnership. Buyers can share their preferred area and budget; landowners can share plot location, size and proposed use. Business partners can describe their services and project needs."
+    }
+  ]
+}
