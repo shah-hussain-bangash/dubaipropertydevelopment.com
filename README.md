@@ -25,7 +25,14 @@
 
 [Executive case study and 30/60/90-day operating plan](CASE-STUDY.md) · [Phase 95 before/after public verification](evidence/phase-verification-reports/phase-95-advanced-performance-experiment-2026-12-21.md) · [Phase 99 measurement methodology](evidence/phase-verification-reports/organic-traffic-growth-phase-99-2026-12-21.md)
 
-### Latest verification — Phase 236 (29 December 2026): B2B demand and comprehensive services exclusion
+### Latest verification — Phase 237 (29 December 2026): Organic click loss attribution
+
+- Top 50 directory lost 33 clicks (45 → 12); A–Z directory lost 25 (43 → 18), together 58, equivalent to 61.7% of sitewide net 94 lost clicks. Homepage lost 11, Damac brochure 10, Top 20 directory 8.
+- Exact top 50 real estate developers in Dubai query lost 25 clicks (31 → 6), CTR 15.7% → 4.8%, position 4.7 → 5.3. Main directory accounted for 24 of 25 lost clicks.
+- Live directory and stored Dec 25 Google crawl metadata match, self-canonical, indexed, 50 enquiry anchors and A–Z links present. No speculative edit, new indexing request or claimed traffic recovery; fresh live test not run.
+- [Phase 237 sanitized evidence and recovery plan](evidence/phase-verification-reports/organic-traffic-growth-phase-237-2026-12-29.md)
+
+### Verification — Phase 236 (29 December 2026): B2B demand and comprehensive services exclusion
 
 - New sitewide 28-day comparison: clicks 189 → 95, impressions 42.8K → 62.9K, position 37 → 41.9. Exact B2B services page impressions 166 → 100, no clicks, position 52.1 → 55.5.
 - Specific service queries mapped; broad development keywords lost visibility, property development expert and real estate development services show limited near-page-one opportunities.
