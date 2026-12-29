@@ -25,7 +25,15 @@
 
 [Executive case study and 30/60/90-day operating plan](CASE-STUDY.md) · [Phase 95 before/after public verification](evidence/phase-verification-reports/phase-95-advanced-performance-experiment-2026-12-21.md) · [Phase 99 measurement methodology](evidence/phase-verification-reports/organic-traffic-growth-phase-99-2026-12-21.md)
 
-### Latest verification — Phase 238 (29 December 2026): A–Z developer directory CTR recovery
+### Latest verification — Phase 239 (29 December 2026): Top 20 developer directory recovery
+
+- Dedicated Top 20 page: 9 → 1 clicks; 2,793 → 2,700 impressions; average ranking 36.2 → 41.9 in matched 28-day windows.
+- Exact Top 20 Dubai and UAE queries predominantly surfaced the broader Top 50 directory. Search-intent overlap verified; causal cannibalization not established.
+- Stored Google index and self-canonical confirmed; fresh live test passed at 9:54 AM. Existing metadata and 20-profile directory confirmed. URL-specific sitemap warning remains.
+- Preserved production page; no speculative changes or redundant indexing requests. Traffic recovery not established.
+- [Phase 239 sanitized verification report](evidence/phase-verification-reports/organic-traffic-growth-phase-239-2026-12-29.md)
+
+### Verification — Phase 238 (29 December 2026): A–Z developer directory CTR recovery
 
 - Exact directory: clicks 43 → 18 (-58.1%), impressions 9,738 → 12,119, position 46.6 → 38.9. Dubai developers list query 45 → 89 impressions, one → zero clicks, position 19.9; UAE/desktop breakdown displayed but not reconciled to page total.
 - Public search returned seven Emaar name entries and reset to full list. 2,023 static name entries verified across 26 letter groups, plus separate website links; no claim of registration status. Existing Top 50 cross-link and research guidance present.
