@@ -6,7 +6,7 @@
 
 > **Business challenge:** Improve qualified organic discovery and enquiries on an established Dubai real-estate website with weak click capture, indexing exclusions, overlapping search intent and mobile performance constraints.
 
-**Evidence through 29 December 2026 · Phase 246 · Dubai, UAE**
+**Evidence through 29 December 2026 · Phase 247 · Dubai, UAE**
 
 ## Executive results at a glance
 
@@ -14,7 +14,13 @@
 
 [Engineering results](#before-vs-after--verified-production-improvements) · [Search proof](#current-organic-traffic--how-we-are-improving-it) · [Implementation timeline](#implementation-timeline) · [Tools and ownership](#tools-and-contribution) · [Evidence](#evidence-and-deliverables)
 
-## Latest SEO work — Phase 246
+## Latest SEO work — Phase 247
+
+**Conversion optimization and verification:** A scoped direct enquiry CTA was saved in the WordPress agency guide, replacing the final inline contact link with a question-led invitation and a “Send a property enquiry” button linking to the existing `#enquiry` form. Editor persistence, the public destination form, responsive form geometry and a fresh successful Google live test (12:36 PM Dubai) were verified. Both the public source and Google-tested HTML still served the older link; public CTA publication is therefore **unverified**. One page-specific cache purge was attempted without confirmed resolution. No new enquiry was submitted; conversion lift is not established.
+
+[Phase 247 implementation and verification boundaries](evidence/phase-verification-reports/organic-traffic-growth-phase-247-2026-12-29.md) · [Actual public enquiry form (cropped, empty)](evidence/screenshots/public-enquiry-form-phase-247-2026-12-29.jpg)
+
+### Previous implementation — Phase 246
 
 **Production implementation:** WordPress access restored; one title-only SEO test published on the Top 10 agency guide. Before: “Top Real Estate Companies in Dubai | 10 Agencies”. After: “Top Real Estate Companies in Dubai: 10 Agencies to Compare”. Existing description, URL and article preserved. Fresh Google smartphone live test passed at 12:24 PM, and Google-tested HTML confirmed the updated title, unchanged description, index/follow and self-canonical. Google accepted a priority crawl request; actual search snippet, CTR and conversion uplift remain unverified.
 
@@ -22,7 +28,7 @@
 
 ### Previous keyword diagnosis — Phase 245
 
-**Commercial keyword recovery:** “top real estate companies in Dubai” grew from 344 to 526 impressions (+52.9%) and average position improved from 16.0 to 10.5; clicks remained zero. The existing Top 10 agency guide captured 520/526 impressions (98.9%), so preserve its broad intent and do not create a competing URL. A narrower overseas-buyer title test was ruled out by the broader query evidence. WordPress sign-in remains required to publish a controlled change.
+**Commercial keyword recovery:** “top real estate companies in Dubai” grew from 344 to 526 impressions (+52.9%) and average position improved from 16.0 to 10.5; clicks remained zero. The existing Top 10 agency guide captured 520/526 impressions (98.9%), so preserve its broad intent and do not create a competing URL. A narrower overseas-buyer title test was ruled out by the broader query evidence. This diagnosis preceded the Phase 246 published title test.
 
 [Phase 245 verified query and landing-page report](evidence/phase-verification-reports/organic-traffic-growth-phase-245-2026-12-29.md) · [Genuine Google keyword evidence](evidence/screenshots/gsc-phase-245-commercial-query-2026-12-29.jpg)
 
@@ -101,7 +107,7 @@ Sitemap counts compare the 14 December Google report and owner-supplied 25 Decem
 | P1 | Improve mobile LCP and valuable unindexed commercial pages | Repeated lab/field tests; Google-selected canonicals and stored indexing status |
 | P1 | Establish genuine conversion and authority outcomes | Reconciled GA4 events, qualified lead receipt and independently verified editorial links |
 
-**Status:** Authenticated WordPress access was restored for Phase 246 and the scoped title test was published and Google-verified. Further content and conversion changes require case-specific verification. Do not treat proposals, accepted indexing requests or a passing lab test as completed business outcomes.
+**Status:** Authenticated WordPress access was restored for Phase 246 and the scoped title test was published and Google-verified. Phase 247 conversion CTA was persisted in the editor but the public response remains on the older version. Resolve serving discrepancy before claiming publication; further changes require case-specific verification. Do not treat proposals, accepted indexing requests or a passing lab test as completed business outcomes.
 
 ## Tools and contribution
 

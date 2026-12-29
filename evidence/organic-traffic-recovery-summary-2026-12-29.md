@@ -1,6 +1,6 @@
 # Organic search improvement and recovery — executive evidence
 **Website:** DubaiPropertyDevelopment.com  
-**Verified through:** 29 December 2026 (Dubai), Phase 246.  
+**Verified through:** 29 December 2026 (Dubai), Phase 247.  
 **Purpose:** Portfolio-ready distinction between verified SEO implementation, search visibility, traffic and conversion outcomes.
 
 ## Search performance (matched 28-day Web search windows)
@@ -15,6 +15,12 @@ Impressions grew substantially; clicks and average rankings declined. This is ob
 
 ## Historical baseline
 Phase 1 reported 530 clicks, 129,133 impressions, approximately 0.41% calculated CTR and average position 35.8 for 17 September–16 December 2026 (90 days). This longer, overlapping historical period is preserved; it is not compared directly against the latest 28-day period or represented as an implementation uplift.
+
+## Phase 247 — Lead generation
+- WordPress saved a direct CTA to the existing public enquiry form; reload confirmed persistence.
+- Existing form validated at mobile and desktop viewport sizes without submitting an enquiry.
+- Fresh Google live inspection at 12:36 PM Dubai succeeded; public and Google-tested HTML still include the old link after a page-level cache purge attempt. Public CTA publication and traffic/conversion uplift remain unverified.
+- [Detailed phase evidence](phase-verification-reports/organic-traffic-growth-phase-247-2026-12-29.md) · [Actual public form screenshot](screenshots/public-enquiry-form-phase-247-2026-12-29.jpg)
 
 ## Verified progress
 | Workstream | Verified result | Boundary |
