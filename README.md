@@ -6,7 +6,7 @@
 
 > **Business challenge:** Improve qualified organic discovery and enquiries on an established Dubai real-estate website with weak click capture, indexing exclusions, overlapping search intent and mobile performance constraints.
 
-**Evidence through 29 December 2026 · Phase 248 · Dubai, UAE**
+**Evidence through 29 December 2026 · Phase 249 · Dubai, UAE**
 
 ## Executive results at a glance
 
@@ -14,7 +14,15 @@
 
 [Engineering results](#before-vs-after--verified-production-improvements) · [Search proof](#current-organic-traffic--how-we-are-improving-it) · [Implementation timeline](#implementation-timeline) · [Tools and ownership](#tools-and-contribution) · [Evidence](#evidence-and-deliverables)
 
-## Latest SEO work — Phase 248
+## Latest SEO work — Phase 249
+
+**Production conversion recovery:** Corrected the existing Elementor HTML widget with one scoped replacement. The new enquiry button was published, the frontend link followed successfully to the existing form, and a fresh Google live test at 2:10 PM Dubai verified the exact updated CTA and destination in tested HTML. Stored inspection also reported the page indexed. SEO title and self-canonical preserved. No synthetic lead or measurable conversion uplift claimed.
+
+![Genuine Google Search Console live crawl and tested CTA HTML, 29 December 2026](evidence/screenshots/gsc-phase-249-tested-cta-2026-12-29.jpg)
+
+[Phase 249 verified implementation and rollback](evidence/phase-verification-reports/organic-traffic-growth-phase-249-2026-12-29.md) · [Original Google proof](evidence/screenshots/gsc-phase-249-tested-cta-2026-12-29.jpg)
+
+### Previous diagnosis — Phase 248
 
 **Rendering diagnosis:** Fresh public inspection confirmed the original contact link is inside an Elementor HTML widget (`html.default`), not merely a generic text paragraph. The Phase 247 standard editor change is not reflected publicly. The SEO title and self-canonical remain correct. WordPress admin now requires authentication; widget editing, publication and a fresh Google live test remain pending. No new traffic or leads claimed.
 
@@ -113,7 +121,7 @@ Sitemap counts compare the 14 December Google report and owner-supplied 25 Decem
 | P1 | Improve mobile LCP and valuable unindexed commercial pages | Repeated lab/field tests; Google-selected canonicals and stored indexing status |
 | P1 | Establish genuine conversion and authority outcomes | Reconciled GA4 events, qualified lead receipt and independently verified editorial links |
 
-**Status:** Authenticated WordPress access was restored for Phase 246 and the scoped title test was published and Google-verified. Phase 247 conversion CTA was persisted in the editor but the public response remains on the older version. Resolve serving discrepancy before claiming publication; further changes require case-specific verification. Do not treat proposals, accepted indexing requests or a passing lab test as completed business outcomes.
+**Status:** Authenticated WordPress access was restored for Phase 246 and the scoped title test was published and Google-verified. Phase 249 resolved the Phase 247 public CTA discrepancy in the Elementor rendering source, with Google-tested HTML proof. Further changes require case-specific verification. Do not treat proposals, accepted indexing requests or a passing lab test as completed business outcomes.
 
 ## Tools and contribution
 

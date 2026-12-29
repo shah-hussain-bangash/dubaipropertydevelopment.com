@@ -1,6 +1,6 @@
 # Organic search improvement and recovery — executive evidence
 **Website:** DubaiPropertyDevelopment.com  
-**Verified through:** 29 December 2026 (Dubai), Phase 248.  
+**Verified through:** 29 December 2026 (Dubai), Phase 249.  
 **Purpose:** Portfolio-ready distinction between verified SEO implementation, search visibility, traffic and conversion outcomes.
 
 ## Search performance (matched 28-day Web search windows)
@@ -15,6 +15,12 @@ Impressions grew substantially; clicks and average rankings declined. This is ob
 
 ## Historical baseline
 Phase 1 reported 530 clicks, 129,133 impressions, approximately 0.41% calculated CTR and average position 35.8 for 17 September–16 December 2026 (90 days). This longer, overlapping historical period is preserved; it is not compared directly against the latest 28-day period or represented as an implementation uplift.
+
+## Phase 249 — Lead-generation recovery
+- The original Elementor HTML widget was corrected with a single verified source replacement and published.
+- The frontend CTA reached the existing #enquiry form. Google live inspection at 2:10 PM Dubai verified the exact CTA and destination in fetched HTML; prior stored status said indexed.
+- No synthetic enquiry, conversion or new traffic uplift claimed.
+- [Detailed evidence](phase-verification-reports/organic-traffic-growth-phase-249-2026-12-29.md) · [Original Google proof](screenshots/gsc-phase-249-tested-cta-2026-12-29.jpg)
 
 ## Phase 248 — Elementor rendering diagnosis
 - Fresh public visitor inspection located the legacy enquiry link inside an Elementor HTML widget; new CTA absent. SEO title and self-canonical unchanged.
