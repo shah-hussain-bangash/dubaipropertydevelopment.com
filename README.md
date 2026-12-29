@@ -24,6 +24,25 @@
 
 [Matched-period evidence (Phase 237)](evidence/phase-verification-reports/organic-traffic-growth-phase-237-2026-12-29.md) · [Export analysis (Phase 243)](evidence/phase-verification-reports/organic-traffic-growth-phase-243-2026-12-29.md) · [Latest verification (Phase 244)](evidence/phase-verification-reports/organic-traffic-growth-phase-244-2026-12-29.md)
 
+## SEO before vs. after — verified fixes and measurable outcomes
+
+[**Detailed problem-resolution register, baseline and evidence**](evidence/organic-traffic-recovery-summary-2026-12-29.md#before-seo-work-versus-verified-progress--problem-resolution-register)
+
+| SEO/technical problem | Before | Verified after |
+|---|---|---|
+| Mobile performance (Phase 95 lab) | 35/100 | 63/100 (+28 points, +80% relative) |
+| Layout shift (Phase 95 lab) | 0.778 | 0.000 |
+| Blocking time (Phase 95 lab) | 220 ms | 50 ms (-77.3%) |
+| Hero resource (Phase 171) | 771,170 bytes | 549,446 bytes (-28.75%) |
+| Estimated initial unused JS (Phase 172) | 787 KiB | 266 KiB (-66.2%) |
+| Mobile largest contentful paint (Phase 172 lab) | 9.491 s | 7.308 s (-23.0%; still poor) |
+| Google live crawl availability (Phases 214/229) | 0/3 passed | 3/3 passed; point-in-time recovery |
+| Submitted sitemap indexing coverage (Phase 18 → Phase 213) | 184/289 (63.67%) | 188/285 (65.96%; +2.29 percentage points) |
+
+Published work also addressed generic and stale metadata, keyword-only blocks, buyer questions, contextual linking, targeted utility sitemap exclusions, four legacy archive redirects, responsive content rendering and primary GA4 lead-event routing. Editorial outreach was verified as sent, not as earned backlinks. See the detailed register for evidence, scope and remaining verification.
+
+**Initial historical benchmark (17 December audit):** 538 Google clicks, 130,005 impressions, 0.414% calculated CTR and average position 35.7 for 16 September–15 December (90 days). This is not directly comparable with the latest 28-day figures above. Index coverage uses the 14 December and owner-supplied 25 December submitted-sitemap snapshots, not all-known-URL totals. Laboratory measurements are dated and do not prove field CWV compliance or traffic uplift. No arbitrary overall SEO completion score is assigned. The remaining business priority is genuine click growth and qualified organic enquiries.
+
 ## Recruiter executive summary — Phase 100
 
 **[Read the complete five-minute portfolio case study →](CASE-STUDY.md)**
