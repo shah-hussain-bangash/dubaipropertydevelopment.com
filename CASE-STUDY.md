@@ -19,6 +19,17 @@
 
 The program has verified specific technical and editorial implementations and an observed increase in search visibility, but has not demonstrated sustained organic click or qualified enquiry growth. Phase 229 freshly verified three formerly failing live Google tests passed and two indexing requests were accepted; origin root cause, sustained reliability and actual index inclusion were not established. Phase 243 identified weekly click decline and commercial CTR priorities; Phase 244 verified an existing relevant agency answer and live eligibility. Latest pending changes require WordPress login. Earlier 90-day baseline is historical and not directly comparable to these 28-day windows.
 
+## Before versus after: verified SEO problem resolution
+
+See the [complete problem-resolution register and evidence links](evidence/organic-traffic-recovery-summary-2026-12-29.md#before-seo-work-versus-verified-progress--problem-resolution-register).
+
+- **Technical performance:** Phase 95 lab score improved 35 → 63 (+28 points), CLS 0.778 → 0.000 and TBT 220 → 50 ms. Later targeted hero/preload changes reduced audited image size 28.75%; deferred chatbot loading cut estimated initial unused JS 66.2% (Phases 171–172). LCP remained poor, field CWV unverified.
+- **Crawl and indexing:** Three failed Google live tests became three successful tests (Phase 229). Two priority requests accepted. Historical submitted-sitemap coverage 184/289 (63.67%) → 188/285 (65.96%), using the 14 December and owner-supplied 25 December reports. Actual specific URL inclusion and sustained server reliability remain unproven.
+- **On-page, content and AEO/GEO:** Verified targeted metadata, replacement of keyword-only passages, direct buyer answers, contextual links, official references and responsive rendering fixes. No verified additional AI citations or organic click uplift.
+- **Site maintenance and measurement:** Targeted utility sitemap cleanup, four exact feature archive redirect rules, primary GA4 lead-listener routing correction and approved editorial outreach. End-to-end lead delivery, earned links and real conversion growth remain unverified.
+
+The original audit's 90-day search baseline below predates the later work and cannot be compared as a percentage change with the latest 28-day window. No overall SEO score is claimed. The portfolio records specific resolved implementation problems separately from remaining outcome verification.
+
 ## 1. Business problem and baseline
 
 A substantial inventory of Dubai real estate guides, directories and commercial pages had search visibility but weak click capture, overlapping search intent and a large Google indexation-exclusion report. The objective was to grow qualified organic enquiries through relevant content and sound technical foundations—not inflate sessions, keyword counts or audit scores.
