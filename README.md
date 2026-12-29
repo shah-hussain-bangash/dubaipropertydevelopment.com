@@ -25,7 +25,15 @@
 
 [Executive case study and 30/60/90-day operating plan](CASE-STUDY.md) · [Phase 95 before/after public verification](evidence/phase-verification-reports/phase-95-advanced-performance-experiment-2026-12-21.md) · [Phase 99 measurement methodology](evidence/phase-verification-reports/organic-traffic-growth-phase-99-2026-12-21.md)
 
-### Latest verification — Phase 241 (29 December 2026): Contractor directory commercial recovery
+### Latest verification — Phase 242 (29 December 2026): Dubai real estate investment keyword recovery
+
+- Investment query-contains filter: 3.98K → 10.9K impressions, 0 → 1 click, average ranking 51.3 → 58. Exact Dubai real estate investment query: 31 → 458 impressions, 22.5 → 47.2, zero clicks.
+- Mapped exact query across six pages. Verified three leading pages self-canonical and contextual links; broader investment article retains high-ROI headline overlap and repetitive headings.
+- Broad article indexed, current sitemap membership confirmed, fresh Google smartphone fetch passed at 11:06 AM; URL-specific sitemap warning remains in stored record.
+- Prepared scoped investment-options differentiation; WordPress login required. No production edits, redundant indexing requests or traffic uplift claims.
+- [Phase 242 sanitized verification evidence and prepared correction](evidence/phase-verification-reports/organic-traffic-growth-phase-242-2026-12-29.md)
+
+### Verification — Phase 241 (29 December 2026): Contractor directory commercial recovery
 
 - Contractor directory: 15 → 11 clicks, 2,033 → 2,892 impressions, average position 28.2 → 31.1. High-impression contracting/construction searches produce zero clicks.
 - Live review confirmed 43 companies, weak H1, unsupported blanket regulatory claims and no visible official registration link. Official Dubai Municipality resource identified and scoped correction prepared.
