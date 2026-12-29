@@ -5,7 +5,24 @@
 
 > **Business challenge:** A large Dubai real estate website has meaningful search visibility, but low click capture and substantial indexation exclusions. The goal is to grow qualified organic traffic and enquiries by diagnosing ranking, crawl/index coverage, page intent, content quality, authority and conversion measurement — not simply generating more articles or chasing an SEO score.
 
-**Last verified:** 26 December 2026 (Dubai). This is a live production SEO case study. Evidence is separated into measured observations, published changes, Google verification and outcomes still pending.
+**Last verified:** 29 December 2026 (Dubai). This is a live production SEO case study. Evidence is separated into measured observations, published changes, Google verification and outcomes still pending.
+
+## Latest SEO and organic traffic results — 29 December 2026 (Phase 244)
+
+**[Read the verified traffic improvement and recovery summary](evidence/organic-traffic-recovery-summary-2026-12-29.md)**
+
+| Matched 28-day Google Web Search KPI | 2–29 Nov 2026 | 30 Nov–27 Dec 2026 | Change |
+|---|---:|---:|---:|
+| Search impressions | 42,825 | 62,900 | **+46.9%** |
+| Organic search clicks | 189 | 95 | **-49.7%** |
+| Calculated CTR | 0.441% | 0.151% | -0.290 percentage points |
+| Average position | 37.0 | 41.9 | 4.9 positions worse |
+
+**What improved:** Search impressions grew by 20,075. Earlier verified production work included mobile Lighthouse lab performance 35 → 63 and CLS 0.778 → 0.000. On 28 December, three previously failing commercial/homepage Google live tests passed and two indexing requests were accepted; sustained server reliability and actual index inclusion were not established by those tests.
+
+**What remains:** Traffic recovery and conversion growth are not demonstrated. Latest export weekly clicks 41 → 27 → 14 → 13; priority work on page-one zero-click keywords, developer directories, investment and agency guides, and verified conversion measurement. Latest WordPress login wall limits publication of pending changes. The 90-day historical baseline below has a different, overlapping duration and is not a direct before-and-after comparison. Search clicks are not unique users or sales.
+
+[Matched-period evidence (Phase 237)](evidence/phase-verification-reports/organic-traffic-growth-phase-237-2026-12-29.md) · [Export analysis (Phase 243)](evidence/phase-verification-reports/organic-traffic-growth-phase-243-2026-12-29.md) · [Latest verification (Phase 244)](evidence/phase-verification-reports/organic-traffic-growth-phase-244-2026-12-29.md)
 
 ## Recruiter executive summary — Phase 100
 
@@ -1324,6 +1341,8 @@ No post-change traffic increase, anonymous/mobile validation or backlink gain ha
 - [Phase 58 implementation and verification evidence](evidence/phase-verification-reports/organic-traffic-growth-phase-58-2026-12-19.md) · [Phase 57 metadata evidence](evidence/phase-verification-reports/organic-traffic-growth-phase-57-2026-12-19.md)
 
 ## Current organic traffic & how we are improving it
+
+**Latest measured checkpoint:** [29 December matched-period results and implementation evidence](evidence/organic-traffic-recovery-summary-2026-12-29.md). The 90-day table immediately below is retained as the historical baseline, not the current 28-day result.
 
 ![Organic search performance and landing-page opportunities](evidence/organic-traffic-baseline-dashboard-2026-12-18.svg)
 
