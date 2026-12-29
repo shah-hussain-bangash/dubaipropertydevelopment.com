@@ -2,7 +2,7 @@
 ## Technical SEO, organic search recovery & conversion measurement
 **Portfolio case study · Production WordPress website · Dubai, UAE · Evidence through 29 December 2026**
 
-[Live website](https://dubaipropertydevelopment.com/) · [Full implementation history and evidence](README.md) · [Technical audit](audits/technical-seo-audit.md) · [Change history](CHANGELOG.md)
+[Live website](https://dubaipropertydevelopment.com/) · [Visual SEO portfolio](README.md) · [Full implementation history and evidence](IMPLEMENTATION-HISTORY.md) · [Technical audit](audits/technical-seo-audit.md) · [Change history](CHANGELOG.md)
 
 > **Executive outcome:** A structured technical and editorial recovery program was executed on a live real-estate website. Evidence supports published metadata and content changes, targeted mobile layout-shift repair and controlled search/analytics verification. Sustained organic traffic growth, field Core Web Vitals compliance, new editorial backlinks and qualified-lead uplift have not yet been demonstrated.
 
