@@ -6,7 +6,7 @@
 
 > **Business challenge:** Improve qualified organic discovery and enquiries on an established Dubai real-estate website with weak click capture, indexing exclusions, overlapping search intent and mobile performance constraints.
 
-**Evidence through 29 December 2026 · Phase 250 · Dubai, UAE**
+**Evidence through 29 December 2026 · Phase 251 · Dubai, UAE**
 
 ## Executive results at a glance
 
@@ -14,7 +14,13 @@
 
 [Engineering results](#before-vs-after--verified-production-improvements) · [Search proof](#current-organic-traffic--how-we-are-improving-it) · [Implementation timeline](#implementation-timeline) · [Tools and ownership](#tools-and-contribution) · [Evidence](#evidence-and-deliverables)
 
-## Latest SEO work — Phase 250
+## Latest SEO work — Phase 251
+
+**Production editorial SEO / GEO / AEO:** Replaced five repetitive investment-guide sections in ten responsive Elementor widgets with direct buyer questions, practical due diligence, risk-aware explanations and four contextual links per copy. Fresh frontend verification confirmed desktop/mobile text parity. Existing title, description, canonical and index/follow preserved. Stored index status: indexed; fresh Google live test at 2:36 PM Dubai passed and all five revised questions were verified in Google's tested HTML. No measured traffic uplift claimed.
+
+[Phase 251 production and Google verification](evidence/phase-verification-reports/organic-traffic-growth-phase-251-2026-12-29.md) · [Actual scoped before/after source and rollback](evidence/implementation/phase-251-scoped-elementor-content.json)
+
+### Previous diagnosis — Phase 250
 
 **Commercial keyword loss diagnosis:** The high-ROI guide declined from 1,350 to 422 impressions (−68.7%) and position 50.6 to 75.9 across matched weeks; clicks remained zero. Exact-query mapping shows broad investment visibility redistributed to general guides while specialist-query rankings also weakened. Stored index status and 2:23 PM Google live fetch passed; current answer-first ROI content was independently confirmed. Preserve the specialist intent and improve remaining broad-guide editorial quality; no speculative production edits or traffic-growth claims.
 
