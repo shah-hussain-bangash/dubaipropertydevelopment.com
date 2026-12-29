@@ -25,7 +25,14 @@
 
 [Executive case study and 30/60/90-day operating plan](CASE-STUDY.md) · [Phase 95 before/after public verification](evidence/phase-verification-reports/phase-95-advanced-performance-experiment-2026-12-21.md) · [Phase 99 measurement methodology](evidence/phase-verification-reports/organic-traffic-growth-phase-99-2026-12-21.md)
 
-### Latest verification — Phase 237 (29 December 2026): Organic click loss attribution
+### Latest verification — Phase 238 (29 December 2026): A–Z developer directory CTR recovery
+
+- Exact directory: clicks 43 → 18 (-58.1%), impressions 9,738 → 12,119, position 46.6 → 38.9. Dubai developers list query 45 → 89 impressions, one → zero clicks, position 19.9; UAE/desktop breakdown displayed but not reconciled to page total.
+- Public search returned seven Emaar name entries and reset to full list. 2,023 static name entries verified across 26 letter groups, plus separate website links; no claim of registration status. Existing Top 50 cross-link and research guidance present.
+- Google live fetch successful at 9:37 AM Dubai, indexed, self-canonical, tested metadata matches public. No speculative production edit, repeat indexing request or traffic gain claimed.
+- [Phase 238 sanitized evidence and CTR proposal](evidence/phase-verification-reports/organic-traffic-growth-phase-238-2026-12-29.md)
+
+### Verification — Phase 237 (29 December 2026): Organic click loss attribution
 
 - Top 50 directory lost 33 clicks (45 → 12); A–Z directory lost 25 (43 → 18), together 58, equivalent to 61.7% of sitewide net 94 lost clicks. Homepage lost 11, Damac brochure 10, Top 20 directory 8.
 - Exact top 50 real estate developers in Dubai query lost 25 clicks (31 → 6), CTR 15.7% → 4.8%, position 4.7 → 5.3. Main directory accounted for 24 of 25 lost clicks.
