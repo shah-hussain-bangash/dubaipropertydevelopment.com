@@ -25,7 +25,14 @@
 
 [Executive case study and 30/60/90-day operating plan](CASE-STUDY.md) · [Phase 95 before/after public verification](evidence/phase-verification-reports/phase-95-advanced-performance-experiment-2026-12-21.md) · [Phase 99 measurement methodology](evidence/phase-verification-reports/organic-traffic-growth-phase-99-2026-12-21.md)
 
-### Latest verification — Phase 235 (28 December 2026): Commercial development keyword and B2B crawl recovery
+### Latest verification — Phase 236 (29 December 2026): B2B demand and comprehensive services exclusion
+
+- New sitewide 28-day comparison: clicks 189 → 95, impressions 42.8K → 62.9K, position 37 → 41.9. Exact B2B services page impressions 166 → 100, no clicks, position 52.1 → 55.5.
+- Specific service queries mapped; broad development keywords lost visibility, property development expert and real estate development services show limited near-page-one opportunities.
+- Comprehensive services still crawled, not indexed; fresh Google smartphone fetch successful at 9:08 AM Dubai, self-canonical. Both services URLs verified in page-sitemap1.xml despite URL-level discovery warning. No speculative configuration edit or duplicate indexing request; public content navigation timed out.
+- [Phase 236 sanitized evidence and recovery proposal](evidence/phase-verification-reports/organic-traffic-growth-phase-236-2026-12-29.md)
+
+### Verification — Phase 235 (28 December 2026): Commercial development keyword and B2B crawl recovery
 
 - Exact query Dubai real estate development: 115 → 240 impressions, zero clicks both periods, position 17.0 → 14.7. Homepage 80 → 216 impressions; dedicated B2B services 23 → 0 impressions for exact query only.
 - B2B page indexed, self-canonical; fresh Google smartphone fetch successful at 2:22 PM; public content, existing enquiry form and contact destination verified. Existing relevant metadata retained.
