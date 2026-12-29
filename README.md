@@ -6,7 +6,7 @@
 
 > **Business challenge:** Improve qualified organic discovery and enquiries on an established Dubai real-estate website with weak click capture, indexing exclusions, overlapping search intent and mobile performance constraints.
 
-**Evidence through 29 December 2026 · Phase 265 · Dubai, UAE**
+**Evidence through 29 December 2026 · Phase 266 · Dubai, UAE**
 
 ## Executive results at a glance
 
@@ -14,7 +14,15 @@
 
 [Engineering results](#before-vs-after--verified-production-improvements) · [Search proof](#current-organic-traffic--how-we-are-improving-it) · [Implementation timeline](#implementation-timeline) · [Tools and ownership](#tools-and-contribution) · [Evidence](#evidence-and-deliverables)
 
-## Latest SEO work — Phase 265
+## Latest SEO work — Phase 266
+
+**High-ROI investment ranking recovery:** Exact page matched-week impressions 1,350 → 422 (−68.74%), clicks 0 → 0, average position 50.6 → 75.9. “Dubai real estate investment” position 12.6 → 44.4; all ten leading latest-impression query rows worsened in rank. Two responsive introductory widgets expanded with high-yield comparison, net/total return distinction, risk disclaimer and qualified investor enquiry; prior DLD links and illustration retained. Fresh production, canonical, mobile preview and direct form anchor verified. Google live 5:37 PM Dubai passed; updated answer, disclaimer and CTA in fetched HTML. Prior daily crawl-request quota reached; no new request. Existing projected-return banner remains to be substantiated. No measured post-change traffic or lead uplift.
+
+![Phase 266 high-ROI investment visibility decline and verified production implementation](evidence/portfolio/phase-266-high-roi-recovery.svg)
+
+[Phase 266 verification](evidence/phase-verification-reports/organic-traffic-growth-phase-266-2026-12-29.md) · [Actual Elementor inputs and rollback](evidence/implementation/phase-266-high-roi-elementor-content.json)
+
+### Previous implementation — Phase 265
 
 **Investment guide visibility and CTR recovery:** Matched week impressions 1,108 → 2,380 (+114.8%); clicks 0 → 0; average position 54.7 → 65.1. Rental-property query impressions 12 → 42 but position 6.9 → 22.0. Two responsive Rental Market and ROI widgets expanded with direct rental comparison guidance and qualified investor enquiry; earlier example and DLD link retained. Fresh public HTML, four paragraphs each, self-canonical and direct enquiry anchor verified. Google live test 5:21 PM Dubai passed; all updated content and CTA seen in tested HTML. Indexing request blocked by daily quota, inline navigation inconclusive. No measured post-change traffic or lead uplift.
 
