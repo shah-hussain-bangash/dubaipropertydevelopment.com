@@ -6,7 +6,7 @@
 
 > **Business challenge:** Improve qualified organic discovery and enquiries on an established Dubai real-estate website with weak click capture, indexing exclusions, overlapping search intent and mobile performance constraints.
 
-**Evidence through 29 December 2026 · Phase 252 · Dubai, UAE**
+**Evidence through 29 December 2026 · Phase 253 · Dubai, UAE**
 
 ## Executive results at a glance
 
@@ -14,7 +14,15 @@
 
 [Engineering results](#before-vs-after--verified-production-improvements) · [Search proof](#current-organic-traffic--how-we-are-improving-it) · [Implementation timeline](#implementation-timeline) · [Tools and ownership](#tools-and-contribution) · [Evidence](#evidence-and-deliverables)
 
-## Latest SEO work — Phase 252
+## Latest SEO work — Phase 253
+
+**Contractor directory ranking recovery:** Matched-week impressions fell 969 → 443 (−54.3%), clicks 4 → 1, average position 25.6 → 40.2. Fresh Google live inspection passed at 3:01 PM Dubai. Saved Elementor guidance differs from the older public directory copy; the active plugin renderer requires source-backed investigation. No production edit or traffic uplift claimed.
+
+![Phase 253 contractor directory search recovery and rendering discrepancy](evidence/portfolio/phase-253-contractor-recovery.svg)
+
+[Phase 253 verification and correction acceptance criteria](evidence/phase-verification-reports/organic-traffic-growth-phase-253-2026-12-29.md)
+
+### Previous diagnosis — Phase 252
 
 **Developer search intent and lead-path verification:** Matched-week exact query “property developers in UAE” improved from 97 to 132 impressions (+36.1%) and position 52.9 to 26.9; clicks remain zero. A–Z directory and Top 20 shortlist retain distinct intent, self-canonicals and Dubai-specific scope. Directory Google live test passed at 2:44 PM; search/reset and selected developer enquiry popup verified. No speculative production edits or traffic uplift claim.
 
