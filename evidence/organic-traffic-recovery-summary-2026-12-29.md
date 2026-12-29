@@ -1,6 +1,6 @@
 # Organic search improvement and recovery — executive evidence
 **Website:** DubaiPropertyDevelopment.com  
-**Verified through:** 29 December 2026 (Dubai), Phase 251.  
+**Verified through:** 29 December 2026 (Dubai), Phase 252.  
 **Purpose:** Portfolio-ready distinction between verified SEO implementation, search visibility, traffic and conversion outcomes.
 
 ## Search performance (matched 28-day Web search windows)
@@ -15,6 +15,11 @@ Impressions grew substantially; clicks and average rankings declined. This is ob
 
 ## Historical baseline
 Phase 1 reported 530 clicks, 129,133 impressions, approximately 0.41% calculated CTR and average position 35.8 for 17 September–16 December 2026 (90 days). This longer, overlapping historical period is preserved; it is not compared directly against the latest 28-day period or represented as an implementation uplift.
+
+## Phase 252 — Developer search intent and conversion path
+- Exact query “property developers in UAE” gained 97 → 132 impressions and position 52.9 → 26.9 across matched weeks, zero clicks. Directory and shortlist served distinct content and self-canonicals; no evidence for merger.
+- A–Z directory stored indexed; Google live test passed at 2:44 PM Dubai. Search/reset and Top 20 developer-specific enquiry popup verified without submission. No production edit or traffic gain claim.
+- [Detailed evidence](phase-verification-reports/organic-traffic-growth-phase-252-2026-12-29.md) · [Visual summary](portfolio/phase-252-developer-query.svg)
 
 ## Phase 251 — Investment guide editorial implementation
 - Five question-led sections replaced in ten responsive Elementor widgets; four contextual link placements per copy, original widget inputs retained for rollback.

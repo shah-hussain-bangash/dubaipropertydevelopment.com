@@ -6,7 +6,7 @@
 
 > **Business challenge:** Improve qualified organic discovery and enquiries on an established Dubai real-estate website with weak click capture, indexing exclusions, overlapping search intent and mobile performance constraints.
 
-**Evidence through 29 December 2026 · Phase 251 · Dubai, UAE**
+**Evidence through 29 December 2026 · Phase 252 · Dubai, UAE**
 
 ## Executive results at a glance
 
@@ -14,7 +14,15 @@
 
 [Engineering results](#before-vs-after--verified-production-improvements) · [Search proof](#current-organic-traffic--how-we-are-improving-it) · [Implementation timeline](#implementation-timeline) · [Tools and ownership](#tools-and-contribution) · [Evidence](#evidence-and-deliverables)
 
-## Latest SEO work — Phase 251
+## Latest SEO work — Phase 252
+
+**Developer search intent and lead-path verification:** Matched-week exact query “property developers in UAE” improved from 97 to 132 impressions (+36.1%) and position 52.9 to 26.9; clicks remain zero. A–Z directory and Top 20 shortlist retain distinct intent, self-canonicals and Dubai-specific scope. Directory Google live test passed at 2:44 PM; search/reset and selected developer enquiry popup verified. No speculative production edits or traffic uplift claim.
+
+![Phase 252 matched-week developer query evidence and landing-page attribution](evidence/portfolio/phase-252-developer-query.svg)
+
+[Phase 252 verified diagnostic report](evidence/phase-verification-reports/organic-traffic-growth-phase-252-2026-12-29.md)
+
+### Previous implementation — Phase 251
 
 **Production editorial SEO / GEO / AEO:** Replaced five repetitive investment-guide sections in ten responsive Elementor widgets with direct buyer questions, practical due diligence, risk-aware explanations and four contextual links per copy. Fresh frontend verification confirmed desktop/mobile text parity. Existing title, description, canonical and index/follow preserved. Stored index status: indexed; fresh Google live test at 2:36 PM Dubai passed and all five revised questions were verified in Google's tested HTML. No measured traffic uplift claimed.
 
