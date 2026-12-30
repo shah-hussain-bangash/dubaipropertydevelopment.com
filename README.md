@@ -6,7 +6,7 @@
 
 > **Business challenge:** Improve qualified organic discovery and enquiries on an established Dubai real-estate website with weak click capture, indexing exclusions, overlapping search intent and mobile performance constraints.
 
-**Evidence through 30 December 2026 · Phase 273 · Dubai, UAE**
+**Evidence through 30 December 2026 · Phase 274 · Dubai, UAE**
 
 ## Executive results at a glance
 
@@ -14,7 +14,15 @@
 
 [Engineering results](#before-vs-after--verified-production-improvements) · [Search proof](#current-organic-traffic--how-we-are-improving-it) · [Implementation timeline](#implementation-timeline) · [Tools and ownership](#tools-and-contribution) · [Evidence](#evidence-and-deliverables)
 
-## Latest SEO work — Phase 273
+## Latest SEO work — Phase 274
+
+**Complete directory traffic recovery:** Exact page matched 28-day clicks 45 → 13 (−71.1%), rounded impressions 9.91K → 12K, displayed CTR 0.5% → 0.1%, position 45.9 → 38.4. “Dubai developers list” 47 → 87 impressions, 1 → 0 clicks, position 17.3 → 20.0. Published one hero HTML widget with Dubai-specific H1, direct search answer and official register link. Fresh public content, self-canonical, all 2,023 A–Z entries, Emaar search 7 and reset, buyer and B2B form anchors verified. Google live 10:31 AM Dubai passed; stored indexed; exact fetched text inconclusive, no duplicate recrawl due daily quota. No measured traffic or lead uplift.
+
+![Complete developer directory traffic and production verification](evidence/portfolio/phase-274-complete-developer-directory-recovery.svg)
+
+[Phase 274 evidence](evidence/phase-verification-reports/organic-traffic-growth-phase-274-2026-12-30.md) · [Exact HTML and rollback](evidence/implementation/phase-274-directory-hero-html.json)
+
+## Phase 273 — Top 50 developer recovery
 
 **Top 50 directory recovery:** Prior matched 28-day clicks 44 → 14 (−68.2%). Published two responsive Elementor text widgets replacing repeated keywords and unsupported high-yield claims with project-level comparison guidance, risk language and qualified enquiry CTA. Refreshed production verified both copies, old phrase absent, all 50 profiles, Emaar search 1 result and reset 50, unchanged canonical. Google live 10:24 AM Dubai passed; smartphone crawl and indexing allowed, stored indexed. Tested HTML disabled, recrawl quota exceeded, direct enquiry destination timed out; early promotional renderer remains. No measured traffic or lead uplift.
 
