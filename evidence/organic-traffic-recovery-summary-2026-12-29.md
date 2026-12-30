@@ -1,6 +1,6 @@
 # Organic search improvement and recovery — executive evidence
 **Website:** DubaiPropertyDevelopment.com  
-**Verified through:** 30 December 2026 (Dubai), Phase 283.  
+**Verified through:** 30 December 2026 (Dubai), Phase 284.  
 **Purpose:** Portfolio-ready distinction between verified SEO implementation, search visibility, traffic and conversion outcomes.
 
 ## Search performance (matched 28-day Web search windows)
@@ -15,6 +15,10 @@ Impressions grew substantially; clicks and average rankings declined. This is ob
 
 ## Historical baseline
 Phase 1 reported 530 clicks, 129,133 impressions, approximately 0.41% calculated CTR and average position 35.8 for 17 September–16 December 2026 (90 days). This longer, overlapping historical period is preserved; it is not compared directly against the latest 28-day period or represented as an implementation uplift.
+
+## Phase 284 — External authority and editorial referral recovery
+- Google Links reported 2,838 external links, 259 linking sites, 19 target URLs, and 3,974 internal links. Homepage receives 1,684 (59.3%); top five destinations receive 2,691 (94.8%). Top 50 directory has one reported link, from Projects Atlas coverage page; live source anchor and exact destination rendered, self-canonical verified, existing Google index and fresh 12:23 PM Dubai live URL availability passed. Prior top-50 clicks 44→14; A–Z 45→13. Prioritize independent citations and qualified referrals, not more network links. No website edit, outreach sent, new backlink or measured uplift.
+- [Verification report](phase-verification-reports/organic-traffic-growth-phase-284-2026-12-30.md) · [Referral recovery plan](strategy/phase-284-editorial-referral-recovery.md)
 
 ## Phase 283 — Commercial development query and contractor audience
 - Validated contractor query geography/device: all 272 recorded impressions UAE and desktop, zero clicks, position 7.8; direct navigation again timed out and prior proposal stayed inactive. Separate exact query 'dubai real estate development' 249 impressions, zero clicks, position 15.5; homepage 221 impressions, zero clicks at 9.5. Published specific development studio introduction in one existing HTML widget; CTA, title/description, seven FAQs and enquiry anchor preserved. Google homepage smartphone fetch 12:13 PM Dubai passed. Stage tabs present but Build selection did not visibly change during test; cause not established. No post-change organic uplift.

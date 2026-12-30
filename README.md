@@ -6,7 +6,7 @@
 
 > **Business challenge:** Improve qualified organic discovery and enquiries on an established Dubai real-estate website with weak click capture, indexing exclusions, overlapping search intent and mobile performance constraints.
 
-**Evidence through 30 December 2026 · Phase 283 · Dubai, UAE**
+**Evidence through 30 December 2026 · Phase 284 · Dubai, UAE**
 
 ## Daily SEO performance and implementation evidence
 
@@ -20,7 +20,15 @@ Daily reporting distinguishes verified production work from actual measured clic
 
 [Engineering results](#before-vs-after--verified-production-improvements) · [Search proof](#current-organic-traffic--how-we-are-improving-it) · [Implementation timeline](#implementation-timeline) · [Tools and ownership](#tools-and-contribution) · [Evidence](#evidence-and-deliverables)
 
-## Latest SEO work — Phase 283
+## Latest SEO work — Phase 284
+
+**External authority and referral recovery:** Google Links reported 2,838 external links, 259 linking sites, 19 target URLs, and 3,974 internal links. Homepage receives 1,684 (59.3%); top five destinations receive 2,691 (94.8%). Top 50 directory has one reported link, from Projects Atlas coverage page; live source anchor and exact destination rendered, self-canonical verified, existing Google index and fresh 12:23 PM Dubai live URL availability passed. Prior top-50 clicks 44→14; A–Z 45→13. Prioritize independent citations and qualified referrals, not more network links. No website edit, outreach sent, new backlink or measured uplift.
+
+![Backlink concentration and editorial opportunity](evidence/portfolio/phase-284-backlink-distribution.svg)
+
+[Phase 284 evidence](evidence/phase-verification-reports/organic-traffic-growth-phase-284-2026-12-30.md) · [Editorial referral recovery plan](evidence/strategy/phase-284-editorial-referral-recovery.md)
+
+## Phase 283 — Commercial development query recovery
 
 **Commercial development query recovery:** Validated contractor query geography/device: all 272 recorded impressions UAE and desktop, zero clicks, position 7.8; direct navigation again timed out and prior proposal stayed inactive. Separate exact query 'dubai real estate development' 249 impressions, zero clicks, position 15.5; homepage 221 impressions, zero clicks at 9.5. Published specific development studio introduction in one existing HTML widget; CTA, title/description, seven FAQs and enquiry anchor preserved. Google homepage smartphone fetch 12:13 PM Dubai passed. Stage tabs present but Build selection did not visibly change during test; cause not established. No post-change organic uplift.
 
