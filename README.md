@@ -6,7 +6,7 @@
 
 > **Business challenge:** Improve qualified organic discovery and enquiries on an established Dubai real-estate website with weak click capture, indexing exclusions, overlapping search intent and mobile performance constraints.
 
-**Evidence through 30 December 2026 · Phase 286 · Dubai, UAE**
+**Evidence through 30 December 2026 · Phase 287 · Dubai, UAE**
 
 ## Daily SEO performance and implementation evidence
 
@@ -20,7 +20,13 @@ Daily reporting distinguishes verified production work from actual measured clic
 
 [Engineering results](#before-vs-after--verified-production-improvements) · [Search proof](#current-organic-traffic--how-we-are-improving-it) · [Implementation timeline](#implementation-timeline) · [Tools and ownership](#tools-and-contribution) · [Evidence](#evidence-and-deliverables)
 
-## Latest SEO work — Phase 286
+## Latest SEO work — Phase 287
+
+![Property market query intent and crawl verification](evidence/portfolio/phase-287-price-forecast-intent.svg)
+
+Valuation-focused introduction published in both responsive widgets; verified Google smartphone fetch and existing index entry, plus market analysis page accessibility. No ranking or lead uplift claimed. [Phase 287 verification report](evidence/phase-verification-reports/organic-traffic-growth-phase-287-2026-12-30.md) · [Implementation and rollback](evidence/implementation/phase-287-price-forecast-copy.json)
+
+## Previous SEO work — Phase 286
 
 **Residential market query recovery:** Exact 'dubai real estate market' query: 146 impressions, zero clicks, position 13.6; market forecast 84 at 11.0, price forecast 41 at 11.3. Published two responsive existing text widgets on market forecast with answer-first comparative criteria, risk limitations and three contextual links. Exact revised content and links verified in fresh production DOM, H1/title/canonical preserved. Listing destination rendered; market-analysis direct navigation timed out. Google indexed URL and fresh 12:51 PM Dubai live test successful, crawl/indexing allowed. Other legacy claims remain; no post-change click or lead gain measured.
 
