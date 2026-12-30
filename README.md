@@ -6,7 +6,7 @@
 
 > **Business challenge:** Improve qualified organic discovery and enquiries on an established Dubai real-estate website with weak click capture, indexing exclusions, overlapping search intent and mobile performance constraints.
 
-**Evidence through 30 December 2026 · Phase 284 · Dubai, UAE**
+**Evidence through 30 December 2026 · Phase 285 · Dubai, UAE**
 
 ## Daily SEO performance and implementation evidence
 
@@ -20,7 +20,15 @@ Daily reporting distinguishes verified production work from actual measured clic
 
 [Engineering results](#before-vs-after--verified-production-improvements) · [Search proof](#current-organic-traffic--how-we-are-improving-it) · [Implementation timeline](#implementation-timeline) · [Tools and ownership](#tools-and-contribution) · [Evidence](#evidence-and-deliverables)
 
-## Latest SEO work — Phase 284
+## Latest SEO work — Phase 285
+
+**Qualified referral attribution:** Compared available GA4 properties without altering configuration. Search Console confirms an established exact-domain association; its linked primary property was not accessible in the inspected property pickers. A separate website-specific secondary property contained actual traffic, but no Search Console link. In its 2–29 Dec acquisition report, organic search engagement materially exceeded direct traffic, non-social referral volume was minimal, and no recorded key events appeared. Displayed channel row sums did not reconcile exactly to total. Other properties were empty or showed Zenith Developer page titles; not blended. Existing editorial citation remains verified from Phase 284, but source-specific referral/qualified conversion not established. No tracking change, synthetic submissions, new outreach, or measured uplift.
+
+![Referral attribution workflow](evidence/portfolio/phase-285-referral-attribution.svg)
+
+[Phase 285 evidence](evidence/phase-verification-reports/organic-traffic-growth-phase-285-2026-12-30.md) · [Measurement protocol](evidence/strategy/phase-285-qualified-referral-measurement.md)
+
+## Phase 284 — External authority and editorial referral recovery
 
 **External authority and referral recovery:** Google Links reported 2,838 external links, 259 linking sites, 19 target URLs, and 3,974 internal links. Homepage receives 1,684 (59.3%); top five destinations receive 2,691 (94.8%). Top 50 directory has one reported link, from Projects Atlas coverage page; live source anchor and exact destination rendered, self-canonical verified, existing Google index and fresh 12:23 PM Dubai live URL availability passed. Prior top-50 clicks 44→14; A–Z 45→13. Prioritize independent citations and qualified referrals, not more network links. No website edit, outreach sent, new backlink or measured uplift.
 

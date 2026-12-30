@@ -1,6 +1,6 @@
 # Organic search improvement and recovery — executive evidence
 **Website:** DubaiPropertyDevelopment.com  
-**Verified through:** 30 December 2026 (Dubai), Phase 284.  
+**Verified through:** 30 December 2026 (Dubai), Phase 285.  
 **Purpose:** Portfolio-ready distinction between verified SEO implementation, search visibility, traffic and conversion outcomes.
 
 ## Search performance (matched 28-day Web search windows)
@@ -15,6 +15,10 @@ Impressions grew substantially; clicks and average rankings declined. This is ob
 
 ## Historical baseline
 Phase 1 reported 530 clicks, 129,133 impressions, approximately 0.41% calculated CTR and average position 35.8 for 17 September–16 December 2026 (90 days). This longer, overlapping historical period is preserved; it is not compared directly against the latest 28-day period or represented as an implementation uplift.
+
+## Phase 285 — Referral and lead attribution diagnosis
+- Compared available GA4 properties without altering configuration. Search Console confirms an established exact-domain association; its linked primary property was not accessible in the inspected property pickers. A separate website-specific secondary property contained actual traffic, but no Search Console link. In its 2–29 Dec acquisition report, organic search engagement materially exceeded direct traffic, non-social referral volume was minimal, and no recorded key events appeared. Displayed channel row sums did not reconcile exactly to total. Other properties were empty or showed Zenith Developer page titles; not blended. Existing editorial citation remains verified from Phase 284, but source-specific referral/qualified conversion not established. No tracking change, synthetic submissions, new outreach, or measured uplift.
+- [Verification report](phase-verification-reports/organic-traffic-growth-phase-285-2026-12-30.md) · [Measurement protocol](strategy/phase-285-qualified-referral-measurement.md)
 
 ## Phase 284 — External authority and editorial referral recovery
 - Google Links reported 2,838 external links, 259 linking sites, 19 target URLs, and 3,974 internal links. Homepage receives 1,684 (59.3%); top five destinations receive 2,691 (94.8%). Top 50 directory has one reported link, from Projects Atlas coverage page; live source anchor and exact destination rendered, self-canonical verified, existing Google index and fresh 12:23 PM Dubai live URL availability passed. Prior top-50 clicks 44→14; A–Z 45→13. Prioritize independent citations and qualified referrals, not more network links. No website edit, outreach sent, new backlink or measured uplift.
