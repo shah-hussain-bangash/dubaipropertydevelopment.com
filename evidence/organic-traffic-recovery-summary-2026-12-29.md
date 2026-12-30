@@ -1,6 +1,6 @@
 # Organic search improvement and recovery — executive evidence
 **Website:** DubaiPropertyDevelopment.com  
-**Verified through:** 30 December 2026 (Dubai), Phase 272.  
+**Verified through:** 30 December 2026 (Dubai), Phase 273.  
 **Purpose:** Portfolio-ready distinction between verified SEO implementation, search visibility, traffic and conversion outcomes.
 
 ## Search performance (matched 28-day Web search windows)
@@ -15,6 +15,10 @@ Impressions grew substantially; clicks and average rankings declined. This is ob
 
 ## Historical baseline
 Phase 1 reported 530 clicks, 129,133 impressions, approximately 0.41% calculated CTR and average position 35.8 for 17 September–16 December 2026 (90 days). This longer, overlapping historical period is preserved; it is not compared directly against the latest 28-day period or represented as an implementation uplift.
+
+## Phase 273 — Top 50 developer directory traffic recovery
+- **Top 50 directory recovery:** Prior matched 28-day clicks 44 → 14 (−68.2%). Published two responsive Elementor text widgets replacing repeated keywords and unsupported high-yield claims with project-level comparison guidance, risk language and qualified enquiry CTA. Refreshed production verified both copies, old phrase absent, all 50 profiles, Emaar search 1 result and reset 50, unchanged canonical. Google live 10:24 AM Dubai passed; smartphone crawl and indexing allowed, stored indexed. Tested HTML disabled, recrawl quota exceeded, direct enquiry destination timed out; early promotional renderer remains. No measured traffic or lead uplift.
+- [Verification](phase-verification-reports/organic-traffic-growth-phase-273-2026-12-30.md) · [Editor inputs](implementation/phase-273-top-50-developer-offplan-content.json) · [Graphic](portfolio/phase-273-top-50-developer-recovery.svg)
 
 ## Phase 272 — Traffic recovery reset
 - Complete developer directory 45 → 13 clicks; Top 50 directory 44 → 14. Combined loss 62 clicks equivalent to 67% of net sitewide decline.

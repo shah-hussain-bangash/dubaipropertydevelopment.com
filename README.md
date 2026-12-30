@@ -6,7 +6,7 @@
 
 > **Business challenge:** Improve qualified organic discovery and enquiries on an established Dubai real-estate website with weak click capture, indexing exclusions, overlapping search intent and mobile performance constraints.
 
-**Evidence through 30 December 2026 · Phase 272 · Dubai, UAE**
+**Evidence through 30 December 2026 · Phase 273 · Dubai, UAE**
 
 ## Executive results at a glance
 
@@ -14,7 +14,15 @@
 
 [Engineering results](#before-vs-after--verified-production-improvements) · [Search proof](#current-organic-traffic--how-we-are-improving-it) · [Implementation timeline](#implementation-timeline) · [Tools and ownership](#tools-and-contribution) · [Evidence](#evidence-and-deliverables)
 
-## Latest SEO work — Phase 272
+## Latest SEO work — Phase 273
+
+**Top 50 directory recovery:** Prior matched 28-day clicks 44 → 14 (−68.2%). Published two responsive Elementor text widgets replacing repeated keywords and unsupported high-yield claims with project-level comparison guidance, risk language and qualified enquiry CTA. Refreshed production verified both copies, old phrase absent, all 50 profiles, Emaar search 1 result and reset 50, unchanged canonical. Google live 10:24 AM Dubai passed; smartphone crawl and indexing allowed, stored indexed. Tested HTML disabled, recrawl quota exceeded, direct enquiry destination timed out; early promotional renderer remains. No measured traffic or lead uplift.
+
+![Top 50 developer directory traffic baseline and verified implementation](evidence/portfolio/phase-273-top-50-developer-recovery.svg)
+
+[Phase 273 verification](evidence/phase-verification-reports/organic-traffic-growth-phase-273-2026-12-30.md) · [Exact editor inputs and rollback](evidence/implementation/phase-273-top-50-developer-offplan-content.json)
+
+## Phase 272 — Traffic recovery reset
 
 **Traffic recovery reset:** Matched 28-day Google clicks 184 → 92 (−50%), impressions 43,343 → 63,802 (+47.2%), calculated CTR 0.4245% → 0.1442%, position 36.6 → 42.5. Complete and Top 50 developer directories lost 62 clicks combined. Both rendered publicly; exact Top 50 query primarily attributed to its intended URL. Prioritize reliability, directory user experience and qualified click recovery rather than bulk publishing. No production change, fresh Google live test or measured uplift claimed in this phase.
 
