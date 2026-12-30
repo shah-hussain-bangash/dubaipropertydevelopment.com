@@ -1,6 +1,6 @@
 # Organic search improvement and recovery — executive evidence
 **Website:** DubaiPropertyDevelopment.com  
-**Verified through:** 30 December 2026 (Dubai), Phase 267.  
+**Verified through:** 30 December 2026 (Dubai), Phase 268.  
 **Purpose:** Portfolio-ready distinction between verified SEO implementation, search visibility, traffic and conversion outcomes.
 
 ## Search performance (matched 28-day Web search windows)
@@ -15,6 +15,12 @@ Impressions grew substantially; clicks and average rankings declined. This is ob
 
 ## Historical baseline
 Phase 1 reported 530 clicks, 129,133 impressions, approximately 0.41% calculated CTR and average position 35.8 for 17 September–16 December 2026 (90 days). This longer, overlapping historical period is preserved; it is not compared directly against the latest 28-day period or represented as an implementation uplift.
+
+## Phase 268 — Investment content quality and keyword-only cleanup
+- Removed 12 keyword-only widgets, 120 standalone paragraphs; 64 → 52 text widgets. Rewrote 8 responsive widgets across four sections: location, off-plan, rental/ROI and qualified investor CTA.
+- Production verified all 12 IDs absent, all four targeted old claims absent, both Phase 267 route sections retained, canonical and enquiry anchor preserved. Google live 9:14 AM Dubai passed; four new sections and links confirmed in fetched HTML.
+- Phase 267 same-day priority crawl request retained; no duplicate. Promotional return banner and other legacy wording still require review. No post-change traffic or lead uplift measured.
+- [Verification](phase-verification-reports/organic-traffic-growth-phase-268-2026-12-30.md) · [Implementation](implementation/phase-268-investment-content-cleanup.json) · [Visual evidence](portfolio/phase-268-investment-content-quality.svg)
 
 ## Phase 267 — Dubai investment keyword attribution and intent routing
 - Exact query 21 → 479 impressions, 0 clicks both periods, position 24.8 → 48.2; six URLs. Purchase guide 181, ROI guide 158, comparison article 118 impressions. Multiple URLs alone do not demonstrate harmful cannibalization.

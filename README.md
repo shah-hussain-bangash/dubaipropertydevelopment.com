@@ -6,7 +6,7 @@
 
 > **Business challenge:** Improve qualified organic discovery and enquiries on an established Dubai real-estate website with weak click capture, indexing exclusions, overlapping search intent and mobile performance constraints.
 
-**Evidence through 30 December 2026 · Phase 267 · Dubai, UAE**
+**Evidence through 30 December 2026 · Phase 268 · Dubai, UAE**
 
 ## Executive results at a glance
 
@@ -14,7 +14,15 @@
 
 [Engineering results](#before-vs-after--verified-production-improvements) · [Search proof](#current-organic-traffic--how-we-are-improving-it) · [Implementation timeline](#implementation-timeline) · [Tools and ownership](#tools-and-contribution) · [Evidence](#evidence-and-deliverables)
 
-## Latest SEO work — Phase 267
+## Latest SEO work — Phase 268
+
+**Investment content quality:** Removed all 12 identified keyword-only widgets (120 standalone paragraphs), reducing text widgets 64 → 52. Rewrote four sections in both variants (eight widgets): locations, off-plan, rental ROI and qualified investor CTA; four targeted unsupported claims absent from fresh public HTML. All 12 original IDs absent, both Phase 267 sections retained, canonical and index/follow preserved. Google live 9:14 AM Dubai passed; all four new sections and links in fetched HTML. Existing same-day priority recrawl retained. Some legacy claims and projected-return banner remain; no measured post-change traffic or lead uplift.
+
+![Phase 268 content cleanup and production verification](evidence/portfolio/phase-268-investment-content-quality.svg)
+
+[Phase 268 verification](evidence/phase-verification-reports/organic-traffic-growth-phase-268-2026-12-30.md) · [Sanitized implementation and rollback](evidence/implementation/phase-268-investment-content-cleanup.json)
+
+### Previous implementation — Phase 267
 
 **Dubai investment query attribution:** Exact query 21 → 479 impressions (+2,180.95%), clicks 0 → 0, position 24.8 → 48.2 over matched 28-day windows. Six URL rows; strongest exposure 181 for purchase guide, 158 for ROI guide, 118 for comparison article. Two responsive comparison article widgets replaced keyword repetition and unsupported success claim with differentiated purchase/ROI links and qualified investor CTA. Fresh public HTML, mobile preview, self-canonical and all three destinations verified. Google live 9:03 AM Dubai passed; answer, links and risk statement seen in fetched HTML; priority recrawl accepted. No harmful cannibalization established, no post-change uplift measured. Other legacy copy and return banner remain.
 
