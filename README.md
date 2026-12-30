@@ -6,7 +6,7 @@
 
 > **Business challenge:** Improve qualified organic discovery and enquiries on an established Dubai real-estate website with weak click capture, indexing exclusions, overlapping search intent and mobile performance constraints.
 
-**Evidence through 30 December 2026 · Phase 278 · Dubai, UAE**
+**Evidence through 30 December 2026 · Phase 279 · Dubai, UAE**
 
 ## Daily SEO performance and implementation evidence
 
@@ -20,7 +20,15 @@ Daily reporting distinguishes verified production work from actual measured clic
 
 [Engineering results](#before-vs-after--verified-production-improvements) · [Search proof](#current-organic-traffic--how-we-are-improving-it) · [Implementation timeline](#implementation-timeline) · [Tools and ownership](#tools-and-contribution) · [Evidence](#evidence-and-deliverables)
 
-## Latest SEO work — Phase 278
+## Latest SEO work — Phase 279
+
+**Developer directory credibility:** Corrected two unsupported fixed return projections on the existing Top 20 developer directory using a page-scoped exact-match PHP content filter. Replaced 50%+ and 70%+ promotional projections with assessment/feasibility wording; 20 profile markers, 20 official website links, H1, self-canonical and visible enquiry form preserved. Search and reset controls exercised. Existing index inclusion and fresh 11:37 AM Dubai smartphone live fetch verified. Calculator is separately rendered and remains unchanged, with existing illustration disclaimer. No post-change organic gain measured.
+
+![Top 20 developer trust and verified production correction](evidence/portfolio/phase-279-developer-trust.svg)
+
+[Phase 279 evidence](evidence/phase-verification-reports/organic-traffic-growth-phase-279-2026-12-30.md) · [Scoped PHP and rollback](evidence/implementation/phase-279-top20-responsible-investment.php)
+
+## Phase 278 — Homepage contextual agency discovery
 
 **Contextual agency discovery:** Published one contextual Elementor text-widget link from the homepage partnership section to the agency comparison guide. Existing enquiry button, developer directory links, H1 and enquiry anchor preserved. Public destination eventually rendered after an initial navigation timeout; Google homepage smartphone live test 11:20 AM Dubai passed with crawl and indexing allowed. Exact previously measured query 361 → 519 impressions, 0 clicks both periods, position 15.6 → 11.3; no measured post-change uplift.
 

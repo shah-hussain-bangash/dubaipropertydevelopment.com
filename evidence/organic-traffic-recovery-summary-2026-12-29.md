@@ -1,6 +1,6 @@
 # Organic search improvement and recovery — executive evidence
 **Website:** DubaiPropertyDevelopment.com  
-**Verified through:** 30 December 2026 (Dubai), Phase 278.  
+**Verified through:** 30 December 2026 (Dubai), Phase 279.  
 **Purpose:** Portfolio-ready distinction between verified SEO implementation, search visibility, traffic and conversion outcomes.
 
 ## Search performance (matched 28-day Web search windows)
@@ -15,6 +15,10 @@ Impressions grew substantially; clicks and average rankings declined. This is ob
 
 ## Historical baseline
 Phase 1 reported 530 clicks, 129,133 impressions, approximately 0.41% calculated CTR and average position 35.8 for 17 September–16 December 2026 (90 days). This longer, overlapping historical period is preserved; it is not compared directly against the latest 28-day period or represented as an implementation uplift.
+
+## Phase 279 — Top 20 developer directory credibility
+- Corrected two unsupported fixed return projections on the existing Top 20 developer directory using a page-scoped exact-match PHP content filter. Replaced 50%+ and 70%+ promotional projections with assessment/feasibility wording; 20 profile markers, 20 official website links, H1, self-canonical and visible enquiry form preserved. Search and reset controls exercised. Existing index inclusion and fresh 11:37 AM Dubai smartphone live fetch verified. Calculator is separately rendered and remains unchanged, with existing illustration disclaimer. No post-change organic gain measured.
+- [Verification report](phase-verification-reports/organic-traffic-growth-phase-279-2026-12-30.md)
 
 ## Phase 278 — Homepage contextual agency link recovery
 - Published one contextual Elementor text-widget link from the homepage partnership section to the agency comparison guide. Existing enquiry button, developer directory links, H1 and enquiry anchor preserved. Public destination eventually rendered after an initial navigation timeout; Google homepage smartphone live test 11:20 AM Dubai passed with crawl and indexing allowed. Exact previously measured query 361 → 519 impressions, 0 clicks both periods, position 15.6 → 11.3; no measured post-change uplift.
