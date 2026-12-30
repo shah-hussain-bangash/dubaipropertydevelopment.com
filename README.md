@@ -6,7 +6,7 @@
 
 > **Business challenge:** Improve qualified organic discovery and enquiries on an established Dubai real-estate website with weak click capture, indexing exclusions, overlapping search intent and mobile performance constraints.
 
-**Evidence through 30 December 2026 · Phase 271 · Dubai, UAE**
+**Evidence through 30 December 2026 · Phase 272 · Dubai, UAE**
 
 ## Executive results at a glance
 
@@ -14,7 +14,15 @@
 
 [Engineering results](#before-vs-after--verified-production-improvements) · [Search proof](#current-organic-traffic--how-we-are-improving-it) · [Implementation timeline](#implementation-timeline) · [Tools and ownership](#tools-and-contribution) · [Evidence](#evidence-and-deliverables)
 
-## Latest SEO work — Phase 271
+## Latest SEO work — Phase 272
+
+**Traffic recovery reset:** Matched 28-day Google clicks 184 → 92 (−50%), impressions 43,343 → 63,802 (+47.2%), calculated CTR 0.4245% → 0.1442%, position 36.6 → 42.5. Complete and Top 50 developer directories lost 62 clicks combined. Both rendered publicly; exact Top 50 query primarily attributed to its intended URL. Prioritize reliability, directory user experience and qualified click recovery rather than bulk publishing. No production change, fresh Google live test or measured uplift claimed in this phase.
+
+![Phase 272 measured traffic losses and priority recovery targets](evidence/portfolio/phase-272-organic-traffic-recovery.svg)
+
+[Diagnostic evidence](evidence/phase-verification-reports/organic-traffic-growth-phase-272-2026-12-30.md) · [Prioritized recovery backlog](evidence/phase-verification-reports/phase-272-traffic-recovery-backlog.json)
+
+## Phase 271 — Commercial investment offers
 
 **Investment-offers CTR and investor trust:** Exact page (1–28 Dec): 1,277 impressions, 0 clicks, 0% CTR, position 39.6, 98 query rows. Rank Math title/description and six Elementor widgets (responsive headings, risk and outlook copy) published; old 15%+ forecast and fixed allocation markers absent from refreshed production, canonical and two new qualified enquiry links verified. Google live 9:56 AM Dubai passed; revised heading, both answers and CTA in tested HTML. Recrawl request quota exceeded. Initial public view stale; admin reload 520, subsequent public refresh successful. Other historic sector claims remain; no measured traffic or lead uplift.
 

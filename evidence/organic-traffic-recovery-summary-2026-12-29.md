@@ -1,20 +1,26 @@
 # Organic search improvement and recovery — executive evidence
 **Website:** DubaiPropertyDevelopment.com  
-**Verified through:** 30 December 2026 (Dubai), Phase 271.  
+**Verified through:** 30 December 2026 (Dubai), Phase 272.  
 **Purpose:** Portfolio-ready distinction between verified SEO implementation, search visibility, traffic and conversion outcomes.
 
 ## Search performance (matched 28-day Web search windows)
-| KPI | 2–29 November 2026 | 30 November–27 December 2026 | Change |
+| KPI | 3–30 November 2026 | 1–28 December 2026 | Change |
 |---|---:|---:|---:|
-| Organic Google clicks | 189 | 95 | -94 (-49.7%) |
-| Google impressions | 42,825 | 62,900 | +20,075 (+46.9%) |
-| Calculated CTR | 0.4413% | 0.1510% | -0.2903 percentage points |
-| Average search position | 37.0 | 41.9 | 4.9 positions worse |
+| Organic Google clicks | 184 | 92 | -92 (-50.0%) |
+| Google impressions | 43,343 | 63,802 | +20,459 (+47.2%) |
+| Calculated CTR | 0.4245% | 0.1442% | -0.2803 percentage points |
+| Average search position | 36.6 | 42.5 | 5.9 positions worse |
 
 Impressions grew substantially; clicks and average rankings declined. This is observed search visibility growth, not proof of SEO-caused improvement or lead growth. Search Console clicks are not GA4 sessions or unique visitors. Current totals use the property-level daily chart, not exported query/page row sums.
 
 ## Historical baseline
 Phase 1 reported 530 clicks, 129,133 impressions, approximately 0.41% calculated CTR and average position 35.8 for 17 September–16 December 2026 (90 days). This longer, overlapping historical period is preserved; it is not compared directly against the latest 28-day period or represented as an implementation uplift.
+
+## Phase 272 — Traffic recovery reset
+- Complete developer directory 45 → 13 clicks; Top 50 directory 44 → 14. Combined loss 62 clicks equivalent to 67% of net sitewide decline.
+- Both public directories rendered; exact Top 50 query mostly attributed to its intended page. Focus on reliability, directory usefulness, eligible indexing and measurable qualified clicks, not more bulk publishing.
+- No production edits or fresh Google live tests in this diagnostic; no measured traffic or lead uplift.
+- [Diagnostic](phase-verification-reports/organic-traffic-growth-phase-272-2026-12-30.md) · [Graphic](portfolio/phase-272-organic-traffic-recovery.svg) · [Backlog](phase-verification-reports/phase-272-traffic-recovery-backlog.json)
 
 ## Phase 271 — Commercial investment-offer recovery
 - **Investment-offers CTR and investor trust:** Exact page (1–28 Dec): 1,277 impressions, 0 clicks, 0% CTR, position 39.6, 98 query rows. Rank Math title/description and six Elementor widgets (responsive headings, risk and outlook copy) published; old 15%+ forecast and fixed allocation markers absent from refreshed production, canonical and two new qualified enquiry links verified. Google live 9:56 AM Dubai passed; revised heading, both answers and CTA in tested HTML. Recrawl request quota exceeded. Initial public view stale; admin reload 520, subsequent public refresh successful. Other historic sector claims remain; no measured traffic or lead uplift.

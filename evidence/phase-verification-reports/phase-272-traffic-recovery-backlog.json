@@ -1,0 +1,32 @@
+{
+  "phase": 272,
+  "date": "2026-12-30",
+  "kind": "diagnostic_backlog_not_deployed",
+  "tasks": [
+    {
+      "priority": "P0",
+      "task": "Origin stability",
+      "acceptance": "Correlated errors and resource logs; successful public and Google live fetches"
+    },
+    {
+      "priority": "P0",
+      "task": "Developer directory recovery",
+      "acceptance": "One evidence-backed change at a time; responsive directory with search, distinct intent, qualified CTA and crawl checks"
+    },
+    {
+      "priority": "P1",
+      "task": "Index eligibility",
+      "acceptance": "Submitted URL audit; only unintended exclusions corrected"
+    },
+    {
+      "priority": "P1",
+      "task": "Qualified search clicks",
+      "acceptance": "Matched weekly and 28-day query/page/device analysis; baseline 92 clicks, target 184"
+    },
+    {
+      "priority": "P1",
+      "task": "Lead measurement",
+      "acceptance": "Validated organic enquiry events; genuine sessions only"
+    }
+  ]
+}
