@@ -6,7 +6,7 @@
 
 > **Business challenge:** Improve qualified organic discovery and enquiries on an established Dubai real-estate website with weak click capture, indexing exclusions, overlapping search intent and mobile performance constraints.
 
-**Evidence through 30 December 2026 · Phase 275 · Dubai, UAE**
+**Evidence through 30 December 2026 · Phase 276 · Dubai, UAE**
 
 ## Daily SEO performance and implementation evidence
 
@@ -20,7 +20,15 @@ Daily reporting distinguishes verified production work from actual measured clic
 
 [Engineering results](#before-vs-after--verified-production-improvements) · [Search proof](#current-organic-traffic--how-we-are-improving-it) · [Implementation timeline](#implementation-timeline) · [Tools and ownership](#tools-and-contribution) · [Evidence](#evidence-and-deliverables)
 
-## Latest SEO work — Phase 275
+## Latest SEO work — Phase 276
+
+**Server performance and agency recovery diagnosis:** Exact query 361 → 519 impressions, zero clicks both windows, position 15.6 → 11.3; agency guide 513 latest impressions at 10.6. Two public navigations timed out; stored indexed and Google smartphone live 10:56 AM Dubai passed. WordPress Site Health: median response 747 ms vs 600 ms threshold; page cache plugin detected but no client caching headers, OPcache not enabled, persistent object cache recommended, background updates flagged. No hosting console identified; source-level diagnostics and safe host remediation required. No production change or measured traffic uplift.
+
+![WordPress Site Health server performance flags and measured response](evidence/portfolio/phase-276-server-performance-diagnostic.svg)
+
+[Phase 276 diagnostic evidence](evidence/phase-verification-reports/organic-traffic-growth-phase-276-2026-12-30.md) · [Hosting recovery checklist](evidence/phase-verification-reports/phase-276-hosting-recovery-checklist.json)
+
+## Phase 275 — Homepage commercial CTR recovery
 
 **Homepage page-one click opportunity:** Exact “property development dubai” 271 impressions, zero clicks, average position 8.9; homepage 250 impressions at 2.8, zero clicks (92.3% of page-row impressions). Published controlled Rank Math title/description test; refreshed public metadata, unchanged H1/self-canonical, existing directory links and enquiry anchor verified. Google live 10:52 AM Dubai passed, indexed and crawl/indexing permitted; exact Google-tested metadata inconclusive. No recrawl request due prior quota; no measured uplift.
 
