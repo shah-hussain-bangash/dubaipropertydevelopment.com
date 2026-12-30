@@ -6,7 +6,7 @@
 
 > **Business challenge:** Improve qualified organic discovery and enquiries on an established Dubai real-estate website with weak click capture, indexing exclusions, overlapping search intent and mobile performance constraints.
 
-**Evidence through 30 December 2026 · Phase 295 · Dubai, UAE**
+**Evidence through 30 December 2026 · Phase 296 · Dubai, UAE**
 
 ## Daily SEO performance and implementation evidence
 
@@ -20,7 +20,13 @@ Daily reporting distinguishes verified production work from actual measured clic
 
 [Engineering results](#before-vs-after--verified-production-improvements) · [Search proof](#current-organic-traffic--how-we-are-improving-it) · [Implementation timeline](#implementation-timeline) · [Tools and ownership](#tools-and-contribution) · [Evidence](#evidence-and-deliverables)
 
-## Latest SEO work — Phase 295
+## Latest SEO work — Phase 296
+
+![Commercial click and enquiry readiness](evidence/portfolio/phase-296-commercial-enquiry-verification.svg)
+
+Fresh 28-day Search Console report: 63,802 impressions, 92 clicks (0.144% CTR). Two commercial queries had 768 impressions and zero clicks. Agency landing-page title and copy already targeted search intent; both buyer and agency enquiry destinations verified, no production edit. Two browser navigation timeouts preceded successful loading; Google smartphone live fetch passed at 3:10 PM Dubai. No measured traffic or lead uplift. [Phase 296 verification](evidence/phase-verification-reports/organic-traffic-growth-phase-296-2026-12-30.md) · [Structured evidence](evidence/implementation/phase-296-commercial-click-recovery.json)
+
+## Previous SEO work — Phase 295
 
 ![Developer directory investor trust evidence](evidence/portfolio/phase-295-developer-investor-trust.svg)
 
