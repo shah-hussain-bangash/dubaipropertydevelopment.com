@@ -1,0 +1,91 @@
+{
+  "phase": 308,
+  "date": "2026-12-30",
+  "timezone": "Asia/Dubai",
+  "query": "dubai properties agent portal",
+  "period": {
+    "start": "2026-12-01",
+    "end": "2026-12-28"
+  },
+  "property": {
+    "impressions": 208,
+    "clicks": 1,
+    "ctrPercent": 0.480769,
+    "averagePosition": 21.9
+  },
+  "pageRows": [
+    {
+      "path": "/agent-login/",
+      "impressions": 109,
+      "clicks": 1,
+      "averagePosition": 8.5
+    },
+    {
+      "path": "/agent/",
+      "impressions": 93,
+      "clicks": 0,
+      "averagePosition": 38.1
+    },
+    {
+      "path": "/property-broker-collaboration-dubai/",
+      "impressions": 6,
+      "clicks": 0,
+      "averagePosition": 16.2
+    }
+  ],
+  "login": {
+    "directBrowserTimeouts": 2,
+    "storedIndexed": true,
+    "googleLive": {
+      "time": "17:06",
+      "availableToGoogle": true,
+      "smartphone": true,
+      "crawlAllowed": true,
+      "fetchSuccessful": true,
+      "indexingAllowed": true,
+      "validBreadcrumbs": 1
+    }
+  },
+  "brokerArticle": {
+    "path": "/property-broker-collaboration-dubai/",
+    "postId": 44219,
+    "selfCanonical": true,
+    "keywordOnlyParagraphs": 120,
+    "targetTextWidgets": 12,
+    "targetHeadings": 13,
+    "removedInUnsavedEditor": [
+      "8c1c9a5",
+      "1c9439e",
+      "6b91f37",
+      "5f0fd12",
+      "aafdce8",
+      "016553e",
+      "cf6eb90",
+      "3f0f7a0",
+      "59f5f81"
+    ],
+    "remainingTargets": [
+      "f1de5b9",
+      "5760cd4",
+      "d8ab654",
+      "dc65312",
+      "99d984b",
+      "8d9bf60",
+      "3d24886",
+      "b0b01a0",
+      "fb70282",
+      "bc81392",
+      "dd2f2de",
+      "732f523",
+      "18bf32f",
+      "0f2576c",
+      "ddc7eff",
+      "b77a42a"
+    ],
+    "editorPreserved": true,
+    "published": false
+  },
+  "productionChange": false,
+  "measuredTrafficUplift": null,
+  "verifiedNewLeads": null
+}
