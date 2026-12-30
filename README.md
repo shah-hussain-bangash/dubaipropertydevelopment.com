@@ -6,7 +6,7 @@
 
 > **Business challenge:** Improve qualified organic discovery and enquiries on an established Dubai real-estate website with weak click capture, indexing exclusions, overlapping search intent and mobile performance constraints.
 
-**Evidence through 30 December 2026 · Phase 281 · Dubai, UAE**
+**Evidence through 30 December 2026 · Phase 282 · Dubai, UAE**
 
 ## Daily SEO performance and implementation evidence
 
@@ -20,7 +20,15 @@ Daily reporting distinguishes verified production work from actual measured clic
 
 [Engineering results](#before-vs-after--verified-production-improvements) · [Search proof](#current-organic-traffic--how-we-are-improving-it) · [Implementation timeline](#implementation-timeline) · [Tools and ownership](#tools-and-contribution) · [Evidence](#evidence-and-deliverables)
 
-## Latest SEO work — Phase 281
+## Latest SEO work — Phase 282
+
+**Contractor local click opportunity and reliability:** Exact local search query 'contractor near me': 272 impressions, zero clicks, average position 7.8, all attributed to the contractor directory. Google stored index and 12:00 PM Dubai smartphone live test passed before the attempted edit. Three direct browser navigation attempts did not complete (blank tabs), then navigation through a homepage link eventually rendered the directory with 43 non-guide H2 elements and existing local guidance. Page-specific heading proposal activated then deactivated because fresh production verification could not be established. No final deployed change or measured uplift; HTTP status and root cause unverified.
+
+![Contractor query and accessibility discrepancy](evidence/portfolio/phase-282-contractor-click-recovery.svg)
+
+[Phase 282 evidence](evidence/phase-verification-reports/organic-traffic-growth-phase-282-2026-12-30.md) · [Deactivated proposal code](evidence/implementation/phase-282-contractor-hero-proposal.php)
+
+## Phase 281 — Developer query click recovery
 
 **Developer query click recovery:** Fresh 28-day Web search: 92 clicks, 63.8K impressions, average position 42.5; exact 'dubai property developers' 577 impressions, zero clicks, position 24.3. Homepage 479 impressions, zero clicks, position 13.5 for that query. Published a seventh answer-first FAQ with contextual A–Z, Top 50 and DLD project-status links; original six questions, title, H1 and enquiry CTA retained. Public accordion opened and all three links visible. Google homepage smartphone live fetch 11:52 AM Dubai passed. No post-change uplift measured.
 

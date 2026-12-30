@@ -1,6 +1,6 @@
 # Organic search improvement and recovery — executive evidence
 **Website:** DubaiPropertyDevelopment.com  
-**Verified through:** 30 December 2026 (Dubai), Phase 281.  
+**Verified through:** 30 December 2026 (Dubai), Phase 282.  
 **Purpose:** Portfolio-ready distinction between verified SEO implementation, search visibility, traffic and conversion outcomes.
 
 ## Search performance (matched 28-day Web search windows)
@@ -15,6 +15,10 @@ Impressions grew substantially; clicks and average rankings declined. This is ob
 
 ## Historical baseline
 Phase 1 reported 530 clicks, 129,133 impressions, approximately 0.41% calculated CTR and average position 35.8 for 17 September–16 December 2026 (90 days). This longer, overlapping historical period is preserved; it is not compared directly against the latest 28-day period or represented as an implementation uplift.
+
+## Phase 282 — Contractor local search and access discrepancy
+- Exact local search query 'contractor near me': 272 impressions, zero clicks, average position 7.8, all attributed to the contractor directory. Google stored index and 12:00 PM Dubai smartphone live test passed before the attempted edit. Three direct browser navigation attempts did not complete (blank tabs), then navigation through a homepage link eventually rendered the directory with 43 non-guide H2 elements and existing local guidance. Page-specific heading proposal activated then deactivated because fresh production verification could not be established. No final deployed change or measured uplift; HTTP status and root cause unverified.
+- [Verification report](phase-verification-reports/organic-traffic-growth-phase-282-2026-12-30.md)
 
 ## Phase 281 — High-impression developer query recovery
 - Fresh 28-day Web search: 92 clicks, 63.8K impressions, average position 42.5; exact 'dubai property developers' 577 impressions, zero clicks, position 24.3. Homepage 479 impressions, zero clicks, position 13.5 for that query. Published a seventh answer-first FAQ with contextual A–Z, Top 50 and DLD project-status links; original six questions, title, H1 and enquiry CTA retained. Public accordion opened and all three links visible. Google homepage smartphone live fetch 11:52 AM Dubai passed. No post-change uplift measured.
