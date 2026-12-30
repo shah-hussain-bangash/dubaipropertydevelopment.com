@@ -6,7 +6,7 @@
 
 > **Business challenge:** Improve qualified organic discovery and enquiries on an established Dubai real-estate website with weak click capture, indexing exclusions, overlapping search intent and mobile performance constraints.
 
-**Evidence through 30 December 2026 · Phase 270 · Dubai, UAE**
+**Evidence through 30 December 2026 · Phase 271 · Dubai, UAE**
 
 ## Executive results at a glance
 
@@ -14,7 +14,15 @@
 
 [Engineering results](#before-vs-after--verified-production-improvements) · [Search proof](#current-organic-traffic--how-we-are-improving-it) · [Implementation timeline](#implementation-timeline) · [Tools and ownership](#tools-and-contribution) · [Evidence](#evidence-and-deliverables)
 
-## Latest SEO work — Phase 270
+## Latest SEO work — Phase 271
+
+**Investment-offers CTR and investor trust:** Exact page (1–28 Dec): 1,277 impressions, 0 clicks, 0% CTR, position 39.6, 98 query rows. Rank Math title/description and six Elementor widgets (responsive headings, risk and outlook copy) published; old 15%+ forecast and fixed allocation markers absent from refreshed production, canonical and two new qualified enquiry links verified. Google live 9:56 AM Dubai passed; revised heading, both answers and CTA in tested HTML. Recrawl request quota exceeded. Initial public view stale; admin reload 520, subsequent public refresh successful. Other historic sector claims remain; no measured traffic or lead uplift.
+
+![Phase 271 offers query opportunity and verified SEO implementation](evidence/portfolio/phase-271-investment-offers-recovery.svg)
+
+[Phase 271 verification](evidence/phase-verification-reports/organic-traffic-growth-phase-271-2026-12-30.md) · [Exact responsive editor inputs and rollback](evidence/implementation/phase-271-investment-offers-elementor-content.json)
+
+### Previous implementation — Phase 270
 
 **Investment click-capture and metadata:** Investment-URL filter (1–28 Dec): 18,526 impressions, 5 clicks, 0.027% calculated CTR, average position 60.0. Seven selected zero-click page rows accounted for 10,540 impressions; comparison article 2,078 at position 73.9. Published Rank Math title and description plus exact cover H1 replacement; fresh production verified all three, self-canonical and existing qualified enquiry links. Google live 9:40 AM Dubai passed (smartphone fetch successful, crawl/indexing allowed); stored indexed. No duplicate same-day recrawl. Offers page navigation timed out twice; other pages not edited, no measured traffic or lead uplift.
 

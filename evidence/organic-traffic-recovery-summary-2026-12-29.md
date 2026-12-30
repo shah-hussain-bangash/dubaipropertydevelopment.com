@@ -1,6 +1,6 @@
 # Organic search improvement and recovery — executive evidence
 **Website:** DubaiPropertyDevelopment.com  
-**Verified through:** 30 December 2026 (Dubai), Phase 270.  
+**Verified through:** 30 December 2026 (Dubai), Phase 271.  
 **Purpose:** Portfolio-ready distinction between verified SEO implementation, search visibility, traffic and conversion outcomes.
 
 ## Search performance (matched 28-day Web search windows)
@@ -15,6 +15,10 @@ Impressions grew substantially; clicks and average rankings declined. This is ob
 
 ## Historical baseline
 Phase 1 reported 530 clicks, 129,133 impressions, approximately 0.41% calculated CTR and average position 35.8 for 17 September–16 December 2026 (90 days). This longer, overlapping historical period is preserved; it is not compared directly against the latest 28-day period or represented as an implementation uplift.
+
+## Phase 271 — Commercial investment-offer recovery
+- **Investment-offers CTR and investor trust:** Exact page (1–28 Dec): 1,277 impressions, 0 clicks, 0% CTR, position 39.6, 98 query rows. Rank Math title/description and six Elementor widgets (responsive headings, risk and outlook copy) published; old 15%+ forecast and fixed allocation markers absent from refreshed production, canonical and two new qualified enquiry links verified. Google live 9:56 AM Dubai passed; revised heading, both answers and CTA in tested HTML. Recrawl request quota exceeded. Initial public view stale; admin reload 520, subsequent public refresh successful. Other historic sector claims remain; no measured traffic or lead uplift.
+- [Verification](phase-verification-reports/organic-traffic-growth-phase-271-2026-12-30.md) · [Editor inputs and rollback](implementation/phase-271-investment-offers-elementor-content.json) · [Visual evidence](portfolio/phase-271-investment-offers-recovery.svg)
 
 ## Phase 270 — Investment search snippet recovery
 - **Investment click-capture and metadata:** Investment-URL filter (1–28 Dec): 18,526 impressions, 5 clicks, 0.027% calculated CTR, average position 60.0. Seven selected zero-click page rows accounted for 10,540 impressions; comparison article 2,078 at position 73.9. Published Rank Math title and description plus exact cover H1 replacement; fresh production verified all three, self-canonical and existing qualified enquiry links. Google live 9:40 AM Dubai passed (smartphone fetch successful, crawl/indexing allowed); stored indexed. No duplicate same-day recrawl. Offers page navigation timed out twice; other pages not edited, no measured traffic or lead uplift.
