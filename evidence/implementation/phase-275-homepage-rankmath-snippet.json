@@ -1,0 +1,15 @@
+{
+  "phase": 275,
+  "url": "https://dubaipropertydevelopment.com/",
+  "status": "published",
+  "editor": "Rank Math",
+  "before": {
+    "title": "Dubai Property Development | Projects, Services &amp; Investment",
+    "description": "Compare Dubai developers and off-plan projects. Explore development services, property investment and land joint ventures. Request a proposal."
+  },
+  "after": {
+    "title": "Dubai Property Development | Projects, Developers & Services",
+    "description": "Find off-plan projects, compare Dubai developers and discuss land development, feasibility or joint ventures. Request a project or partnership proposal."
+  },
+  "rollback": "Restore original title and description via Rank Math homepage editor only; save and verify public metadata. Preserve other settings."
+}

@@ -6,7 +6,7 @@
 
 > **Business challenge:** Improve qualified organic discovery and enquiries on an established Dubai real-estate website with weak click capture, indexing exclusions, overlapping search intent and mobile performance constraints.
 
-**Evidence through 30 December 2026 · Phase 274 · Dubai, UAE**
+**Evidence through 30 December 2026 · Phase 275 · Dubai, UAE**
 
 ## Daily SEO performance and implementation evidence
 
@@ -20,7 +20,15 @@ Daily reporting distinguishes verified production work from actual measured clic
 
 [Engineering results](#before-vs-after--verified-production-improvements) · [Search proof](#current-organic-traffic--how-we-are-improving-it) · [Implementation timeline](#implementation-timeline) · [Tools and ownership](#tools-and-contribution) · [Evidence](#evidence-and-deliverables)
 
-## Latest SEO work — Phase 274
+## Latest SEO work — Phase 275
+
+**Homepage page-one click opportunity:** Exact “property development dubai” 271 impressions, zero clicks, average position 8.9; homepage 250 impressions at 2.8, zero clicks (92.3% of page-row impressions). Published controlled Rank Math title/description test; refreshed public metadata, unchanged H1/self-canonical, existing directory links and enquiry anchor verified. Google live 10:52 AM Dubai passed, indexed and crawl/indexing permitted; exact Google-tested metadata inconclusive. No recrawl request due prior quota; no measured uplift.
+
+![Homepage zero-click search opportunity and verified snippet test](evidence/portfolio/phase-275-homepage-ctr-recovery.svg)
+
+[Phase 275 evidence](evidence/phase-verification-reports/organic-traffic-growth-phase-275-2026-12-30.md) · [Exact metadata and rollback](evidence/implementation/phase-275-homepage-rankmath-snippet.json)
+
+## Phase 274 — Complete developer directory recovery
 
 **Complete directory traffic recovery:** Exact page matched 28-day clicks 45 → 13 (−71.1%), rounded impressions 9.91K → 12K, displayed CTR 0.5% → 0.1%, position 45.9 → 38.4. “Dubai developers list” 47 → 87 impressions, 1 → 0 clicks, position 17.3 → 20.0. Published one hero HTML widget with Dubai-specific H1, direct search answer and official register link. Fresh public content, self-canonical, all 2,023 A–Z entries, Emaar search 7 and reset, buyer and B2B form anchors verified. Google live 10:31 AM Dubai passed; stored indexed; exact fetched text inconclusive, no duplicate recrawl due daily quota. No measured traffic or lead uplift.
 
