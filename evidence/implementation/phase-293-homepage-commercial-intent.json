@@ -1,0 +1,121 @@
+{
+  "phase": 293,
+  "date": "2026-12-30",
+  "period": [
+    "2026-12-01",
+    "2026-12-28"
+  ],
+  "query": {
+    "text": "property development dubai",
+    "impressions": 271,
+    "clicks": 0,
+    "position": 8.9
+  },
+  "pages": [
+    {
+      "path": "/",
+      "impressions": 250,
+      "position": 2.8,
+      "clicks": 0
+    },
+    {
+      "path": "/real-estate-developers-in-dubai/",
+      "impressions": 14,
+      "position": 83.7,
+      "clicks": 0
+    },
+    {
+      "path": "/property-development-in-dubai/",
+      "impressions": 4,
+      "position": 65.8,
+      "clicks": 0
+    },
+    {
+      "path": "/buy-sale-and-invest/",
+      "impressions": 3,
+      "position": 94.3,
+      "clicks": 0
+    }
+  ],
+  "countries": [
+    {
+      "country": "United Arab Emirates",
+      "impressions": 238,
+      "position": 6.7,
+      "clicks": 0
+    },
+    {
+      "country": "India",
+      "impressions": 27,
+      "position": 29.4,
+      "clicks": 0
+    },
+    {
+      "country": "United Kingdom",
+      "impressions": 3,
+      "position": 5,
+      "clicks": 0
+    },
+    {
+      "country": "United States",
+      "impressions": 2,
+      "position": 4,
+      "clicks": 0
+    },
+    {
+      "country": "Australia",
+      "impressions": 1,
+      "position": 4,
+      "clicks": 0
+    }
+  ],
+  "devices": [
+    {
+      "device": "desktop",
+      "impressions": 187,
+      "clicks": 0,
+      "position": 10.8
+    },
+    {
+      "device": "mobile",
+      "impressions": 84,
+      "clicks": 0,
+      "position": 4.6
+    }
+  ],
+  "change": {
+    "post": 25371,
+    "widget": "2918fc5d",
+    "before": "Explore exceptional homes, investment opportunities <br>and development partnerships.",
+    "after": "Explore off-plan homes, property investments <br>and land development or joint venture options.",
+    "matched_once": true,
+    "published": true,
+    "reloaded_live_verified": true,
+    "title_preserved": true,
+    "description_preserved": true,
+    "canonical_preserved": true,
+    "hero_ctas_preserved": true,
+    "enquiry_anchor_present": true,
+    "mobile_preview": {
+      "width": 345,
+      "text_inside": true,
+      "heading_paragraph_actions_no_overlap": true,
+      "hero_scroll_width_exceeds_client_width": true,
+      "baseline_overflow_unknown": true
+    }
+  },
+  "google": {
+    "indexed": true,
+    "https": true,
+    "live_test_dubai": "14:37:31",
+    "smartphone_fetch": "successful",
+    "crawl_allowed": true,
+    "indexing_allowed": true,
+    "canonical": "https://dubaipropertydevelopment.com/",
+    "exact_tested_html_verified": false
+  },
+  "outcomes": {
+    "traffic_uplift_verified": false,
+    "lead_uplift_verified": false
+  }
+}
