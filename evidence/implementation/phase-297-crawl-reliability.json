@@ -1,0 +1,51 @@
+{
+  "phase": 297,
+  "date": "2026-12-30",
+  "crawlStats": {
+    "windowDays": 90,
+    "lastUpdated": "2026-12-28",
+    "requests": 10582,
+    "downloadBytes": 382225698,
+    "avgResponseMs": 1228,
+    "http200RoundedPercent": 95,
+    "serverErrors": {
+      "requests": 44,
+      "avgResponseMs": 9365,
+      "exampleRows": 42,
+      "reportedShare": "<1%"
+    },
+    "hostStatus": {
+      "serverConnectivity": "high fail rate last week",
+      "robotsFetch": "acceptable",
+      "dns": "acceptable"
+    }
+  },
+  "siteHealth": {
+    "earlierMedianMs": 747,
+    "currentMedianMs": 77,
+    "homepageChecks": 3,
+    "pageCachePluginDetected": true,
+    "clientCacheHeadersDetected": false,
+    "opcodeCacheEnabled": false,
+    "persistentObjectCacheRecommended": true,
+    "restApiPassed": true,
+    "loopbackPassed": true,
+    "httpsPassed": true,
+    "scheduledEventsPassed": true,
+    "criticalIssueCount": 1,
+    "recommendedImprovements": 5
+  },
+  "googleLive": {
+    "url": "https://dubaipropertydevelopment.com/project-development-funding/",
+    "date": "2026-12-30",
+    "timeDubai": "15:26",
+    "existingIndexed": true,
+    "smartphoneFetch": "successful",
+    "crawlAllowed": true,
+    "indexingAllowed": true,
+    "breadcrumbsValid": 1
+  },
+  "productionChanges": 0,
+  "originCauseVerified": false,
+  "trafficUpliftVerified": false
+}
