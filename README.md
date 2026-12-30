@@ -6,7 +6,7 @@
 
 > **Business challenge:** Improve qualified organic discovery and enquiries on an established Dubai real-estate website with weak click capture, indexing exclusions, overlapping search intent and mobile performance constraints.
 
-**Evidence through 30 December 2026 · Phase 306 · Dubai, UAE**
+**Evidence through 30 December 2026 · Phase 307 · Dubai, UAE**
 
 ## Daily SEO performance and implementation evidence
 
@@ -20,7 +20,13 @@ Daily reporting distinguishes verified production work from actual measured clic
 
 [Engineering results](#before-vs-after--verified-production-improvements) · [Search proof](#current-organic-traffic--how-we-are-improving-it) · [Implementation timeline](#implementation-timeline) · [Tools and ownership](#tools-and-contribution) · [Evidence](#evidence-and-deliverables)
 
-## Latest SEO work — Phase 306
+## Latest SEO work — Phase 307
+
+![UAE developer intent and URL consolidation](evidence/portfolio/phase-307-uae-developer-intent-consolidation.svg)
+
+Exact UAE Top 20 developer query: 143 impressions, zero clicks, position 10.5. Legacy Next Top 20 URL redirects to preferred Dubai Top 20 page; live sitemap includes preferred URL only, Top 50 has four direct links and no legacy links. Fresh legacy URL Google live fetch passed 5:00 PM, stored legacy index entry remains. No production change or measured traffic gain. [Phase 307 verification](evidence/phase-verification-reports/organic-traffic-growth-phase-307-2026-12-30.md) · [Structured evidence](evidence/implementation/phase-307-uae-developer-intent-consolidation.json)
+
+## Previous SEO work — Phase 306
 
 ![Developer shortlist diagnostics](evidence/portfolio/phase-306-developer-shortlist-diagnostics.svg)
 
