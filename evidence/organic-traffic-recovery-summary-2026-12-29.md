@@ -1,6 +1,6 @@
 # Organic search improvement and recovery — executive evidence
 **Website:** DubaiPropertyDevelopment.com  
-**Verified through:** 30 December 2026 (Dubai), Phase 269.  
+**Verified through:** 30 December 2026 (Dubai), Phase 270.  
 **Purpose:** Portfolio-ready distinction between verified SEO implementation, search visibility, traffic and conversion outcomes.
 
 ## Search performance (matched 28-day Web search windows)
@@ -15,6 +15,10 @@ Impressions grew substantially; clicks and average rankings declined. This is ob
 
 ## Historical baseline
 Phase 1 reported 530 clicks, 129,133 impressions, approximately 0.41% calculated CTR and average position 35.8 for 17 September–16 December 2026 (90 days). This longer, overlapping historical period is preserved; it is not compared directly against the latest 28-day period or represented as an implementation uplift.
+
+## Phase 270 — Investment search snippet recovery
+- **Investment click-capture and metadata:** Investment-URL filter (1–28 Dec): 18,526 impressions, 5 clicks, 0.027% calculated CTR, average position 60.0. Seven selected zero-click page rows accounted for 10,540 impressions; comparison article 2,078 at position 73.9. Published Rank Math title and description plus exact cover H1 replacement; fresh production verified all three, self-canonical and existing qualified enquiry links. Google live 9:40 AM Dubai passed (smartphone fetch successful, crawl/indexing allowed); stored indexed. No duplicate same-day recrawl. Offers page navigation timed out twice; other pages not edited, no measured traffic or lead uplift.
+- [Verification](phase-verification-reports/organic-traffic-growth-phase-270-2026-12-30.md) · [Editor inputs and rollback](implementation/phase-270-investment-snippet-and-heading.json) · [Visual evidence](portfolio/phase-270-investment-snippet-recovery.svg)
 
 ## Phase 269 — Investment trust and authoritative evidence
 - Six sections replaced and one disclosure appended on each responsive variant (14 widgets). Seven targeted unsupported claim markers absent; three official DLD sources linked; qualified CTA added before promotional banner.

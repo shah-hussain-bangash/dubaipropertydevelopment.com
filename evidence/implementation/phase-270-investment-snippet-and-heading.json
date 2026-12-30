@@ -1,0 +1,54 @@
+{
+  "phase": 270,
+  "date": "2026-12-30",
+  "url": "https://dubaipropertydevelopment.com/real-estate-investment-in-dubai/",
+  "scope": "WordPress Rank Math snippet and Elementor article cover only; no slug, canonical, article body, form, hosting or schema changes",
+  "metadata": {
+    "before": {
+      "title": "Real Estate Investment In Dubai – Complete Guide",
+      "description": "Discover everything about Real Estate Investment In Dubai, including high ROI opportunities, investment strategies, rental yields, and expert tips."
+    },
+    "editor_input": {
+      "title": "Real Estate Investment in Dubai: Routes, Costs & Risks",
+      "description": "Compare Dubai rental property, off-plan and development investments. Review costs, net yield, risks, project checks and investor enquiries."
+    },
+    "production": {
+      "title": "Real Estate Investment In Dubai: Routes, Costs & Risks",
+      "description": "Compare Dubai rental property, off-plan and development investments. Review costs, net yield, risks, project checks and investor enquiries."
+    },
+    "rollback": "Restore both before values in Rank Math Edit Snippet and save; verify production."
+  },
+  "elementor": {
+    "widget": "0e9d2a37",
+    "label": "Article title and photograph",
+    "before_html": "<div class=\"read-cover\"><img src=\"/wp-content/uploads/2026/12/dpd-journal-120.avif\" alt=\"\" fetchpriority=\"high\"><div class=\"read-wrap\"><a href=\"/real-estate-developers-in-dubai/\">←   Dubai property journal</a><h1>Best Real Estate Investment In Dubai – Complete Guide For High ROI</h1><div class=\"read-info\"><b>Investment</b> · <time datetime=\"2026-03-25\">25 Mar 2026</time> · 12 min read</div></div></div>",
+    "after_html": "<div class=\"read-cover\"><img src=\"/wp-content/uploads/2026/12/dpd-journal-120.avif\" alt=\"\" fetchpriority=\"high\"><div class=\"read-wrap\"><a href=\"/real-estate-developers-in-dubai/\">←   Dubai property journal</a><h1>Real Estate Investment in Dubai: Compare Routes, Costs and Risks</h1><div class=\"read-info\"><b>Investment</b> · <time datetime=\"2026-03-25\">25 Mar 2026</time> · 12 min read</div></div></div>",
+    "rollback": "Restore before_html in the same widget, publish and verify production."
+  },
+  "verification": {
+    "public_title": "Real Estate Investment In Dubai: Routes, Costs & Risks",
+    "public_description": "Compare Dubai rental property, off-plan and development investments. Review costs, net yield, risks, project checks and investor enquiries.",
+    "public_h1": [
+      "Real Estate Investment in Dubai: Compare Routes, Costs and Risks"
+    ],
+    "canonical": "https://dubaipropertydevelopment.com/real-estate-investment-in-dubai/",
+    "existing_enquiry_href": "/top-property-development/#enquiry",
+    "existing_link_labels": [
+      "Request project-specific investment information",
+      "Request a Dubai investment-route comparison",
+      "Discuss your Dubai property investment requirements"
+    ],
+    "google": {
+      "stored": "Indexed",
+      "live": "URL is available to Google; page can be indexed",
+      "test_local": "2026-12-30 09:40 Asia/Dubai",
+      "crawler": "Google Inspection Tool smartphone",
+      "crawl_allowed": true,
+      "fetch": "Successful",
+      "indexing_allowed": true,
+      "new_request": false,
+      "reason": "Same-day request already accepted in Phase 267"
+    },
+    "limits": "No Google-tested HTML content comparison, independent anonymous session, lead submission, post-change traffic measurement or mobile visual retest in Phase 270."
+  }
+}
