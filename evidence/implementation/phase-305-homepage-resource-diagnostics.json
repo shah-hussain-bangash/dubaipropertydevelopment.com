@@ -1,0 +1,51 @@
+{
+  "phase": 305,
+  "date": "2026-12-30",
+  "url": "https://dubaipropertydevelopment.com/",
+  "signed_in_dom": {
+    "hero": {
+      "format": "AVIF",
+      "loading": "eager",
+      "fetchpriority": "high",
+      "decoding": "async"
+    },
+    "lower_project_images_lazy": true,
+    "forms": 3,
+    "elementor_links": 76,
+    "ahrefs_async": true,
+    "google_font_preconnect": true,
+    "dominant_font": "DM Sans"
+  },
+  "popup_maker": {
+    "total": 50,
+    "published": 45,
+    "drafts": 5,
+    "settings_changed": false
+  },
+  "google_live": {
+    "time_dubai": "16:45",
+    "http_status": 200,
+    "indexed_before_test": true,
+    "fetch": "successful",
+    "crawl_allowed": true,
+    "indexing_allowed": true,
+    "resources_total": 46,
+    "resources_failed": 2,
+    "resource_failures": [
+      "DM Sans font",
+      "NitroPack endpoint"
+    ],
+    "console_messages": 50,
+    "console_severity": {
+      "info": 50
+    }
+  },
+  "prior_contractor": {
+    "phase": 304,
+    "total_resources": 151,
+    "failed_resources": 5,
+    "console_messages": 4
+  },
+  "production_change": false,
+  "traffic_uplift_verified": false
+}
