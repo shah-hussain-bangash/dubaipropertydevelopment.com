@@ -6,7 +6,7 @@
 
 > **Business challenge:** Improve qualified organic discovery and enquiries on an established Dubai real-estate website with weak click capture, indexing exclusions, overlapping search intent and mobile performance constraints.
 
-**Evidence through 30 December 2026 · Phase 282 · Dubai, UAE**
+**Evidence through 30 December 2026 · Phase 283 · Dubai, UAE**
 
 ## Daily SEO performance and implementation evidence
 
@@ -20,7 +20,15 @@ Daily reporting distinguishes verified production work from actual measured clic
 
 [Engineering results](#before-vs-after--verified-production-improvements) · [Search proof](#current-organic-traffic--how-we-are-improving-it) · [Implementation timeline](#implementation-timeline) · [Tools and ownership](#tools-and-contribution) · [Evidence](#evidence-and-deliverables)
 
-## Latest SEO work — Phase 282
+## Latest SEO work — Phase 283
+
+**Commercial development query recovery:** Validated contractor query geography/device: all 272 recorded impressions UAE and desktop, zero clicks, position 7.8; direct navigation again timed out and prior proposal stayed inactive. Separate exact query 'dubai real estate development' 249 impressions, zero clicks, position 15.5; homepage 221 impressions, zero clicks at 9.5. Published specific development studio introduction in one existing HTML widget; CTA, title/description, seven FAQs and enquiry anchor preserved. Google homepage smartphone fetch 12:13 PM Dubai passed. Stage tabs present but Build selection did not visibly change during test; cause not established. No post-change organic uplift.
+
+![Commercial query and local audience evidence](evidence/portfolio/phase-283-commercial-query-recovery.svg)
+
+[Phase 283 evidence](evidence/phase-verification-reports/organic-traffic-growth-phase-283-2026-12-30.md) · [Exact copy and rollback](evidence/implementation/phase-283-homepage-development-copy.json)
+
+## Phase 282 — Contractor query and access discrepancy
 
 **Contractor local click opportunity and reliability:** Exact local search query 'contractor near me': 272 impressions, zero clicks, average position 7.8, all attributed to the contractor directory. Google stored index and 12:00 PM Dubai smartphone live test passed before the attempted edit. Three direct browser navigation attempts did not complete (blank tabs), then navigation through a homepage link eventually rendered the directory with 43 non-guide H2 elements and existing local guidance. Page-specific heading proposal activated then deactivated because fresh production verification could not be established. No final deployed change or measured uplift; HTTP status and root cause unverified.
 
