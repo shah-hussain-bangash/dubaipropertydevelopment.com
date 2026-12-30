@@ -1,0 +1,101 @@
+{
+  "phase": 298,
+  "date": "2026-12-30",
+  "historicalErrorDate": "2026-12-28",
+  "tests": [
+    {
+      "page": "/joint-venture-offer-for-plot-owner/",
+      "timeDubai": "15:35",
+      "indexed": true,
+      "fetch": "successful",
+      "crawlAllowed": true,
+      "indexingAllowed": true,
+      "breadcrumbsValid": 1,
+      "browserTimeout": true,
+      "eventuallyLoaded": true,
+      "visibleSubmissionControl": true
+    },
+    {
+      "page": "/dubai-real-estate-market-forecast/",
+      "timeDubai": "15:36",
+      "indexed": true,
+      "fetch": "successful",
+      "crawlAllowed": true,
+      "indexingAllowed": true,
+      "breadcrumbsValid": 1,
+      "browserLoaded": true
+    }
+  ],
+  "forecastAudit": {
+    "pageId": 45198,
+    "keywordWidgets": 12,
+    "keywordParagraphs": 120,
+    "headingWidgets": 12,
+    "pairs": [
+      {
+        "textWidget": "e545f76",
+        "headingWidget": "d7aa463",
+        "paragraphs": 10
+      },
+      {
+        "textWidget": "d5ec435",
+        "headingWidget": "8b32a0f",
+        "paragraphs": 10
+      },
+      {
+        "textWidget": "7970062",
+        "headingWidget": "e72100f",
+        "paragraphs": 10
+      },
+      {
+        "textWidget": "8c68e8b",
+        "headingWidget": "6d0f3c8",
+        "paragraphs": 10
+      },
+      {
+        "textWidget": "4c7ef34",
+        "headingWidget": "7f11794",
+        "paragraphs": 10
+      },
+      {
+        "textWidget": "3546e36",
+        "headingWidget": "bdb73fe",
+        "paragraphs": 10
+      },
+      {
+        "textWidget": "5439eb8",
+        "headingWidget": "85e4419",
+        "paragraphs": 10
+      },
+      {
+        "textWidget": "418fe9b",
+        "headingWidget": "6e52673",
+        "paragraphs": 10
+      },
+      {
+        "textWidget": "93d93f2",
+        "headingWidget": "652020e",
+        "paragraphs": 10
+      },
+      {
+        "textWidget": "d37d681",
+        "headingWidget": "5022c19",
+        "paragraphs": 10
+      },
+      {
+        "textWidget": "96fd740",
+        "headingWidget": "692b4df",
+        "paragraphs": 10
+      },
+      {
+        "textWidget": "a55cfe5",
+        "headingWidget": "8eda6ac",
+        "paragraphs": 10
+      }
+    ],
+    "unsupportedNumericalClaimsRequireReview": true
+  },
+  "productionChanges": 0,
+  "hostRootCauseVerified": false,
+  "trafficUpliftVerified": false
+}
