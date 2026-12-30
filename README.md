@@ -6,7 +6,7 @@
 
 > **Business challenge:** Improve qualified organic discovery and enquiries on an established Dubai real-estate website with weak click capture, indexing exclusions, overlapping search intent and mobile performance constraints.
 
-**Evidence through 30 December 2026 · Phase 308 · Dubai, UAE**
+**Evidence through 30 December 2026 · Phase 309 · Dubai, UAE**
 
 ## Daily SEO performance and implementation evidence
 
@@ -20,7 +20,13 @@ Daily reporting distinguishes verified production work from actual measured clic
 
 [Engineering results](#before-vs-after--verified-production-improvements) · [Search proof](#current-organic-traffic--how-we-are-improving-it) · [Implementation timeline](#implementation-timeline) · [Tools and ownership](#tools-and-contribution) · [Evidence](#evidence-and-deliverables)
 
-## Latest SEO work — Phase 308
+## Latest SEO work — Phase 309
+
+![Broker collaboration before-and-after cleanup](evidence/portfolio/phase-309-broker-keyword-cleanup.svg)
+
+Completed authorized Elementor cleanup of broker collaboration article: 120 keyword-only paragraphs and 25 redundant widgets removed; all 20 substantive text widgets, title, H1, canonical, agency links and four forms preserved. Live production verified; Google smartphone fetch passed 5:27 PM. No post-change measured traffic or lead growth. [Phase 309 verification](evidence/phase-verification-reports/organic-traffic-growth-phase-309-2026-12-30.md) · [Structured evidence](evidence/implementation/phase-309-broker-keyword-cleanup.json)
+
+## Previous SEO work — Phase 308
 
 ![Agency portal content audit](evidence/portfolio/phase-308-agency-portal-content-audit.svg)
 
