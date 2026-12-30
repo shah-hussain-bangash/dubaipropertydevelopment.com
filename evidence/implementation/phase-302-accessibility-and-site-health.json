@@ -1,0 +1,36 @@
+{
+  "phase": 302,
+  "date": "2026-12-30",
+  "agency_page": "https://dubaipropertydevelopment.com/top-10-real-estate-agencies-in-dubai/",
+  "browser": {
+    "agency_navigation_timeouts": 2,
+    "timeout_type": "CDP navigation deadline",
+    "homepage": "loaded",
+    "wordpress_dashboard": "loaded",
+    "http_status_confirmed": false
+  },
+  "site_health": {
+    "critical": 1,
+    "recommended": 5,
+    "automatic_core_updates_blocked": true,
+    "opcache_enabled": false,
+    "persistent_object_cache_recommended": true,
+    "homepage_median_ms": 76,
+    "homepage_request_count": 3,
+    "page_cache_plugin_detected": true,
+    "client_cache_headers_detected": false,
+    "rest_api": "passed",
+    "loopback": "passed",
+    "scheduled_events": "passed",
+    "https": "passed"
+  },
+  "previous_google_live_test": {
+    "phase": 301,
+    "time_dubai": "16:08",
+    "result": "passed"
+  },
+  "fresh_google_test": false,
+  "conversion_verified": false,
+  "production_change": false,
+  "traffic_uplift_verified": false
+}
