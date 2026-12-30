@@ -6,7 +6,7 @@
 
 > **Business challenge:** Improve qualified organic discovery and enquiries on an established Dubai real-estate website with weak click capture, indexing exclusions, overlapping search intent and mobile performance constraints.
 
-**Evidence through 29 December 2026 · Phase 266 · Dubai, UAE**
+**Evidence through 30 December 2026 · Phase 267 · Dubai, UAE**
 
 ## Executive results at a glance
 
@@ -14,7 +14,15 @@
 
 [Engineering results](#before-vs-after--verified-production-improvements) · [Search proof](#current-organic-traffic--how-we-are-improving-it) · [Implementation timeline](#implementation-timeline) · [Tools and ownership](#tools-and-contribution) · [Evidence](#evidence-and-deliverables)
 
-## Latest SEO work — Phase 266
+## Latest SEO work — Phase 267
+
+**Dubai investment query attribution:** Exact query 21 → 479 impressions (+2,180.95%), clicks 0 → 0, position 24.8 → 48.2 over matched 28-day windows. Six URL rows; strongest exposure 181 for purchase guide, 158 for ROI guide, 118 for comparison article. Two responsive comparison article widgets replaced keyword repetition and unsupported success claim with differentiated purchase/ROI links and qualified investor CTA. Fresh public HTML, mobile preview, self-canonical and all three destinations verified. Google live 9:03 AM Dubai passed; answer, links and risk statement seen in fetched HTML; priority recrawl accepted. No harmful cannibalization established, no post-change uplift measured. Other legacy copy and return banner remain.
+
+![Phase 267 investment keyword attribution and verified intent routing](evidence/portfolio/phase-267-investment-attribution.svg)
+
+[Phase 267 verification](evidence/phase-verification-reports/organic-traffic-growth-phase-267-2026-12-30.md) · [Actual editor inputs and rollback](evidence/implementation/phase-267-investment-route-elementor-content.json)
+
+### Previous implementation — Phase 266
 
 **High-ROI investment ranking recovery:** Exact page matched-week impressions 1,350 → 422 (−68.74%), clicks 0 → 0, average position 50.6 → 75.9. “Dubai real estate investment” position 12.6 → 44.4; all ten leading latest-impression query rows worsened in rank. Two responsive introductory widgets expanded with high-yield comparison, net/total return distinction, risk disclaimer and qualified investor enquiry; prior DLD links and illustration retained. Fresh production, canonical, mobile preview and direct form anchor verified. Google live 5:37 PM Dubai passed; updated answer, disclaimer and CTA in fetched HTML. Prior daily crawl-request quota reached; no new request. Existing projected-return banner remains to be substantiated. No measured post-change traffic or lead uplift.
 

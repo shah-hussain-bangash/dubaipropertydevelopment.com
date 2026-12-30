@@ -1,6 +1,6 @@
 # Organic search improvement and recovery — executive evidence
 **Website:** DubaiPropertyDevelopment.com  
-**Verified through:** 29 December 2026 (Dubai), Phase 266.  
+**Verified through:** 30 December 2026 (Dubai), Phase 267.  
 **Purpose:** Portfolio-ready distinction between verified SEO implementation, search visibility, traffic and conversion outcomes.
 
 ## Search performance (matched 28-day Web search windows)
@@ -15,6 +15,12 @@ Impressions grew substantially; clicks and average rankings declined. This is ob
 
 ## Historical baseline
 Phase 1 reported 530 clicks, 129,133 impressions, approximately 0.41% calculated CTR and average position 35.8 for 17 September–16 December 2026 (90 days). This longer, overlapping historical period is preserved; it is not compared directly against the latest 28-day period or represented as an implementation uplift.
+
+## Phase 267 — Dubai investment keyword attribution and intent routing
+- Exact query 21 → 479 impressions, 0 clicks both periods, position 24.8 → 48.2; six URLs. Purchase guide 181, ROI guide 158, comparison article 118 impressions. Multiple URLs alone do not demonstrate harmful cannibalization.
+- Two responsive comparison article widgets replaced repetitive unsupported success wording with a route comparison, links to buying guide and yield guide and qualified investor CTA. Public HTML, mobile and direct destinations verified.
+- Google live 9:03 AM Dubai passed; answer, disclaimer and three links found in tested HTML; priority recrawl accepted. No confirmed post-change uplift; remaining legacy copy and promotional banner require review.
+- [Verification](phase-verification-reports/organic-traffic-growth-phase-267-2026-12-30.md) · [Editor inputs](implementation/phase-267-investment-route-elementor-content.json) · [Visual evidence](portfolio/phase-267-investment-attribution.svg)
 
 ## Phase 266 — High-ROI investment ranking recovery
 - Exact page impressions 1,350 → 422 (−68.74%), clicks 0 → 0, position 50.6 → 75.9; all ten leading latest-impression query rows worsened. Dubai real estate investment 46 → 12 impressions, position 12.6 → 44.4.
