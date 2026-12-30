@@ -8,6 +8,12 @@
 
 **Evidence through 30 December 2026 · Phase 274 · Dubai, UAE**
 
+## Daily SEO performance and implementation evidence
+
+[Daily SEO evidence archive](evidence/daily-seo/README.md) · [30 December 2026 improvement record](evidence/daily-seo/2026-12-30.md)
+
+Daily reporting distinguishes verified production work from actual measured click, ranking and lead changes. Current recovery target: restore 184 organic Google clicks per matched 28-day period; no guaranteed outcome.
+
 ## Executive results at a glance
 
 ![Executive evidence snapshot: Phase 95 Lighthouse 35 to 63; impressions +46.9%; Google live fetches 0/3 to 3/3; organic clicks −49.7%.](evidence/portfolio/executive-evidence-snapshot.svg)
