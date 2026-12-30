@@ -6,7 +6,7 @@
 
 > **Business challenge:** Improve qualified organic discovery and enquiries on an established Dubai real-estate website with weak click capture, indexing exclusions, overlapping search intent and mobile performance constraints.
 
-**Evidence through 30 December 2026 · Phase 280 · Dubai, UAE**
+**Evidence through 30 December 2026 · Phase 281 · Dubai, UAE**
 
 ## Daily SEO performance and implementation evidence
 
@@ -20,7 +20,15 @@ Daily reporting distinguishes verified production work from actual measured clic
 
 [Engineering results](#before-vs-after--verified-production-improvements) · [Search proof](#current-organic-traffic--how-we-are-improving-it) · [Implementation timeline](#implementation-timeline) · [Tools and ownership](#tools-and-contribution) · [Evidence](#evidence-and-deliverables)
 
-## Latest SEO work — Phase 280
+## Latest SEO work — Phase 281
+
+**Developer query click recovery:** Fresh 28-day Web search: 92 clicks, 63.8K impressions, average position 42.5; exact 'dubai property developers' 577 impressions, zero clicks, position 24.3. Homepage 479 impressions, zero clicks, position 13.5 for that query. Published a seventh answer-first FAQ with contextual A–Z, Top 50 and DLD project-status links; original six questions, title, H1 and enquiry CTA retained. Public accordion opened and all three links visible. Google homepage smartphone live fetch 11:52 AM Dubai passed. No post-change uplift measured.
+
+![Developer query attribution and homepage FAQ](evidence/portfolio/phase-281-developer-query-recovery.svg)
+
+[Phase 281 evidence](evidence/phase-verification-reports/organic-traffic-growth-phase-281-2026-12-30.md) · [Exact FAQ HTML and rollback](evidence/implementation/phase-281-homepage-developer-faq.html)
+
+## Phase 280 — Investment scenario clarity
 
 **Investment scenario clarity:** Published page-scoped dynamic calculator labels and stronger risk disclosure on Top 20 directory. Both fixed scenarios toggled successfully; existing calculations, 20 profiles, 20 official links and investment CTA preserved; destination rendered with visible enquiry form. Previously corrected promotional cards remain. Google stored index and new smartphone live fetch 11:43 AM Dubai passed. No post-change traffic or lead uplift verified.
 
