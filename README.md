@@ -6,7 +6,7 @@
 
 > **Business challenge:** Improve qualified organic discovery and enquiries on an established Dubai real-estate website with weak click capture, indexing exclusions, overlapping search intent and mobile performance constraints.
 
-**Evidence through 30 December 2026 · Phase 296 · Dubai, UAE**
+**Evidence through 30 December 2026 · Phase 297 · Dubai, UAE**
 
 ## Daily SEO performance and implementation evidence
 
@@ -20,7 +20,13 @@ Daily reporting distinguishes verified production work from actual measured clic
 
 [Engineering results](#before-vs-after--verified-production-improvements) · [Search proof](#current-organic-traffic--how-we-are-improving-it) · [Implementation timeline](#implementation-timeline) · [Tools and ownership](#tools-and-contribution) · [Evidence](#evidence-and-deliverables)
 
-## Latest SEO work — Phase 296
+## Latest SEO work — Phase 297
+
+![Server reliability evidence](evidence/portfolio/phase-297-server-reliability.svg)
+
+Google 90-day crawl report: 10,582 requests, 44 server errors averaging 9,365 ms vs 1,228 ms overall; host connectivity high failure rate last week. Current WordPress homepage cache sample 77 ms median, but sustained origin stability unverified. Previously failed funding URL passed smartphone live test at 3:26 PM Dubai. No production change or measured traffic uplift. [Phase 297 verification](evidence/phase-verification-reports/organic-traffic-growth-phase-297-2026-12-30.md) · [Structured evidence](evidence/implementation/phase-297-crawl-reliability.json)
+
+## Previous SEO work — Phase 296
 
 ![Commercial click and enquiry readiness](evidence/portfolio/phase-296-commercial-enquiry-verification.svg)
 
