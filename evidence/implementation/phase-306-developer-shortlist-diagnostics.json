@@ -1,0 +1,83 @@
+{
+  "phase": 306,
+  "date": "2026-12-30",
+  "timezone": "Asia/Dubai",
+  "source": "Google Search Console live UI and production browser",
+  "period": {
+    "start": "2026-12-01",
+    "end": "2026-12-28"
+  },
+  "query": "top 20 developers in dubai",
+  "property": {
+    "impressions": 100,
+    "clicks": 0,
+    "ctrPercent": 0,
+    "averagePosition": 8.2
+  },
+  "pageRows": [
+    {
+      "path": "/top-50-property-developers-in-dubai/",
+      "impressions": 66,
+      "clicks": 0,
+      "averagePosition": 8.2
+    },
+    {
+      "path": "/",
+      "impressions": 23,
+      "clicks": 0,
+      "averagePosition": 6
+    },
+    {
+      "path": "/top-20-developers/",
+      "impressions": 13,
+      "clicks": 0,
+      "averagePosition": 7.8
+    },
+    {
+      "path": "/list-of-next-top-20-developers-in-dubai/",
+      "impressions": 6,
+      "clicks": 0,
+      "averagePosition": 8.8
+    },
+    {
+      "path": "/complete-list-of-developers-in-dubai/",
+      "impressions": 1,
+      "clicks": 0,
+      "averagePosition": 1
+    },
+    {
+      "path": "/real-estate-developers-in-dubai/",
+      "impressions": 1,
+      "clicks": 0,
+      "averagePosition": 93
+    }
+  ],
+  "pageRowsNonAdditive": true,
+  "checks": {
+    "top20TitleRelevant": true,
+    "top20SelfCanonical": true,
+    "top50SelfCanonical": true,
+    "top50ExistingLinksToTop20": 4,
+    "initialProfiles": 20,
+    "search": "Emaar",
+    "matchingProfiles": 1,
+    "match": "Emaar Properties",
+    "enquiryDialogOpened": true,
+    "requirementsPrefilled": true,
+    "restoredProfiles": 20,
+    "submitted": false
+  },
+  "googleLive": {
+    "time": "16:52",
+    "alreadyIndexed": true,
+    "availableToGoogle": true,
+    "canBeIndexed": true,
+    "crawlAllowed": true,
+    "fetchSuccessful": true,
+    "indexingAllowed": true,
+    "validBreadcrumbs": 1
+  },
+  "productionChange": false,
+  "measuredTrafficUplift": null,
+  "verifiedNewLeads": null
+}
