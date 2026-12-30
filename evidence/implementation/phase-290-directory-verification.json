@@ -1,0 +1,52 @@
+{
+  "phase": 290,
+  "status": "diagnostic_only_no_production_mutation",
+  "page": "https://dubaipropertydevelopment.com/complete-list-of-developers-in-dubai/",
+  "period": "2026-12-01 to 2026-12-28",
+  "page_metrics": {
+    "impressions": 12044,
+    "clicks": 13,
+    "ctr_percent": 0.10793756227167055,
+    "average_position": 38.4
+  },
+  "tests": {
+    "az_groups": 26,
+    "az_entries": 2023,
+    "emaar_results": 7,
+    "z_filter_total": 24,
+    "z_next": "13–24 of 24",
+    "reset": "1–12 of 2,023",
+    "buyer_anchor": true,
+    "b2b_anchor": true,
+    "form_submission": false,
+    "indexed": true,
+    "google_live_fetch": "successful",
+    "crawl_allowed": true,
+    "indexing_allowed": true,
+    "breadcrumb_valid": 1,
+    "live_test_dubai": "2026-12-30 13:59:00"
+  },
+  "source_mismatch": {
+    "widget": "a89c573",
+    "status": "observed; origin unverified; no modification"
+  },
+  "redirect": {
+    "source": "/list-of-next-top-20-developers-in-dubai/",
+    "destination": "/top-20-developers/"
+  },
+  "hypothetical_ctr_scenarios": [
+    {
+      "ctr_percent": 0.5,
+      "rounded_clicks": 60
+    },
+    {
+      "ctr_percent": 1,
+      "rounded_clicks": 120
+    },
+    {
+      "ctr_percent": 2,
+      "rounded_clicks": 241
+    }
+  ],
+  "uplift_verified": false
+}
