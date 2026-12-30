@@ -1,0 +1,10 @@
+{
+  "phase": 278,
+  "date": "2026-12-30",
+  "page": "https://dubaipropertydevelopment.com/",
+  "component": "Elementor partnership text widget",
+  "before": "For property agencies, finance providers, contractors, suppliers and professional partners.",
+  "after": "For property agencies, finance providers, contractors, suppliers and professional partners. Buyers and investors can <a href=\"/top-10-real-estate-agencies-in-dubai/\">compare real estate agencies in Dubai</a> before making an enquiry.",
+  "rollback": "Replace only the modified paragraph with before and publish; confirm live page and existing enquiry CTA.",
+  "validation": "Public homepage link visible; Google live test 11:20 AM Dubai successful; exact Google tested HTML not checked."
+}
