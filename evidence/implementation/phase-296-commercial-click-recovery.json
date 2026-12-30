@@ -1,0 +1,64 @@
+{
+  "phase": 296,
+  "date": "2026-12-30",
+  "timezone": "Asia/Dubai",
+  "period": {
+    "start": "2026-12-01",
+    "end": "2026-12-28"
+  },
+  "site": {
+    "clicks": 92,
+    "impressions": 63802,
+    "ctrPercent": 0.14419610670511895,
+    "averagePosition": 42.5
+  },
+  "queries": [
+    {
+      "query": "top real estate companies in dubai",
+      "clicks": 0,
+      "impressions": 519,
+      "averagePosition": 11.3,
+      "leadingPage": "/top-10-real-estate-agencies-in-dubai/",
+      "leadingPageImpressions": 513,
+      "leadingPagePosition": 10.6
+    },
+    {
+      "query": "dubai real estate development",
+      "clicks": 0,
+      "impressions": 249,
+      "averagePosition": 15.5,
+      "leadingPage": "/",
+      "leadingPageImpressions": 221,
+      "leadingPagePosition": 9.5
+    }
+  ],
+  "verification": {
+    "browserNavigationTimeouts": 2,
+    "subsequentlyLoaded": true,
+    "productionEdits": 0,
+    "paths": [
+      {
+        "path": "/top-property-development/#enquiry",
+        "anchorPresent": true,
+        "visibleForms": 2
+      },
+      {
+        "path": "/real-estate-agency/#agency-registration",
+        "anchorPresent": true,
+        "visibleForms": 2
+      }
+    ],
+    "formSubmitted": false,
+    "google": {
+      "time": "15:10",
+      "indexed": true,
+      "liveAvailable": true,
+      "smartphoneFetch": "successful",
+      "crawlAllowed": true,
+      "indexingAllowed": true,
+      "validBreadcrumbs": 1
+    }
+  },
+  "trafficUpliftVerified": false,
+  "leadUpliftVerified": false
+}
