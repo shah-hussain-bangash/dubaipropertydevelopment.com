@@ -1,0 +1,67 @@
+{
+  "phase": 304,
+  "date": "2026-12-30",
+  "period": {
+    "start": "2026-12-01",
+    "end": "2026-12-28"
+  },
+  "query": {
+    "text": "contractor near me",
+    "clicks": 0,
+    "impressions": 272,
+    "ctr": 0,
+    "average_position": 7.8
+  },
+  "url": "https://dubaipropertydevelopment.com/list-of-contractor/",
+  "google_live": {
+    "display_time_dubai": "16:37",
+    "crawl_timestamp_dubai": "16:38:05",
+    "http_status": 200,
+    "fetch": "successful",
+    "crawl_allowed": true,
+    "indexing_allowed": true,
+    "indexed_before_test": true,
+    "breadcrumb_valid": 1,
+    "resources_total": 151,
+    "resources_failed": 5,
+    "resource_failures": [
+      {
+        "category": "analytics script",
+        "provider": "Ahrefs",
+        "cause": "robots.txt"
+      },
+      {
+        "category": "font",
+        "family": "Inter",
+        "cause": "other error"
+      },
+      {
+        "category": "font",
+        "family": "Jost",
+        "cause": "other error"
+      },
+      {
+        "category": "font",
+        "family": "Montserrat",
+        "cause": "other error"
+      },
+      {
+        "category": "other",
+        "provider": "NitroPack",
+        "cause": "other error"
+      }
+    ],
+    "console_messages": {
+      "count": 4,
+      "types": [
+        "jQuery Migrate informational log",
+        "WP Statistics robot warning",
+        "Popup sound warning",
+        "Landbot iframe sandbox warning"
+      ]
+    }
+  },
+  "direct_browser_timeouts": 2,
+  "production_change": false,
+  "traffic_uplift_verified": false
+}
