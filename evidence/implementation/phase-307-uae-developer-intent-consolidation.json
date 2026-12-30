@@ -1,0 +1,83 @@
+{
+  "phase": 307,
+  "date": "2026-12-30",
+  "timezone": "Asia/Dubai",
+  "period": {
+    "start": "2026-12-01",
+    "end": "2026-12-28"
+  },
+  "query": "top 20 developers in uae",
+  "property": {
+    "impressions": 143,
+    "clicks": 0,
+    "ctrPercent": 0,
+    "averagePosition": 10.5
+  },
+  "pageRows": [
+    {
+      "path": "/top-50-property-developers-in-dubai/",
+      "impressions": 92,
+      "clicks": 0,
+      "averagePosition": 6.8
+    },
+    {
+      "path": "/list-of-next-top-20-developers-in-dubai/",
+      "impressions": 17,
+      "clicks": 0,
+      "averagePosition": 7.4
+    },
+    {
+      "path": "/",
+      "impressions": 16,
+      "clicks": 0,
+      "averagePosition": 15
+    },
+    {
+      "path": "/complete-list-of-developers-in-dubai/",
+      "impressions": 12,
+      "clicks": 0,
+      "averagePosition": 38
+    },
+    {
+      "path": "/top-20-developers/",
+      "impressions": 5,
+      "clicks": 0,
+      "averagePosition": 12.4
+    },
+    {
+      "path": "/real-estate-developers-in-dubai/",
+      "impressions": 2,
+      "clicks": 0,
+      "averagePosition": 7.5
+    }
+  ],
+  "pageRowsNonAdditive": true,
+  "legacy": {
+    "requested": "https://dubaipropertydevelopment.com/list-of-next-top-20-developers-in-dubai/",
+    "browserFinal": "https://dubaipropertydevelopment.com/top-20-developers/",
+    "httpStatus": null,
+    "storedIndexStatus": "URL is on Google",
+    "storedUserDeclaredCanonical": "https://dubaipropertydevelopment.com/list-of-next-top-20-developers-in-dubai/"
+  },
+  "preferred": {
+    "selfCanonical": true,
+    "sitemapMatches": 1,
+    "legacySitemapMatches": 0,
+    "top50DirectLinks": 4,
+    "top50LegacyLinks": 0
+  },
+  "googleLive": {
+    "time": "17:00",
+    "availableToGoogle": true,
+    "canBeIndexed": true,
+    "tool": "Google Inspection Tool smartphone",
+    "crawlAllowed": true,
+    "fetchSuccessful": true,
+    "indexingAllowed": true,
+    "validBreadcrumbs": 1,
+    "googleCanonicalReassessmentVerified": false
+  },
+  "productionChange": false,
+  "measuredTrafficUplift": null,
+  "verifiedNewLeads": null
+}
