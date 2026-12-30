@@ -6,7 +6,7 @@
 
 > **Business challenge:** Improve qualified organic discovery and enquiries on an established Dubai real-estate website with weak click capture, indexing exclusions, overlapping search intent and mobile performance constraints.
 
-**Evidence through 30 December 2026 · Phase 304 · Dubai, UAE**
+**Evidence through 30 December 2026 · Phase 305 · Dubai, UAE**
 
 ## Daily SEO performance and implementation evidence
 
@@ -20,7 +20,13 @@ Daily reporting distinguishes verified production work from actual measured clic
 
 [Engineering results](#before-vs-after--verified-production-improvements) · [Search proof](#current-organic-traffic--how-we-are-improving-it) · [Implementation timeline](#implementation-timeline) · [Tools and ownership](#tools-and-contribution) · [Evidence](#evidence-and-deliverables)
 
-## Latest SEO work — Phase 304
+## Latest SEO work — Phase 305
+
+![Homepage resource diagnostics](evidence/portfolio/phase-305-homepage-resource-diagnostics.svg)
+
+Fresh homepage Google smartphone fetch HTTP 200 at 4:45 PM; two of 46 resources failed (DM Sans font and NitroPack endpoint), 50 console messages all informational. Existing AVIF priority loading, lazy images and 45 published popups preserved. No production change or measured traffic gain. [Phase 305 verification](evidence/phase-verification-reports/organic-traffic-growth-phase-305-2026-12-30.md) · [Structured evidence](evidence/implementation/phase-305-homepage-resource-diagnostics.json)
+
+## Previous SEO work — Phase 304
 
 ![Contractor resource diagnostics](evidence/portfolio/phase-304-contractor-resource-diagnostics.svg)
 
