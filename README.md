@@ -6,7 +6,7 @@
 
 > **Business challenge:** Improve qualified organic discovery and enquiries on an established Dubai real-estate website with weak click capture, indexing exclusions, overlapping search intent and mobile performance constraints.
 
-**Evidence through 30 December 2026 · Phase 279 · Dubai, UAE**
+**Evidence through 30 December 2026 · Phase 280 · Dubai, UAE**
 
 ## Daily SEO performance and implementation evidence
 
@@ -20,7 +20,15 @@ Daily reporting distinguishes verified production work from actual measured clic
 
 [Engineering results](#before-vs-after--verified-production-improvements) · [Search proof](#current-organic-traffic--how-we-are-improving-it) · [Implementation timeline](#implementation-timeline) · [Tools and ownership](#tools-and-contribution) · [Evidence](#evidence-and-deliverables)
 
-## Latest SEO work — Phase 279
+## Latest SEO work — Phase 280
+
+**Investment scenario clarity:** Published page-scoped dynamic calculator labels and stronger risk disclosure on Top 20 directory. Both fixed scenarios toggled successfully; existing calculations, 20 profiles, 20 official links and investment CTA preserved; destination rendered with visible enquiry form. Previously corrected promotional cards remain. Google stored index and new smartphone live fetch 11:43 AM Dubai passed. No post-change traffic or lead uplift verified.
+
+![Hypothetical scenario disclosures and verification](evidence/portfolio/phase-280-investment-disclosure.svg)
+
+[Phase 280 evidence](evidence/phase-verification-reports/organic-traffic-growth-phase-280-2026-12-30.md) · [Scoped PHP and rollback](evidence/implementation/phase-280-top20-scenario-disclosure.php)
+
+## Phase 279 — Developer directory credibility
 
 **Developer directory credibility:** Corrected two unsupported fixed return projections on the existing Top 20 developer directory using a page-scoped exact-match PHP content filter. Replaced 50%+ and 70%+ promotional projections with assessment/feasibility wording; 20 profile markers, 20 official website links, H1, self-canonical and visible enquiry form preserved. Search and reset controls exercised. Existing index inclusion and fresh 11:37 AM Dubai smartphone live fetch verified. Calculator is separately rendered and remains unchanged, with existing illustration disclaimer. No post-change organic gain measured.
 
