@@ -1,0 +1,85 @@
+{
+  "phase": 292,
+  "date": "2026-12-30",
+  "period": [
+    "2026-12-01",
+    "2026-12-28"
+  ],
+  "property": {
+    "clicks": 92,
+    "impressions": 63802,
+    "ctr_percent": 0.14419610670511895,
+    "average_position": 42.5
+  },
+  "selected_queries": [
+    {
+      "query": "top real estate companies in dubai",
+      "impressions": 519,
+      "clicks": 0,
+      "position": 11.3
+    },
+    {
+      "query": "contractor near me",
+      "impressions": 272,
+      "clicks": 0,
+      "position": 7.8
+    },
+    {
+      "query": "property development dubai",
+      "impressions": 271,
+      "clicks": 0,
+      "position": 8.9
+    },
+    {
+      "query": "dubai real estate development",
+      "impressions": 249,
+      "clicks": 0,
+      "position": 15.5
+    },
+    {
+      "query": "top 20 developers in uae",
+      "impressions": 143,
+      "clicks": 0,
+      "position": 10.5
+    },
+    {
+      "query": "top 20 developers in dubai",
+      "impressions": 100,
+      "clicks": 0,
+      "position": 8.2
+    }
+  ],
+  "target_pages": [
+    {
+      "path": "/top-10-real-estate-agencies-in-dubai/",
+      "impressions": 513,
+      "position": 10.6,
+      "clicks": 0
+    },
+    {
+      "path": "/top-real-estate-agencies-in-dubai/",
+      "impressions": 3,
+      "position": 61.3,
+      "clicks": 0
+    },
+    {
+      "path": "/top-50-property-developers-in-dubai/",
+      "impressions": 3,
+      "position": 83,
+      "clicks": 0
+    }
+  ],
+  "google": {
+    "indexed": true,
+    "https": true,
+    "live_test_time_dubai": "14:27",
+    "live_available": true,
+    "live_page_can_be_indexed": true,
+    "valid_breadcrumb_items": 1,
+    "details_panel_verified": false
+  },
+  "browser_navigation_timeouts": 2,
+  "production_changed": false,
+  "traffic_uplift_verified": false,
+  "qualified_lead_uplift_verified": false
+}
