@@ -6,7 +6,7 @@
 
 > **Business challenge:** Improve qualified organic discovery and enquiries on an established Dubai real-estate website with weak click capture, indexing exclusions, overlapping search intent and mobile performance constraints.
 
-**Evidence through 30 December 2026 · Phase 290 · Dubai, UAE**
+**Evidence through 30 December 2026 · Phase 291 · Dubai, UAE**
 
 ## Daily SEO performance and implementation evidence
 
@@ -20,7 +20,13 @@ Daily reporting distinguishes verified production work from actual measured clic
 
 [Engineering results](#before-vs-after--verified-production-improvements) · [Search proof](#current-organic-traffic--how-we-are-improving-it) · [Implementation timeline](#implementation-timeline) · [Tools and ownership](#tools-and-contribution) · [Evidence](#evidence-and-deliverables)
 
-## Latest SEO work — Phase 290
+## Latest SEO work — Phase 291
+
+![Directory link authority and discovery](evidence/portfolio/phase-291-directory-link-authority.svg)
+
+Fresh Search Console Links overview: 2,838 external links; 94.8% concentrated on five destinations; complete directory has 241 internal links. Historical page-specific PHP rule traced to Phase 84 and matches rendered research guidance; active snippet status unverified. No production edit or new backlink. [Phase 291 evidence](evidence/phase-verification-reports/organic-traffic-growth-phase-291-2026-12-30.md) · [Structured verification](evidence/implementation/phase-291-directory-link-authority.json)
+
+## Previous SEO work — Phase 290
 
 ![Developer directory CTR opportunity and live verification](evidence/portfolio/phase-290-directory-ctr-opportunity.svg)
 

@@ -1,0 +1,60 @@
+{
+  "phase": 291,
+  "date": "2026-12-30",
+  "source": "Google Search Console Links overview",
+  "fresh": {
+    "external_links": 2838,
+    "internal_links": 3974,
+    "top_five_external_targets": 2691,
+    "remaining_external_links": 147,
+    "complete_directory_internal_links": 241,
+    "top_five": [
+      [
+        "/",
+        1684
+      ],
+      [
+        "/property-development-services-2/",
+        292
+      ],
+      [
+        "/buy-sale-and-invest/",
+        289
+      ],
+      [
+        "/investment/",
+        260
+      ],
+      [
+        "/agent/",
+        166
+      ]
+    ]
+  },
+  "previous": {
+    "phase": 284,
+    "directory_external_links": 13,
+    "directory_linking_sites": 13,
+    "external_links": 2838,
+    "internal_links": 3974
+  },
+  "implementation_trace": {
+    "historical_artifact": "implementation/phase-84-directory-licensed-developer-reference-2026-12-21.php",
+    "page_id": 1993,
+    "matched_phase_290_rendered_guidance": true,
+    "current_snippet_activation_verified": false,
+    "title_override_resolved": false
+  },
+  "baseline": {
+    "phase": 290,
+    "window": "2026-12-01 to 2026-12-28",
+    "directory_clicks": 13,
+    "directory_impressions": 12044,
+    "average_position": 38.4
+  },
+  "production_change": false,
+  "fresh_url_inspection": false,
+  "backlinks_earned": 0,
+  "outreach_sent": 0,
+  "traffic_uplift_verified": false
+}
