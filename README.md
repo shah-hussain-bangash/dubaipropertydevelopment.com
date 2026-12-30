@@ -6,7 +6,7 @@
 
 > **Business challenge:** Improve qualified organic discovery and enquiries on an established Dubai real-estate website with weak click capture, indexing exclusions, overlapping search intent and mobile performance constraints.
 
-**Evidence through 30 December 2026 · Phase 268 · Dubai, UAE**
+**Evidence through 30 December 2026 · Phase 269 · Dubai, UAE**
 
 ## Executive results at a glance
 
@@ -14,7 +14,15 @@
 
 [Engineering results](#before-vs-after--verified-production-improvements) · [Search proof](#current-organic-traffic--how-we-are-improving-it) · [Implementation timeline](#implementation-timeline) · [Tools and ownership](#tools-and-contribution) · [Evidence](#evidence-and-deliverables)
 
-## Latest SEO work — Phase 268
+## Latest SEO work — Phase 269
+
+**Investment trust and authoritative evidence:** Six editorial sections replaced in both variants plus contextual projection disclosure before each pooled-investment banner (14 widgets). Seven legacy claim markers absent from fresh production; three verified DLD source links, qualified enquiry CTA, prior Phase 267/268 content and canonical retained. Google live 9:27 AM Dubai passed, all six answers, disclosure, CTA and three official hrefs in tested HTML. Prior priority recrawl retained. Existing projected 50%+ banner still requires substantiation or separate modification; other legacy copy remains. No measured traffic or lead uplift.
+
+![Phase 269 investment trust and Google crawl verification](evidence/portfolio/phase-269-investment-trust.svg)
+
+[Phase 269 verification](evidence/phase-verification-reports/organic-traffic-growth-phase-269-2026-12-30.md) · [Exact responsive editor inputs and rollback](evidence/implementation/phase-269-investment-trust-elementor-content.json)
+
+### Previous implementation — Phase 268
 
 **Investment content quality:** Removed all 12 identified keyword-only widgets (120 standalone paragraphs), reducing text widgets 64 → 52. Rewrote four sections in both variants (eight widgets): locations, off-plan, rental ROI and qualified investor CTA; four targeted unsupported claims absent from fresh public HTML. All 12 original IDs absent, both Phase 267 sections retained, canonical and index/follow preserved. Google live 9:14 AM Dubai passed; all four new sections and links in fetched HTML. Existing same-day priority recrawl retained. Some legacy claims and projected-return banner remain; no measured post-change traffic or lead uplift.
 
