@@ -6,7 +6,7 @@
 
 > **Business challenge:** Improve qualified organic discovery and enquiries on an established Dubai real-estate website with weak click capture, indexing exclusions, overlapping search intent and mobile performance constraints.
 
-**Evidence through 31 December 2026 · Phase 317 · Dubai, UAE**
+**Evidence through 31 December 2026 · Phase 318 · Dubai, UAE**
 
 ## Daily SEO performance and implementation evidence
 
@@ -20,7 +20,13 @@ Daily reporting distinguishes verified production work from actual measured clic
 
 [Engineering results](#before-vs-after--verified-production-improvements) · [Search proof](#current-organic-traffic--how-we-are-improving-it) · [Implementation timeline](#implementation-timeline) · [Tools and ownership](#tools-and-contribution) · [Evidence](#evidence-and-deliverables)
 
-## Latest SEO work — Phase 317
+## Latest SEO work — Phase 318
+
+![Agency registration pathways](evidence/portfolio/phase-318-agency-registration.svg)
+
+Two direct contextual agency registration links deployed on the directory. All 19 website list entries retained; Allsopp search and direct registration form navigation verified. Canonical unchanged. Pagination/reset controls require investigation; no submission or growth claim. [Phase 318 public evidence](evidence/phase-verification-reports/organic-traffic-growth-phase-318-2026-12-31.md) · [Implementation PHP](evidence/implementation/phase-318-agency-registration.php) · [Structured verification](evidence/implementation/phase-318-agency-registration.json)
+
+## Previous SEO work — Phase 317
 
 ![Developer enquiry prefill](evidence/portfolio/phase-317-developer-enquiry-prefill.svg)
 
