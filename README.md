@@ -6,7 +6,7 @@
 
 > **Business challenge:** Improve qualified organic discovery and enquiries on an established Dubai real-estate website with weak click capture, indexing exclusions, overlapping search intent and mobile performance constraints.
 
-**Evidence through 31 December 2026 · Phase 314 · Dubai, UAE**
+**Evidence through 31 December 2026 · Phase 315 · Dubai, UAE**
 
 ## Daily SEO performance and implementation evidence
 
@@ -20,7 +20,13 @@ Daily reporting distinguishes verified production work from actual measured clic
 
 [Engineering results](#before-vs-after--verified-production-improvements) · [Search proof](#current-organic-traffic--how-we-are-improving-it) · [Implementation timeline](#implementation-timeline) · [Tools and ownership](#tools-and-contribution) · [Evidence](#evidence-and-deliverables)
 
-## Latest SEO work — Phase 314
+## Latest SEO work — Phase 315
+
+![Developer directory heading optimization](evidence/portfolio/phase-315-developer-heading-optimization.svg)
+
+Eighteen responsive article H2 widgets rewritten; targeted repetitive headings reduced 18 to zero. All 26 navigation links and labels, 26 article text widgets, 50 profiles, 95 developer-parameter enquiry links and four forms retained. Emaar directory filter verified. Title, description, H1 and canonical preserved. No measured growth claimed; private analytics excluded. [Phase 315 public evidence](evidence/phase-verification-reports/organic-traffic-growth-phase-315-2026-12-31.md) · [Structured verification](evidence/implementation/phase-315-developer-heading-optimization.json)
+
+## Previous SEO work — Phase 314
 
 ![Agency shortlist public metadata review](evidence/portfolio/phase-314-agency-metadata-review.svg)
 
