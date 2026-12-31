@@ -1,0 +1,90 @@
+{
+  "phase": 311,
+  "date": "2026-12-31",
+  "timezone": "Asia/Dubai",
+  "page": "https://dubaipropertydevelopment.com/property-broker-collaboration-dubai/",
+  "postId": 44219,
+  "productionChange": true,
+  "published": true,
+  "sections": [
+    {
+      "section": "Broker benefits",
+      "desktop": "e85e985",
+      "mobile": "7ddf3ba",
+      "improvement": "Comparable evidence and verified listings"
+    },
+    {
+      "section": "International reach",
+      "desktop": "88c1ccf",
+      "mobile": "265aa63",
+      "improvement": "Buyer brief and permission-based sharing"
+    },
+    {
+      "section": "Digital workflow",
+      "desktop": "15b6955",
+      "mobile": "a2cf8ec",
+      "improvement": "Referral records, access and verification"
+    },
+    {
+      "section": "Regulatory considerations",
+      "desktop": "6ff9826",
+      "mobile": "c21a83a",
+      "improvement": "Credential verification and written responsibilities"
+    },
+    {
+      "section": "Marketing",
+      "desktop": "841328d",
+      "mobile": "d4041eb",
+      "improvement": "Qualified enquiry and follow-up measurement"
+    },
+    {
+      "section": "Challenges",
+      "desktop": "4ac69bd",
+      "mobile": "a100fd8",
+      "improvement": "Referral acknowledgement and dispute process"
+    },
+    {
+      "section": "Future opportunities",
+      "desktop": "74f03e8",
+      "mobile": "2a2bea8",
+      "improvement": "Evidence-based planning without speculative assurances"
+    }
+  ],
+  "before": {
+    "targetedPhraseOccurrencesInTextWidgets": 66,
+    "textWidgets": 20,
+    "forms": 4
+  },
+  "after": {
+    "targetedPhraseOccurrencesInTextWidgets": 0,
+    "textWidgets": 20,
+    "headingWidgets": 20,
+    "forms": 4,
+    "revisedWidgetsVerified": 14,
+    "cumulativeWidgetsRevisedPhases310And311": 20
+  },
+  "matchPattern": "Property Broker Collaboration (?:Dubai|UAE|GCC)",
+  "measurementScope": "case-sensitive occurrences inside text-editor widgets; excludes headings",
+  "linksRetained": [
+    "https://dxbinteract.com/",
+    "/real-estate-agency/#agency-registration",
+    "/agent-login/"
+  ],
+  "title": "Property Broker Collaboration Dubai For Smart Investments",
+  "h1": "Property Broker Collaboration Dubai for Smart Investments",
+  "selfCanonical": true,
+  "formSubmitted": false,
+  "googleLive": {
+    "time": "09:07",
+    "availableToGoogle": true,
+    "canBeIndexed": true,
+    "smartphone": true,
+    "crawlAllowed": true,
+    "fetchSuccessful": true,
+    "indexingAllowed": true,
+    "validBreadcrumbs": 1
+  },
+  "separateViewportTest": false,
+  "measuredTrafficUplift": null,
+  "verifiedNewLeads": null
+}
