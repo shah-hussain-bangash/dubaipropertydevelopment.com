@@ -1,0 +1,28 @@
+{
+  "phase": 318,
+  "date": "2026-12-31",
+  "page": "https://dubaipropertydevelopment.com/top-real-estate-agencies-in-dubai/",
+  "public_page_checks": {
+    "direct_contextual_registration_links": {
+      "before": 0,
+      "after": 2,
+      "excludes_footer": true
+    },
+    "agency_website_list": 19,
+    "default_cards": 12,
+    "allsopp_search_matches": 1,
+    "clear_search_restores_default": true,
+    "registration_anchor_verified": true,
+    "registration_form_present": true,
+    "agency_name_field_present": true,
+    "enhancement_absent_on_destination": true,
+    "canonical_preserved": true,
+    "viewport_px": 756,
+    "horizontal_document_overflow": false,
+    "pagination": "Next did not advance in tested viewport",
+    "reset": "disabled while search term entered; clear search succeeded"
+  },
+  "form_submitted": false,
+  "traffic_growth_verified": false,
+  "lead_growth_verified": false
+}
