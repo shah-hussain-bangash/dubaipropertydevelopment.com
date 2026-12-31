@@ -1,0 +1,33 @@
+{
+  "phase": 316,
+  "date": "2026-12-31",
+  "url": "https://dubaipropertydevelopment.com/complete-list-of-developers-in-dubai/",
+  "status": "public directory and destination diagnostic verified; proposed change not deployed",
+  "directory": {
+    "company_name_entries": 2023,
+    "alphabet_groups": 26,
+    "emaar_matches": 7,
+    "generic_project_links_in_emaar_sample": 7,
+    "pagination_initial": "1–12 of 2,023",
+    "pagination_second": "13–24 of 2,023",
+    "reset": "passed",
+    "title": "Dubai Real Estate Developers List | 2,000+ A–Z Entries",
+    "canonical": "https://dubaipropertydevelopment.com/complete-list-of-developers-in-dubai/"
+  },
+  "destination": {
+    "url": "https://dubaipropertydevelopment.com/top-property-development/?developer=Emaar%20Properties%20(P.J.S.C)#form-field-message",
+    "prefilled_message": "Please share project details and availability for Emaar Properties (P.J.S.C).",
+    "submitted": false
+  },
+  "proposal": {
+    "scope": "only fallback links for company entries without an official website",
+    "pattern": "/top-property-development/?developer=Emaar%20Properties%20(P.J.S.C)#form-field-message",
+    "retain_official_links": true,
+    "production_deployed": false
+  },
+  "limitations": [
+    "Directory script is a large HTML widget; a reliable narrow edit was not established. Existing code was left unchanged.",
+    "No enquiry was submitted, no conversion uplift demonstrated.",
+    "Private Search Console figures and diagnostics excluded."
+  ]
+}
