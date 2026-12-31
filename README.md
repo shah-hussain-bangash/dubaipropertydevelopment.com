@@ -6,11 +6,11 @@
 
 > **Business challenge:** Improve qualified organic discovery and enquiries on an established Dubai real-estate website with weak click capture, indexing exclusions, overlapping search intent and mobile performance constraints.
 
-**Evidence through 30 December 2026 · Phase 309 · Dubai, UAE**
+**Evidence through 31 December 2026 · Phase 310 · Dubai, UAE**
 
 ## Daily SEO performance and implementation evidence
 
-[Daily SEO evidence archive](evidence/daily-seo/README.md) · [30 December 2026 improvement record](evidence/daily-seo/2026-12-30.md)
+[Daily SEO evidence archive](evidence/daily-seo/README.md) · [31 December 2026 improvement record](evidence/daily-seo/2026-12-31.md) · [30 December 2026 improvement record](evidence/daily-seo/2026-12-30.md)
 
 Daily reporting distinguishes verified production work from actual measured click, ranking and lead changes. Current recovery target: restore 184 organic Google clicks per matched 28-day period; no guaranteed outcome.
 
@@ -20,7 +20,13 @@ Daily reporting distinguishes verified production work from actual measured clic
 
 [Engineering results](#before-vs-after--verified-production-improvements) · [Search proof](#current-organic-traffic--how-we-are-improving-it) · [Implementation timeline](#implementation-timeline) · [Tools and ownership](#tools-and-contribution) · [Evidence](#evidence-and-deliverables)
 
-## Latest SEO work — Phase 309
+## Latest SEO work — Phase 310
+
+![Broker content quality and agency pathways](evidence/portfolio/phase-310-broker-content-quality.svg)
+
+Six responsive broker collaboration text widgets revised: answer-first definition, property-specific gross/net yield methodology, risk scenarios, and four contextual agency links. Two unsourced yield claims removed, all 20 text widgets and four forms retained. Fresh Google live fetch passed 9:01 AM Dubai on 31 December. No measured traffic or lead growth. [Phase 310 verification](evidence/phase-verification-reports/organic-traffic-growth-phase-310-2026-12-31.md) · [Structured evidence](evidence/implementation/phase-310-broker-content-quality.json)
+
+## Previous SEO work — Phase 309
 
 ![Broker collaboration before-and-after cleanup](evidence/portfolio/phase-309-broker-keyword-cleanup.svg)
 
