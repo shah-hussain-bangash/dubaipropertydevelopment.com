@@ -1,0 +1,50 @@
+{
+  "phase": 312,
+  "date": "2026-12-31",
+  "timezone": "Asia/Dubai",
+  "url": "https://dubaipropertydevelopment.com/property-broker-collaboration-dubai/",
+  "status": "published and independently verified",
+  "headings": {
+    "before_exact_phrase": 20,
+    "after_exact_phrase": 0,
+    "updated_h2": 20,
+    "desktop": 10,
+    "mobile": 10,
+    "distinct_titles": [
+      "What is property broker collaboration in Dubai?",
+      "How co-broking benefits buyers and agencies",
+      "Reaching international buyers with qualified briefs",
+      "Comparing investment opportunities and rental yields",
+      "Managing referrals with secure digital workflows",
+      "Verifying broker credentials and partnership terms",
+      "Marketing properties and measuring qualified enquiries",
+      "Resolving referral and commission disputes",
+      "Preparing for changing property market conditions",
+      "How to start an agency partnership"
+    ]
+  },
+  "production": {
+    "title": "Property Broker Collaboration Dubai For Smart Investments",
+    "h1": "Property Broker Collaboration Dubai for Smart Investments",
+    "canonical": "https://dubaipropertydevelopment.com/property-broker-collaboration-dubai/",
+    "text_widgets": 20,
+    "forms": 4,
+    "navigation_links": 20,
+    "valid_targets": 20,
+    "matching_labels": 20
+  },
+  "google_live_test": {
+    "tested_at": "2026-12-31T09:38:00+04:00",
+    "display_precision": "minute",
+    "available_to_google": true,
+    "crawl_allowed": true,
+    "page_fetch": "Successful",
+    "indexing_allowed": true,
+    "valid_breadcrumb_items": 1
+  },
+  "limitations": [
+    "Responsive variants verified by widget IDs and public DOM, not separate visual viewport testing.",
+    "Forms were counted, not submitted.",
+    "Live eligibility does not prove post-change indexing, ranking, organic traffic or qualified lead gains."
+  ]
+}
