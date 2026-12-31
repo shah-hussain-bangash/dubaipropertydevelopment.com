@@ -1,0 +1,68 @@
+{
+  "phase": 310,
+  "date": "2026-12-31",
+  "timezone": "Asia/Dubai",
+  "page": "https://dubaipropertydevelopment.com/property-broker-collaboration-dubai/",
+  "postId": 44219,
+  "productionChange": true,
+  "published": true,
+  "revisedWidgets": [
+    {
+      "id": "035b46c",
+      "section": "introduction"
+    },
+    {
+      "id": "fccc1e0",
+      "section": "introduction"
+    },
+    {
+      "id": "591d0c3",
+      "section": "investment comparison"
+    },
+    {
+      "id": "fb5b0de",
+      "section": "investment comparison"
+    },
+    {
+      "id": "766f05b",
+      "section": "conclusion"
+    },
+    {
+      "id": "d11a134",
+      "section": "conclusion"
+    }
+  ],
+  "before": {
+    "unsupportedYieldPhraseInstances": 2,
+    "textWidgets": 20,
+    "forms": 4
+  },
+  "after": {
+    "unsupportedYieldPhraseInstances": 0,
+    "textWidgets": 20,
+    "forms": 4,
+    "revisedWidgetsVerified": 6,
+    "contextualLinksAdded": 4
+  },
+  "links": [
+    "/real-estate-agency/#agency-registration",
+    "/agent-login/"
+  ],
+  "title": "Property Broker Collaboration Dubai For Smart Investments",
+  "h1": "Property Broker Collaboration Dubai for Smart Investments",
+  "selfCanonical": true,
+  "formSubmitted": false,
+  "googleLive": {
+    "time": "09:01",
+    "availableToGoogle": true,
+    "canBeIndexed": true,
+    "smartphone": true,
+    "crawlAllowed": true,
+    "fetchSuccessful": true,
+    "indexingAllowed": true,
+    "validBreadcrumbs": 1
+  },
+  "separateViewportTest": false,
+  "measuredTrafficUplift": null,
+  "verifiedNewLeads": null
+}
